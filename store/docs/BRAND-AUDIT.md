@@ -12,7 +12,16 @@
 
 **Not found anywhere:** the ANKOO logo file, a product list, prices, sizes, colours, fabric details, ÌTÀN ÀNKÓÒ scripts or text, the verified business email, the WhatsApp number, social media links, and the Akure and Lagos addresses. Following your rules, none of these were invented.
 
-## What ANKOO needs to supply (all in the admin, no code)
+## Supplied by ANKOO (28 Nov 2026) and now built in
+
+- **Brand statement:** "ÀNKÓÒ is a contemporary African menswear brand built around unity, identity, cultural pride and the reinterpretation of African heritage through modern luxury clothing." Used on the About page, homepage, search descriptions and footer. Collections were reduced to menswear (the Women and Men collections were removed).
+- **WhatsApp and phone:** 0816 545 2482. **Email:** phebho202@gmail.com.
+- **Akure:** Sunshine Estate, Ilekun Oda, Akure.
+- **Delivery:** handled by a courier service. Akure, Lagos and other Nigerian states are active at checkout as courier-handled zones: the fee is not charged online and is confirmed with the customer directly. International delivery stays off until confirmed.
+
+These are the starting values for a new installation and can all be changed in Admin → Settings and Admin → Shipping.
+
+## Still needed from ANKOO (all in the admin, no code)
 
 1. **Logo**: Admin → Settings → Logo (SVG or transparent PNG). Until then, the name is set as a typographic wordmark.
 2. **Contact details**: WhatsApp number, verified business email, Instagram/Facebook/TikTok links, Akure and Lagos addresses (Admin → Settings).
@@ -36,7 +45,7 @@
 ```
 /                      Home: hero, manifesto, collections, featured, new arrivals, story, journal, bestsellers, testimonials, Instagram, newsletter
 /shop                  All pieces (filters: category, size, colour, price, availability; sort)
-/collections/:slug     New Arrivals · Women · Men · Ready-to-Wear · Bespoke · Accessories (editable)
+/collections/:slug     New Arrivals · Ready-to-Wear · Bespoke · Accessories (editable; ÀNKÓÒ is menswear)
 /product/:slug         Product details
 /about                 The House + ÌTÀN ÀNKÓÒ + locations
 /journal(/:slug)       Stories and films, filterable by category

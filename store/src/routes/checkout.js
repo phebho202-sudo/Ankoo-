@@ -22,15 +22,16 @@ function optionsBlock(ctx, q, zoneId) {
   return html`${q.optionsView.map((o, i) => html`<label class="ship-opt">
     <input type="radio" name="zone" value="${o.id}" required ${Number(zoneId) === o.id || (!zoneId && i === 0) ? raw('checked') : ''}>
     <span class="ship-name">${o.name}${o.description ? html`<small>${o.description}</small>` : ''}${o.eta ? html`<small>${o.eta}</small>` : ''}</span>
-    <span class="ship-fee">${o.fee ? naira(o.fee) : 'Free'}</span>
+    <span class="ship-fee">${o.courier ? 'Set by courier' : o.fee ? naira(o.fee) : 'Free'}</span>
   </label>`)}`;
 }
 function totalsBlock(q) {
   return html`<dl class="totals">
     <div><dt>Subtotal</dt><dd>${naira(q.subtotal)}</dd></div>
     ${q.discountKobo ? html`<div><dt>Discount (${q.discount.code})</dt><dd>−${naira(q.discountKobo)}</dd></div>` : ''}
-    <div><dt>Delivery</dt><dd>${q.zone ? (q.shipping ? naira(q.shipping) : 'Free') : html`<span class="muted">Choose an option</span>`}</dd></div>
-    <div class="total"><dt>Total</dt><dd>${naira(q.total)}</dd></div>
+    <div><dt>Delivery</dt><dd>${q.zone ? (q.zone.courier_collect ? 'Paid to courier' : q.shipping ? naira(q.shipping) : 'Free') : html`<span class="muted">Choose an option</span>`}</dd></div>
+    <div class="total"><dt>${q.zone && q.zone.courier_collect ? 'Total today' : 'Total'}</dt><dd>${naira(q.total)}</dd></div>
+    ${q.zone && q.zone.courier_collect ? html`<p class="fine">The delivery fee is set by our courier and confirmed with you directly. It is not included in this payment.</p>` : ''}
   </dl>`;
 }
 
@@ -233,7 +234,7 @@ module.exports = function register(app) {
       <dl class="totals">
         <div><dt>Subtotal</dt><dd>${naira(o.subtotal_kobo)}</dd></div>
         ${o.discount_kobo ? html`<div><dt>Discount (${o.discount_code})</dt><dd>−${naira(o.discount_kobo)}</dd></div>` : ''}
-        <div><dt>Delivery: ${o.zone_name}</dt><dd>${o.shipping_kobo ? naira(o.shipping_kobo) : 'Free'}</dd></div>
+        <div><dt>Delivery: ${o.zone_name}</dt><dd>${o.courier_collect ? 'Paid to courier' : o.shipping_kobo ? naira(o.shipping_kobo) : 'Free'}</dd></div>
         <div class="total"><dt>Total</dt><dd>${naira(o.total_kobo)}</dd></div>
       </dl>
     </div>

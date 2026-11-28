@@ -148,6 +148,7 @@ ${more.length ? html`<section class="section"><div class="section-head"><div><p 
     const subjects = ['General enquiry', 'Product enquiry', 'Bespoke order', 'Sizing', 'Delivery', 'Order follow-up', 'Press & collaborations'];
     const channels = [
       wa && ['whatsapp', 'WhatsApp', wa, 'Chat with our team'],
+      s.phone_number && ['phone', 'Phone', `tel:+${whatsapp.normalizeNumber(s.phone_number)}`, s.phone_number],
       s.business_email && ['mail', 'Email', `mailto:${s.business_email}`, s.business_email],
       safeUrl(s.instagram_url) && ['instagram', 'Instagram', safeUrl(s.instagram_url), s.instagram_handle ? `@${String(s.instagram_handle).replace(/^@/, '')}` : 'Follow us'],
       safeUrl(s.facebook_url) && ['facebook', 'Facebook', safeUrl(s.facebook_url), 'ANKOO on Facebook'],

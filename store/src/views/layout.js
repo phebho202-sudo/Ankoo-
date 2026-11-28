@@ -23,6 +23,7 @@ const icons = {
   youtube: I('<rect x="2.5" y="5.5" width="19" height="13" rx="3.5"/><path d="m10 9 5 3-5 3V9Z"/>'),
   play: raw('<svg class="i" viewBox="0 0 24 24" aria-hidden="true" style="fill:currentColor;stroke:none"><path d="M8 5v14l11-7L8 5Z"/></svg>'),
   pin: I('<path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/>'),
+  phone: I('<path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z"/>'),
   mail: I('<rect x="3" y="5" width="18" height="14" rx="1.5"/><path d="m3.5 6 8.5 7 8.5-7"/>'),
 };
 
@@ -202,7 +203,7 @@ ${o.body}
   <div class="footer-top">
     <div class="footer-brand">
       ${logo(ctx, 'footer-logo')}
-      <p>African heritage, quiet luxury and contemporary expression, from Akure and Lagos.</p>
+      <p>Contemporary African menswear. Unity, identity and cultural pride, from Akure and Lagos.</p>
       <div class="social">${socialLinks(s)}</div>
     </div>
     <div class="footer-cols">

@@ -74,7 +74,7 @@ function storyIntro(ctx) {
   return html`<section class="story">
   <div class="story-media">${m ? picture(m, { alt: s.story_title, sizes: '(min-width: 900px) 50vw, 100vw' }) : html`<img src="/assets/img/ankoo-studio-mural.webp" alt="Mural inside the ANKOO space: men in agbada in forest green and gold" loading="lazy" width="1000" height="1778">`}</div>
   <div class="story-text">
-    <p class="eyebrow">The House of ANKOO</p>
+    <p class="eyebrow">About ÀNKÓÒ</p>
     <h2 class="display">${s.story_title}</h2>
     <p class="lede">${s.story_text}</p>
     <a class="btn btn-outline" href="/about">Discover our story</a>
@@ -136,8 +136,8 @@ async function home(ctx) {
     jsonld: [seo.organization(ctx), seo.website(ctx)],
     body: html`
 ${hero(ctx)}
-<section class="manifesto"><p class="eyebrow">African heritage · Quiet luxury · Timeless elegance</p>
-<p class="manifesto-text">Contemporary African fashion, shaped by premium craftsmanship and told through the stories of the culture that inspires it.</p></section>
+<section class="manifesto"><p class="eyebrow">Unity · Identity · Cultural pride</p>
+<p class="manifesto-text">Contemporary African menswear, reinterpreting African heritage through modern luxury clothing.</p></section>
 ${collectionTiles(ctx)}
 ${featured.length ? html`<section class="section">
   <div class="section-head"><div><p class="eyebrow">Featured</p><h2 class="h2">Signature pieces</h2></div><a class="link-arrow" href="/shop">Shop all ${icons.arrow}</a></div>
@@ -215,7 +215,7 @@ function listing(ctx, collection) {
 
   ctx.html(layout(ctx, {
     title: collection ? (collection.seo_title || `${collection.name} Collection`) : (f.q ? `Search results for “${f.q}”` : 'Shop the Collection'),
-    description: collection ? (collection.seo_description || plain(collection.description) || `Shop the ANKOO ${collection.name} collection.`) : 'Shop ANKOO: contemporary African luxury fashion, ready-to-wear and bespoke pieces, from Akure and Lagos.',
+    description: collection ? (collection.seo_description || plain(collection.description) || `Shop the ANKOO ${collection.name} collection.`) : 'Shop ÀNKÓÒ: contemporary African menswear, ready-to-wear and bespoke, from Akure and Lagos.',
     canonical: collection ? `/collections/${collection.slug}` : '/shop',
     noindex: Boolean(f.q) || active > 0,
     image: banner ? catalog.mediaUrl(banner) : undefined,

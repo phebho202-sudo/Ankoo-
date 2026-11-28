@@ -134,7 +134,7 @@ function checklist(ctx) {
     ['Add your verified business email', Boolean(s.business_email), '/admin/settings'],
     ['Add Instagram, Facebook and TikTok links', Boolean(s.instagram_url || s.facebook_url || s.tiktok_url), '/admin/settings'],
     ['Add Akure and Lagos addresses', (s.locations || []).some((l) => l.address), '/admin/settings'],
-    ['Set delivery fees and switch on shipping zones', Boolean(db.prepare('SELECT 1 FROM shipping_zones WHERE active = 1 AND fee_kobo IS NOT NULL').get()), '/admin/shipping'],
+    ['Set delivery fees and switch on shipping zones', Boolean(db.prepare('SELECT 1 FROM shipping_zones WHERE active = 1 AND (fee_kobo IS NOT NULL OR courier_collect = 1)').get()), '/admin/shipping'],
     ['Add your first products', Boolean(db.prepare("SELECT 1 FROM products WHERE status = 'active'").get()), '/admin/products/new'],
     ['Add a hero banner with ANKOO photography', Boolean(db.prepare('SELECT 1 FROM slides WHERE active = 1').get()), '/admin/slides/new'],
     ['Replace the About page with your story', !db.prepare("SELECT needs_review FROM pages WHERE slug = 'about'").get().needs_review, '/admin/pages/about'],
@@ -236,7 +236,7 @@ ${rows.map((o) => html`<tr><td data-label="Order"><a href="/admin/orders/${o.id}
 <div>
   <section class="a-card"><h2>Items ${ui.statusPill(commerce.STATUSES, o.status)}</h2>
     <table class="a-table a-compact"><tbody>${items.map((i) => html`<tr><td>${i.image ? html`<img class="a-thumb" src="${i.image}" alt="">` : ''}</td><td>${i.product_id ? html`<a href="/admin/products/${i.product_id}">${i.name}</a>` : i.name}<br><small>${[i.size, i.colour].filter(Boolean).join(' · ')}${i.made_to_order ? ' · Made to order' : ''}</small></td><td class="num">× ${i.qty}</td><td class="num">${naira(i.unit_kobo * i.qty)}</td></tr>`)}</tbody></table>
-    <dl class="a-totals"><dt>Subtotal</dt><dd>${naira(o.subtotal_kobo)}</dd>${o.discount_kobo ? html`<dt>Discount ${o.discount_code}</dt><dd>−${naira(o.discount_kobo)}</dd>` : ''}<dt>Delivery (${o.zone_name})</dt><dd>${naira(o.shipping_kobo)}</dd><dt><b>Total</b></dt><dd><b>${naira(o.total_kobo)}</b></dd></dl>
+    <dl class="a-totals"><dt>Subtotal</dt><dd>${naira(o.subtotal_kobo)}</dd>${o.discount_kobo ? html`<dt>Discount ${o.discount_code}</dt><dd>−${naira(o.discount_kobo)}</dd>` : ''}<dt>Delivery (${o.zone_name})</dt><dd>${o.courier_collect ? 'Paid to courier (arrange with courier)' : naira(o.shipping_kobo)}</dd><dt><b>Total</b></dt><dd><b>${naira(o.total_kobo)}</b></dd></dl>
     <p class="a-note">${o.paid_at ? `Paid ${ui.when(o.paid_at)} via ${o.payment_channel || 'Paystack'} · ref ${o.payment_ref}` : 'Not paid.'}</p>
     ${o.stock_issue ? html`<div class="a-flash a-flash-error">Stock check needed: at least one item had less stock than ordered when payment arrived.</div>` : ''}
   </section>
@@ -478,15 +478,16 @@ ${p ? html`<form method="post" action="/admin/products/${p.id}/delete" class="a-
 
   crud(app, {
     key: 'shipping', table: 'shipping_zones', title: 'Shipping zones', singular: 'shipping zone', orderBy: 'sort, id',
-    intro: 'Customers see the most specific active zone that matches their address (city, then state, then country), plus any pickup options. A zone only appears at checkout when it is active and has a fee (₦0 for free).',
-    columns: [['Zone', (r) => html`<b>${r.name}</b><br><small>${r.countries}${r.states ? ` · ${r.states}` : ''}${r.cities ? ` · ${r.cities}` : ''}</small>`], ['Fee', (r) => (r.fee_kobo === null ? html`<span class="neg">Not set</span>` : naira(r.fee_kobo))], ['Free over', (r) => (r.free_over_kobo ? naira(r.free_over_kobo) : '—')], ['Active', (r) => yes(r.active)]],
+    intro: 'Customers see the most specific active zone that matches their address (city, then state, then country), plus any pickup options. A zone only appears at checkout when it is active and either has a fee (₦0 for free) or is handled by the courier. Courier zones are not charged online: the courier sets and collects the delivery fee.',
+    columns: [['Zone', (r) => html`<b>${r.name}</b><br><small>${r.countries}${r.states ? ` · ${r.states}` : ''}${r.cities ? ` · ${r.cities}` : ''}</small>`], ['Fee', (r) => (r.courier_collect ? 'Set by courier' : r.fee_kobo === null ? html`<span class="neg">Not set</span>` : naira(r.fee_kobo))], ['Free over', (r) => (r.free_over_kobo ? naira(r.free_over_kobo) : '—')], ['Active', (r) => yes(r.active)]],
     fields: [
       { name: 'name', label: 'Name shown to customers', required: true, maxlength: 80 },
       { name: 'description', label: 'Description', maxlength: 200 },
       { name: 'countries', label: 'Countries', required: true, help: 'NG for Nigeria, INTL for every other country, or a list of country codes such as GH, GB, US.', default: 'NG' },
       { name: 'states', label: 'States (optional)', help: `Comma separated, Nigerian state names: ${NG_STATES.slice(0, 4).join(', ')}…`, maxlength: 1000 },
       { name: 'cities', label: 'Cities (optional)', help: 'Comma separated, e.g. Akure', maxlength: 1000 },
-      { name: 'fee_kobo', label: 'Delivery fee', type: 'money', allowZero: true, help: 'Leave empty to keep this zone unavailable.' },
+      { name: 'courier_collect', label: 'Delivery fee handled by the courier (not charged online)', type: 'checkbox' },
+      { name: 'fee_kobo', label: 'Delivery fee charged online', type: 'money', allowZero: true, help: 'Leave empty for courier-handled zones, or to keep this zone unavailable.' },
       { name: 'free_over_kobo', label: 'Free delivery over (optional)', type: 'money' },
       { name: 'eta_text', label: 'Delivery estimate shown at checkout (optional)', maxlength: 120, help: 'Only enter timelines ANKOO has approved.' },
       { name: 'is_pickup', label: 'This is a pickup option (shown alongside delivery)', type: 'checkbox' },
@@ -496,7 +497,8 @@ ${p ? html`<form method="post" action="/admin/products/${p.id}/delete" class="a-
     prepare: (v) => {
       const countries = v.countries.toUpperCase().split(',').map((s) => s.trim()).filter(Boolean);
       if (!countries.every((c) => /^([A-Z]{2}|INTL|ALL)$/.test(c))) throw new HttpError(400, 'Countries must be two-letter codes, INTL or ALL.');
-      if (v.active && v.fee_kobo === null) throw new HttpError(400, 'Set a delivery fee (₦0 for free) before activating this zone.');
+      if (v.active && v.fee_kobo === null && !v.courier_collect) throw new HttpError(400, 'Set a delivery fee (₦0 for free), or tick “handled by the courier”, before activating this zone.');
+      if (v.courier_collect) v.fee_kobo = null;
       return { ...v, countries: countries.join(',') };
     },
   });
@@ -786,7 +788,8 @@ ${wa ? html`<p><a class="a-btn a-btn-sm" href="https://wa.me/${wa}" target="_bla
     ]],
     ['Contact & social', [
       { name: 'business_email', label: 'Business email (verified)', type: 'email', maxlength: 200, help: 'Shown on the Contact page; receives contact-form messages.' },
-      { name: 'whatsapp_number', label: 'WhatsApp number', maxlength: 30, help: 'International format, e.g. +234 803 000 0000. Powers every WhatsApp button.' },
+      { name: 'whatsapp_number', label: 'WhatsApp number', maxlength: 30, help: 'e.g. 0816 545 2482 or +234 816 545 2482. Powers every WhatsApp button.' },
+      { name: 'phone_number', label: 'Phone number (calls)', maxlength: 30 },
       { name: 'instagram_handle', label: 'Instagram handle', maxlength: 60 },
       { name: 'instagram_url', label: 'Instagram link', type: 'url', maxlength: 300 },
       { name: 'facebook_url', label: 'Facebook link', type: 'url', maxlength: 300 },

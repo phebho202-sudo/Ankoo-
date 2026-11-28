@@ -141,6 +141,7 @@ CREATE TABLE IF NOT EXISTS shipping_zones (
   states TEXT NOT NULL DEFAULT '',
   cities TEXT NOT NULL DEFAULT '',
   fee_kobo INTEGER,
+  courier_collect INTEGER NOT NULL DEFAULT 0,
   free_over_kobo INTEGER,
   eta_text TEXT NOT NULL DEFAULT '',
   is_pickup INTEGER NOT NULL DEFAULT 0,
@@ -159,7 +160,7 @@ CREATE TABLE IF NOT EXISTS orders (
   country TEXT NOT NULL DEFAULT 'NG', postcode TEXT NOT NULL DEFAULT '',
   zone_id INTEGER, zone_name TEXT NOT NULL DEFAULT '',
   subtotal_kobo INTEGER NOT NULL, discount_kobo INTEGER NOT NULL DEFAULT 0, discount_code TEXT,
-  shipping_kobo INTEGER NOT NULL DEFAULT 0, total_kobo INTEGER NOT NULL,
+  shipping_kobo INTEGER NOT NULL DEFAULT 0, courier_collect INTEGER NOT NULL DEFAULT 0, total_kobo INTEGER NOT NULL,
   currency TEXT NOT NULL DEFAULT 'NGN',
   status TEXT NOT NULL DEFAULT 'pending_payment',
   payment_ref TEXT UNIQUE,
@@ -270,40 +271,44 @@ CREATE TABLE IF NOT EXISTS wa_messages (
 
 const COLLECTIONS = [
   ['new-arrivals', 'New Arrivals'],
-  ['women', 'Women'],
-  ['men', 'Men'],
   ['ready-to-wear', 'Ready-to-Wear'],
   ['bespoke', 'Bespoke'],
   ['accessories', 'Accessories'],
 ];
 
-// Shipping zones start inactive with no fee: ANKOO sets real fees in Admin → Shipping.
+// ANKOO's deliveries are handled by a courier service: the courier sets the delivery fee, so it is not charged
+// online (courier_collect). International delivery stays off until ANKOO confirms it.
+const COURIER_NOTE = 'Delivered by our courier partner. The delivery fee is not included in this payment; it is confirmed with you directly.';
 const ZONES = [
-  ['Akure', 'Delivery within Akure, Ondo State.', 'NG', 'Ondo', 'Akure', 1],
-  ['Lagos', 'Delivery within Lagos State.', 'NG', 'Lagos', '', 2],
-  ['Other Nigerian states', 'Delivery to other states in Nigeria.', 'NG', '', '', 3],
-  ['International', 'Delivery outside Nigeria, where supported.', 'INTL', '', '', 4],
+  // name, description, countries, states, cities, sort, active, courier_collect
+  ['Akure', COURIER_NOTE, 'NG', 'Ondo', 'Akure', 1, 1, 1],
+  ['Lagos', COURIER_NOTE, 'NG', 'Lagos', '', 2, 1, 1],
+  ['Other Nigerian states', COURIER_NOTE, 'NG', '', '', 3, 1, 1],
+  ['International', 'Delivery outside Nigeria, where supported.', 'INTL', '', '', 4, 0, 0],
 ];
 
 const RETURNS_POLICY = 'No returns on bespoke or personalised orders; defective items are assessed.';
 
 const PAGES = [
-  ['about', 'About ANKOO', `ANKOO is an African-inspired luxury fashion and lifestyle house, working from Akure, Ondo State, and Lagos.
+  ['about', 'About ÀNKÓÒ', `ÀNKÓÒ is a contemporary African menswear brand built around unity, identity, cultural pride and the reinterpretation of African heritage through modern luxury clothing.
 
-## Rooted in heritage
+## What we stand for
 
-Our work begins with African heritage and is expressed through contemporary design. Every piece is considered: its cut, its fabric, its finish.
+- Unity
+- Identity
+- Cultural pride
+- African heritage, reinterpreted through modern luxury clothing
 
-## Quiet luxury
+## ÌTÀN ÀNKÓÒ
 
-We believe in understated sophistication. Timeless elegance, premium craftsmanship and garments made to be worn for years.
+Our storytelling series, ÌTÀN ÀNKÓÒ, shares the stories behind the brand in our own words.
 
-## Cultural storytelling
+## Where to find us
 
-ANKOO tells stories through what we make. Our storytelling series, ÌTÀN ÀNKÓÒ, shares them in our own words.`, 1],
-  ['shipping', 'Delivery & Shipping', `We deliver to Akure, Lagos, other Nigerian states and selected international destinations.
+Sunshine Estate, Ilekun Oda, Akure, Ondo State, and Lagos, Nigeria.`, 0],
+  ['shipping', 'Delivery & Shipping', `We deliver to Akure, Lagos and other Nigerian states through our courier partner.
 
-Delivery fees are calculated at checkout from your delivery address. Where a delivery estimate is available for your area it is shown at checkout.
+The delivery fee is set by the courier and is not included in your online payment. It is confirmed with you directly after you place your order.
 
 For a specific question about your delivery, message us on WhatsApp with your order number.`, 1],
   ['returns', 'Returns', `${RETURNS_POLICY}
@@ -347,26 +352,27 @@ const DEFAULT_SETTINGS = {
   hero_text: 'Discover ANKOO, where African heritage meets contemporary expression through timeless fashion and thoughtful craftsmanship.',
   hero_cta1_label: 'Explore Collection', hero_cta1_url: '/shop',
   hero_cta2_label: 'Discover Our Story', hero_cta2_url: '/about',
-  story_title: 'A house rooted in heritage',
-  story_text: 'ANKOO is an African-inspired luxury fashion and lifestyle house from Akure and Lagos. Quiet luxury, timeless elegance and premium craftsmanship, told through our own stories.',
+  story_title: 'Unity. Identity. Cultural pride.',
+  story_text: 'ÀNKÓÒ is a contemporary African menswear brand built around unity, identity, cultural pride and the reinterpretation of African heritage through modern luxury clothing.',
   story_media_id: null,
   about_media_id: null,
   logo_media_id: null,
-  seo_title: 'ANKOO | African Luxury Fashion House, Akure & Lagos',
-  seo_description: 'ANKOO is an African-inspired luxury fashion and lifestyle brand from Akure and Lagos, Nigeria. Contemporary African fashion, bespoke tailoring and timeless craftsmanship.',
+  seo_title: 'ÀNKÓÒ | Contemporary African Menswear, Akure & Lagos',
+  seo_description: 'ÀNKÓÒ is a contemporary African menswear brand built around unity, identity, cultural pride and the reinterpretation of African heritage through modern luxury clothing. Akure and Lagos, Nigeria.',
   og_media_id: null,
-  business_email: '',
-  whatsapp_number: '',
+  business_email: 'phebho202@gmail.com',
+  whatsapp_number: '08165452482',
+  phone_number: '08165452482',
   instagram_handle: '',
   instagram_url: '', facebook_url: '', tiktok_url: '', youtube_url: '',
   locations: [
-    { city: 'Akure', region: 'Ondo State, Nigeria', address: '', hours: '', map_url: '' },
+    { city: 'Akure', region: 'Ondo State, Nigeria', address: 'Sunshine Estate, Ilekun Oda, Akure', hours: '', map_url: '' },
     { city: 'Lagos', region: 'Lagos, Nigeria', address: '', hours: '', map_url: '' },
   ],
   returns_policy: RETURNS_POLICY,
   support_greeting: 'Welcome to ANKOO. How can we help you today? You can ask about a piece, sizing, bespoke orders, delivery, or an existing order (send your order number, e.g. ANK-ABC123).',
   support_sizing: 'For sizing help, tell us the piece you are interested in and your usual size. You can also read our size guide: {site}/pages/size-guide',
-  support_delivery: 'We deliver to Akure, Lagos, other Nigerian states and selected international destinations. Delivery fees are calculated at checkout from your address. A member of our team will confirm details for your order.',
+  support_delivery: 'We deliver to Akure, Lagos and other Nigerian states through our courier partner. The delivery fee is set by the courier and confirmed with you directly; it is not included in your online payment.',
   support_bespoke: 'Thank you for your interest in a bespoke ANKOO piece. Please share what you would like made and the occasion, and a member of our team will continue with you about measurements and details.',
   support_handoff: 'Thank you. A member of the ANKOO team will reply to you here as soon as possible.',
   currency_rates: {},
@@ -381,8 +387,15 @@ function open(dbPath) {
   const db = new DatabaseSync(dbPath);
   db.exec('PRAGMA journal_mode = WAL; PRAGMA foreign_keys = ON; PRAGMA busy_timeout = 5000;');
   db.exec(SCHEMA);
+  migrate(db);
   seed(db);
   return db;
+}
+
+function migrate(db) {
+  const has = (t, c) => db.prepare(`PRAGMA table_info(${t})`).all().some((r) => r.name === c);
+  if (!has('shipping_zones', 'courier_collect')) db.exec('ALTER TABLE shipping_zones ADD COLUMN courier_collect INTEGER NOT NULL DEFAULT 0');
+  if (!has('orders', 'courier_collect')) db.exec('ALTER TABLE orders ADD COLUMN courier_collect INTEGER NOT NULL DEFAULT 0');
 }
 
 function seed(db) {
@@ -393,7 +406,7 @@ function seed(db) {
     COLLECTIONS.forEach(([slug, name], i) => c.run(slug, name, i));
   }
   if (!db.prepare('SELECT 1 FROM shipping_zones LIMIT 1').get()) {
-    const z = db.prepare('INSERT INTO shipping_zones (name, description, countries, states, cities, sort) VALUES (?, ?, ?, ?, ?, ?)');
+    const z = db.prepare('INSERT INTO shipping_zones (name, description, countries, states, cities, sort, active, courier_collect) VALUES (?, ?, ?, ?, ?, ?, ?, ?)');
     for (const r of ZONES) z.run(...r);
   }
   const p = db.prepare('INSERT OR IGNORE INTO pages (slug, title, body, needs_review, updated_at) VALUES (?, ?, ?, ?, ?)');

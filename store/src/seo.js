@@ -20,6 +20,7 @@ function organization(ctx) {
   };
   if (logo) o.logo = abs(ctx, catalog.mediaUrl(logo));
   if (s.business_email) o.email = s.business_email;
+  if (s.phone_number) o.telephone = `+${require('./whatsapp').normalizeNumber(s.phone_number)}`;
   return o;
 }
 function website(ctx) {

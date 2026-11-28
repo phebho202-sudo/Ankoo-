@@ -105,7 +105,7 @@ test('admin can upload media and create a product with variants', async () => {
   const bad = await admin.postJson('/admin/media/upload', { data: Buffer.from('<html><script>alert(1)</script></html>').toString('base64') });
   assert.equal(bad.status, 400);
 
-  const men = database.prepare("SELECT id FROM collections WHERE slug = 'men'").get().id;
+  const men = database.prepare("SELECT id FROM collections WHERE slug = 'ready-to-wear'").get().id;
   const save = await admin.post('/admin/products/new', {
     name: 'Ìtàn Agbada <script>x</script>', status: 'active', price_kobo: '250000', description: 'Hand-finished.',
     'images[]': String(media.id), 'collections[]': String(men),
@@ -123,7 +123,7 @@ test('admin can upload media and create a product with variants', async () => {
   assert.ok(!page.text.includes('<script>x</script>'), 'product name must be escaped');
   assert.match(page.text, /"priceCurrency":"NGN","price":"250000.00"/);
   assert.match(page.text, /₦250,000/);
-  const listing = await client().get('/collections/men');
+  const listing = await client().get('/collections/ready-to-wear');
   assert.match(listing.text, /Ìtàn Agbada/);
   assert.match((await client().get('/sitemap.xml')).text, new RegExp(`/product/${p.slug}`));
   assert.match((await client().get('/feeds/products.csv')).text, /250000\.00 NGN/);
@@ -144,6 +144,7 @@ test('full checkout: discount, shipping zone, payment, stock and emails', async 
   // Admin: discount code and a delivery fee for Lagos.
   await admin.post('/admin/discounts/new', { code: 'welcome10', kind: 'percent', percent: '10', active: '1' });
   const lagos = database.prepare("SELECT id FROM shipping_zones WHERE name = 'Lagos'").get().id;
+  // Lagos switched from courier-handled to a fixed online fee for this test.
   const z = await admin.post(`/admin/shipping/${lagos}`, { name: 'Lagos', countries: 'NG', states: 'Lagos', fee_kobo: '5000', active: '1', sort: '2' });
   assert.equal(z.status, 303, z.text);
 
@@ -156,8 +157,12 @@ test('full checkout: discount, shipping zone, payment, stock and emails', async 
   // Delivery options appear only for configured zones.
   const quote = await c.postJson('/checkout/quote', { country: 'NG', state_ng: 'Lagos', city: 'Ikeja' });
   assert.match(JSON.parse(quote.text).options, /Lagos/);
-  const none = await c.postJson('/checkout/quote', { country: 'NG', state_ng: 'Kano', city: 'Kano' });
-  assert.match(JSON.parse(none.text).options, /not yet available/);
+  const kano = JSON.parse((await c.postJson('/checkout/quote', { country: 'NG', state_ng: 'Kano', city: 'Kano' })).text);
+  assert.match(kano.options, /Other Nigerian states/);
+  assert.match(kano.options, /Set by courier/);
+  assert.match(kano.totals, /Paid to courier/);
+  const abroad = await c.postJson('/checkout/quote', { country: 'GB', state_intl: 'London', city: 'London' });
+  assert.match(JSON.parse(abroad.text).options, /not yet available/);
 
   const co = await c.post('/checkout', {
     name: 'Ada Buyer', email: 'buyer@example.com', phone: '+2348030000000', country: 'NG', state_ng: 'Lagos',
@@ -281,4 +286,33 @@ test('journal publishes ÌTÀN ÀNKÓÒ episodes with embedded video', async () 
   assert.equal(page.status, 200);
   assert.match(page.text, /youtube-nocookie\.com\/embed\/dQw4w9WgXcQ/);
   assert.match((await client().get('/about')).text, /Episode One/);
+});
+
+test('courier-handled delivery is not charged online and is recorded on the order', async () => {
+  database.prepare('UPDATE variants SET stock = 5 WHERE product_id = ?').run(productId);
+  const c = client();
+  await c.get('/');
+  await c.post('/cart/add', { product_id: productId, size: 'M', colour: 'Forest Green', qty: 1 });
+  const zone = database.prepare("SELECT id FROM shipping_zones WHERE name = 'Other Nigerian states'").get().id;
+  const co = await c.post('/checkout', {
+    name: 'Kano Buyer', email: 'kano@example.com', phone: '08030000002', country: 'NG', state_ng: 'Kano',
+    city: 'Kano', line: '2 Zoo Road', zone: String(zone), agree: '1',
+  });
+  assert.equal(co.status, 303, co.text.slice(0, 300));
+  const o = database.prepare('SELECT * FROM orders ORDER BY id DESC').get();
+  assert.equal(o.courier_collect, 1);
+  assert.equal(o.shipping_kobo, 0);
+  assert.equal(o.total_kobo, 25000000);
+  const page = await c.get(`/order/${o.number}?k=${o.access_key}`);
+  assert.match(page.text, /Paid to courier/);
+});
+
+test('contact details and brand story are set', async () => {
+  const contact = await client().get('/contact');
+  assert.match(contact.text, /wa\.me\/2348165452482/);
+  assert.match(contact.text, /tel:\+2348165452482/);
+  assert.match(contact.text, /phebho202@gmail\.com/);
+  assert.match(contact.text, /Sunshine Estate, Ilekun Oda, Akure/);
+  assert.match((await client().get('/about')).text, /contemporary African menswear brand built around unity, identity, cultural pride/);
+  assert.equal((await client().get('/collections/women')).status, 404);
 });

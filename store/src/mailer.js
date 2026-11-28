@@ -49,7 +49,7 @@ function itemsTable(items) {
 }
 function totals(o) {
   const row = (l, v, b) => `<tr><td style="padding:3px 0${b ? ';font-weight:bold' : ''}">${l}</td><td align="right" style="padding:3px 0${b ? ';font-weight:bold' : ''}">${v}</td></tr>`;
-  return `<table width="100%" cellpadding="0" cellspacing="0">${row('Subtotal', naira(o.subtotal_kobo))}${o.discount_kobo ? row(`Discount (${esc(o.discount_code)})`, `−${naira(o.discount_kobo)}`) : ''}${row(`Delivery: ${esc(o.zone_name)}`, naira(o.shipping_kobo))}${row('Total', naira(o.total_kobo), true)}</table>`;
+  return `<table width="100%" cellpadding="0" cellspacing="0">${row('Subtotal', naira(o.subtotal_kobo))}${o.discount_kobo ? row(`Discount (${esc(o.discount_code)})`, `−${naira(o.discount_kobo)}`) : ''}${row(`Delivery: ${esc(o.zone_name)}`, o.courier_collect ? 'Paid to courier' : naira(o.shipping_kobo))}${row('Total', naira(o.total_kobo), true)}</table>`;
 }
 const button = (href, label) => `<p style="margin:24px 0"><a href="${esc(href)}" style="background:#16301F;color:#F5F0E6;padding:14px 24px;text-decoration:none;letter-spacing:2px;font-size:12px;text-transform:uppercase">${esc(label)}</a></p>`;
 

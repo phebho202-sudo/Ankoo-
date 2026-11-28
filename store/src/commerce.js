@@ -119,14 +119,14 @@ function specificity(z) { return (list(z.cities).length ? 4 : 0) + (list(z.state
 
 // Returns the delivery options for an address: the most specific matching zones, plus pickup options.
 function shippingOptions(db, address) {
-  const zones = db.prepare('SELECT * FROM shipping_zones WHERE active = 1 AND fee_kobo IS NOT NULL ORDER BY sort, id').all()
+  const zones = db.prepare('SELECT * FROM shipping_zones WHERE active = 1 AND (fee_kobo IS NOT NULL OR courier_collect = 1) ORDER BY sort, id').all()
     .filter((z) => zoneMatches(z, address));
   const delivery = zones.filter((z) => !z.is_pickup);
   const best = Math.max(-1, ...delivery.map(specificity));
   return [...delivery.filter((z) => specificity(z) === best), ...zones.filter((z) => z.is_pickup)];
 }
 function shippingFee(zone, afterDiscount, discount) {
-  if (!zone) return 0;
+  if (!zone || zone.courier_collect) return 0;
   if (discount && discount.kind === 'free_shipping') return 0;
   if (zone.free_over_kobo && afterDiscount >= zone.free_over_kobo) return 0;
   return zone.fee_kobo || 0;
@@ -145,7 +145,7 @@ function quote(db, cart, { discountCode, zoneId, address } = {}) {
   return {
     subtotal, discount, discountError: dc.error || '', discountKobo, options, zone,
     shipping, total: after + shipping,
-    optionsView: options.map((z) => ({ id: z.id, name: z.name, description: z.description, eta: z.eta_text, pickup: !!z.is_pickup, fee: shippingFee(z, after, discount) })),
+    optionsView: options.map((z) => ({ id: z.id, name: z.name, description: z.description, eta: z.eta_text, pickup: !!z.is_pickup, courier: !!z.courier_collect, fee: shippingFee(z, after, discount) })),
   };
 }
 
@@ -177,12 +177,12 @@ function createOrder(db, { cart, user, customer, address, zone, q, note, measure
     const number = orderNumber(db);
     const t = now();
     const r = db.prepare(`INSERT INTO orders (number, access_key, user_id, cart_id, email, phone, name, address_line, city, state, country, postcode,
-        zone_id, zone_name, subtotal_kobo, discount_kobo, discount_code, shipping_kobo, total_kobo, status, payment_ref,
+        zone_id, zone_name, subtotal_kobo, discount_kobo, discount_code, shipping_kobo, courier_collect, total_kobo, status, payment_ref,
         customer_note, measurements, created_at, updated_at)
-      VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, 'pending_payment', ?, ?, ?, ?, ?)`).run(
+      VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, 'pending_payment', ?, ?, ?, ?, ?)`).run(
       number, token(18), user ? user.id : null, cart.id, customer.email, customer.phone, customer.name,
       address.line, address.city, address.state, address.country, address.postcode,
-      zone.id, zone.name, q.subtotal, q.discountKobo, q.discount ? q.discount.code : null, q.shipping, q.total,
+      zone.id, zone.name, q.subtotal, q.discountKobo, q.discount ? q.discount.code : null, q.shipping, zone.courier_collect ? 1 : 0, q.total,
       `${number}-${token(6)}`, note || '', measurements || '', t, t,
     );
     const orderId = Number(r.lastInsertRowid);
