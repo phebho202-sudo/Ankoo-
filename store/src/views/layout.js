@@ -47,7 +47,7 @@ function picture(m, { alt = '', sizes = '100vw', cls = '', eager = false, small 
 function logo(ctx, cls = '') {
   const m = catalog.getMedia(ctx.db, ctx.settings.logo_media_id);
   if (m) return html`<img class="logo-img ${cls}" src="${catalog.mediaUrl(m)}" alt="${ctx.settings.brand_name || 'ANKOO'}">`;
-  return html`<span class="wordmark ${cls}">${ctx.settings.brand_name || 'ANKOO'}</span>`;
+  return html`<span class="logo-mark ${cls}" role="img" aria-label="${ctx.settings.brand_name || 'ANKOO'}"></span>`;
 }
 
 function productCard(ctx, p, { sizes = '(min-width: 1000px) 25vw, 50vw' } = {}) {
@@ -98,7 +98,7 @@ function layout(ctx, o) {
   const description = o.description || s.seo_description || '';
   const canonical = `${ctx.site}${o.canonical || ctx.path}`;
   const ogMedia = o.image || (s.og_media_id ? catalog.mediaUrl(catalog.getMedia(ctx.db, s.og_media_id)) : '');
-  const ogImage = ogMedia ? (ogMedia.startsWith('http') ? ogMedia : `${ctx.site}${ogMedia}`) : `${ctx.site}/assets/img/ankoo-studio-mural.webp`;
+  const ogImage = ogMedia ? (ogMedia.startsWith('http') ? ogMedia : `${ctx.site}${ogMedia}`) : `${ctx.site}/assets/img/og-default.png`;
   const nav = catalog.collections(ctx.db, { navOnly: true });
   const count = ctx.cartCount();
   const wa = whatsapp.link(s, o.waText || `Hello ANKOO, I have an enquiry${ctx.path !== '/' ? ` about ${ctx.site}${ctx.path}` : ''}.`);
@@ -115,7 +115,7 @@ function layout(ctx, o) {
 <meta name="description" content="${description}">
 <link rel="canonical" href="${canonical}">
 ${o.noindex ? raw('<meta name="robots" content="noindex, nofollow">') : ''}
-<meta name="theme-color" content="#16301F">
+<meta name="theme-color" content="#034915">
 <meta property="og:site_name" content="${brand}">
 <meta property="og:type" content="${o.ogType || 'website'}">
 <meta property="og:title" content="${o.title || s.seo_title || brand}">
@@ -177,7 +177,7 @@ ${s.announcement ? html`<div class="announce">${s.announcement}</div>` : ''}
 
 <div class="mobile-menu" id="mobile-menu" hidden>
   <div class="mobile-menu-head">
-    <span class="wordmark">${brand}</span>
+    ${logo(ctx)}
     <button class="icon-btn" type="button" aria-label="Close menu" data-menu-close>${icons.close}</button>
   </div>
   <nav aria-label="Mobile">

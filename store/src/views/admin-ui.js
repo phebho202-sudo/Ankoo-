@@ -23,7 +23,7 @@ function shell(ctx, { title, body, actions = '' }) {
 <link rel="stylesheet" href="${ctx.asset('css/admin.css')}">
 <meta name="csrf" content="${ctx.csrf}">
 </head><body class="admin">
-<header class="a-top"><button class="a-menu" type="button" aria-label="Menu" data-a-menu>☰</button><a class="a-brand" href="/admin">ANKOO <span>Admin</span></a><a class="a-view" href="/" target="_blank">View site ↗</a></header>
+<header class="a-top"><button class="a-menu" type="button" aria-label="Menu" data-a-menu>☰</button><a class="a-brand" href="/admin"><span class="a-logo" role="img" aria-label="ankoo"></span><span>Admin</span></a><a class="a-view" href="/" target="_blank">View site ↗</a></header>
 <div class="a-wrap">
 <nav class="a-nav" data-a-nav>
   ${NAV.map(([group, links]) => html`<p>${group}</p><ul>${links.map(([h, l]) => html`<li><a href="${h}" class="${isOn(h) ? 'on' : ''}">${l}${badge(h)}</a></li>`)}</ul>`)}

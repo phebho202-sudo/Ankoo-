@@ -129,7 +129,6 @@ function deleteMediaFiles(m) {
 function checklist(ctx) {
   const s = ctx.settings; const db = ctx.db;
   return [
-    ['Upload the ANKOO logo', Boolean(s.logo_media_id), '/admin/settings'],
     ['Add your WhatsApp number', Boolean(s.whatsapp_number), '/admin/settings'],
     ['Add your verified business email', Boolean(s.business_email), '/admin/settings'],
     ['Add Instagram, Facebook and TikTok links', Boolean(s.instagram_url || s.facebook_url || s.tiktok_url), '/admin/settings'],
@@ -784,7 +783,7 @@ ${wa ? html`<p><a class="a-btn a-btn-sm" href="https://wa.me/${wa}" target="_bla
   const SETTINGS_GROUPS = [
     ['Brand', [
       { name: 'brand_name', label: 'Brand name', maxlength: 40 },
-      { name: 'logo_media_id', label: 'Logo (SVG or transparent PNG)', type: 'media', help: 'Without a logo, the ANKOO wordmark is set in the brand typeface.' },
+      { name: 'logo_media_id', label: 'Replacement logo (optional)', type: 'media', help: 'The official ànkoo logo is built in and changes colour automatically (green on light backgrounds, white on photographs). Only upload a file here to replace it.' },
     ]],
     ['Contact & social', [
       { name: 'business_email', label: 'Business email (verified)', type: 'email', maxlength: 200, help: 'Shown on the Contact page; receives contact-form messages.' },

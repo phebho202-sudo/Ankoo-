@@ -18,7 +18,7 @@ function organization(ctx) {
     address: (s.locations || []).map((l) => ({ '@type': 'PostalAddress', addressLocality: l.city, streetAddress: l.address || undefined, addressCountry: 'NG' })),
     currenciesAccepted: 'NGN',
   };
-  if (logo) o.logo = abs(ctx, catalog.mediaUrl(logo));
+  o.logo = logo ? abs(ctx, catalog.mediaUrl(logo)) : `${ctx.site}/assets/img/ankoo-logo-green.png`;
   if (s.business_email) o.email = s.business_email;
   if (s.phone_number) o.telephone = `+${require('./whatsapp').normalizeNumber(s.phone_number)}`;
   return o;

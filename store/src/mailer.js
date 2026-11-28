@@ -33,13 +33,13 @@ function layout(title, bodyHtml, site) {
   return `<!doctype html><html><body style="margin:0;background:#F5F0E6;font-family:Helvetica,Arial,sans-serif;color:#1B1C18">
 <table width="100%" cellpadding="0" cellspacing="0" style="background:#F5F0E6;padding:32px 12px"><tr><td align="center">
 <table width="100%" cellpadding="0" cellspacing="0" style="max-width:560px;background:#ffffff">
-<tr><td style="background:#16301F;padding:28px;text-align:center;color:#F5F0E6;font-family:Georgia,serif;font-size:26px;letter-spacing:8px">ANKOO</td></tr>
+<tr><td style="background:#034915;padding:28px;text-align:center"><img src="${esc(site)}/assets/img/ankoo-logo.png" width="150" alt="ankoo" style="display:inline-block;width:150px;height:auto;border:0"></td></tr>
 <tr><td style="padding:32px 28px;font-size:15px;line-height:1.6">
 <h1 style="font-family:Georgia,serif;font-weight:normal;font-size:24px;margin:0 0 16px">${esc(title)}</h1>
 ${bodyHtml}
 </td></tr>
 <tr><td style="padding:20px 28px;border-top:1px solid #EDE6D8;font-size:12px;color:#6B6A62;text-align:center">
-ANKOO · Akure &amp; Lagos, Nigeria<br><a href="${esc(site)}" style="color:#16301F">${esc(site.replace(/^https?:\/\//, ''))}</a>
+ANKOO · Akure &amp; Lagos, Nigeria<br><a href="${esc(site)}" style="color:#034915">${esc(site.replace(/^https?:\/\//, ''))}</a>
 </td></tr></table></td></tr></table></body></html>`;
 }
 function itemsTable(items) {
@@ -51,7 +51,7 @@ function totals(o) {
   const row = (l, v, b) => `<tr><td style="padding:3px 0${b ? ';font-weight:bold' : ''}">${l}</td><td align="right" style="padding:3px 0${b ? ';font-weight:bold' : ''}">${v}</td></tr>`;
   return `<table width="100%" cellpadding="0" cellspacing="0">${row('Subtotal', naira(o.subtotal_kobo))}${o.discount_kobo ? row(`Discount (${esc(o.discount_code)})`, `−${naira(o.discount_kobo)}`) : ''}${row(`Delivery: ${esc(o.zone_name)}`, o.courier_collect ? 'Paid to courier' : naira(o.shipping_kobo))}${row('Total', naira(o.total_kobo), true)}</table>`;
 }
-const button = (href, label) => `<p style="margin:24px 0"><a href="${esc(href)}" style="background:#16301F;color:#F5F0E6;padding:14px 24px;text-decoration:none;letter-spacing:2px;font-size:12px;text-transform:uppercase">${esc(label)}</a></p>`;
+const button = (href, label) => `<p style="margin:24px 0"><a href="${esc(href)}" style="background:#034915;color:#F5F0E6;padding:14px 24px;text-decoration:none;letter-spacing:2px;font-size:12px;text-transform:uppercase">${esc(label)}</a></p>`;
 
 function orderConfirmation(db, site, order, items) {
   const link = `${site}/order/${order.number}?k=${order.access_key}`;
