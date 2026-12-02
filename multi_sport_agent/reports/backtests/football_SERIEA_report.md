@@ -1,6 +1,6 @@
 # Backtest – football / SERIEA
 
-* Generated: 2026-12-02T16:43:17.325817+00:00
+* Generated: 2026-12-02T17:58:19.368351+00:00
 * Predicted period: 2024-08-01 → 2026-12-01 (890 matches)
 * Validation (weights/calibration learned): 2024-08-17 → 2025-05-09
 * Test (reported below): 2025-05-09 → 2026-11-30
@@ -46,10 +46,10 @@ is at or above the band's lower edge.
 
 | bucket | n | mean_pred | hit_rate | hit_lo90 | hit_hi90 | supported |
 |---|---|---|---|---|---|---|
-| 0.60-0.65 | 628 | 0.6279 | 0.6783 | 0.6470 | 0.7082 | True |
-| 0.65-0.75 | 2825 | 0.7040 | 0.7175 | 0.7034 | 0.7312 | True |
-| 0.75-0.85 | 1812 | 0.7881 | 0.8107 | 0.7951 | 0.8254 | True |
-| 0.85-1.00 | 1206 | 0.9090 | 0.9320 | 0.9191 | 0.9430 | True |
+| 0.60-0.65 | 612 | 0.6284 | 0.6667 | 0.6346 | 0.6972 | True |
+| 0.65-0.75 | 2814 | 0.7041 | 0.7129 | 0.6986 | 0.7267 | True |
+| 0.75-0.85 | 1832 | 0.7886 | 0.8057 | 0.7900 | 0.8204 | True |
+| 0.85-1.00 | 1330 | 0.9090 | 0.9331 | 0.9209 | 0.9435 | True |
 
 ## Betting simulation (opening prices, flat 1-unit stakes, edge ≥ 2%)
 

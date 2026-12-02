@@ -83,31 +83,37 @@ multi_sport_agent/
 | Run | Test period | Matches | Ensemble Brier* | Base-rate Brier* | Bookmaker Brier (1X2/ML home)** | Bands supported |
 |---|---|---|---|---|---|---|
 | basketball_NBA | 2026-01-24 → 2026-12-02 | 1629 | 0.1969 | 0.2181 | n/a | 3/4 |
+| basketball_NCAAM | 2026-02-02 → 2026-12-02 | 6094 | 0.1914 | 0.2176 | n/a | 4/4 |
 | basketball_WNBA | 2025-09-08 → 2026-11-01 | 662 | 0.1972 | 0.2165 | n/a | 3/4 |
-| football_BUNDES | 2025-05-04 → 2026-11-29 | 711 | 0.1852 | 0.1973 | 0.2012 (ensemble 0.2050) | 4/4 |
-| football_CHAMP | 2025-04-12 → 2026-11-29 | 1316 | 0.1945 | 0.1961 | 0.2307 (ensemble 0.2381) | 4/4 |
-| football_EPL | 2025-05-16 → 2026-11-29 | 880 | 0.1923 | 0.2001 | 0.2178 (ensemble 0.2236) | 4/4 |
-| football_EREDIV | 2025-05-10 → 2026-11-29 | 733 | 0.1807 | 0.1930 | 0.2120 (ensemble 0.2133) | 3/4 |
-| football_LALIGA | 2025-05-13 → 2026-11-30 | 899 | 0.1833 | 0.1962 | 0.2086 (ensemble 0.2157) | 4/4 |
-| football_LIGUE1 | 2025-04-19 → 2026-11-29 | 720 | 0.1940 | 0.2024 | 0.2184 (ensemble 0.2271) | 4/4 |
-| football_MLS | 2025-09-17 → 2026-11-29 | 1055 | 0.1891 | 0.1945 | n/a | 4/4 |
-| football_PRIMEIRA | 2025-04-29 → 2026-11-30 | 713 | 0.1809 | 0.2005 | 0.1860 (ensemble 0.1876) | 3/4 |
-| football_SERIEA | 2025-05-09 → 2026-11-30 | 890 | 0.1883 | 0.2011 | 0.1997 (ensemble 0.2067) | 4/4 |
+| football_BUNDES | 2025-05-04 → 2026-11-29 | 711 | 0.1846 | 0.1973 | 0.2012 (ensemble 0.2050) | 4/4 |
+| football_CHAMP | 2025-04-12 → 2026-11-29 | 1316 | 0.1938 | 0.1961 | 0.2307 (ensemble 0.2377) | 4/4 |
+| football_EPL | 2025-05-16 → 2026-11-29 | 880 | 0.1917 | 0.2001 | 0.2178 (ensemble 0.2236) | 4/4 |
+| football_EREDIV | 2025-05-10 → 2026-11-29 | 733 | 0.1800 | 0.1930 | 0.2120 (ensemble 0.2133) | 3/4 |
+| football_INTL | 2025-06-10 → 2026-11-17 | 2886 | 0.1736 | 0.2050 | n/a | 4/4 |
+| football_LALIGA | 2025-05-13 → 2026-11-30 | 899 | 0.1826 | 0.1962 | 0.2086 (ensemble 0.2157) | 4/4 |
+| football_LIGUE1 | 2025-04-19 → 2026-11-29 | 720 | 0.1935 | 0.2024 | 0.2184 (ensemble 0.2271) | 3/4 |
+| football_MLS | 2025-09-17 → 2026-11-29 | 1055 | 0.1885 | 0.1945 | n/a | 4/4 |
+| football_PRIMEIRA | 2025-04-29 → 2026-11-30 | 713 | 0.1801 | 0.2005 | 0.1860 (ensemble 0.1876) | 3/4 |
+| football_SAUDI | 2025-12-29 → 2026-11-28 | 521 | 0.1802 | 0.2027 | n/a | 3/4 |
+| football_SERIEA | 2025-05-09 → 2026-11-30 | 890 | 0.1875 | 0.2011 | 0.1997 (ensemble 0.2067) | 4/4 |
+| football_UCL | 2026-01-28 → 2026-11-25 | 276 | 0.1790 | 0.1969 | n/a | 3/4 |
+| football_UEL | 2026-02-19 → 2026-11-26 | 272 | 0.1941 | 0.2031 | n/a | 4/4 |
 
 Brier score, lower is better (pooled across all evaluated markets for the ensemble/base-rate columns;
 home-win market only for the bookmaker column).
 
 What this shows – plainly:
 
-* The ensemble **beats league base rates in every competition** tested, and its probability bands are
-  well calibrated (observed hit rates within a few points of the predictions). Under the strict rule
-  (90% lower bound must reach the band's floor) two bands fail and carry warnings live: 60–65% in the
-  Eredivisie and Primeira Liga (≈62.7% hit rate, but the interval dips below 60%) and 85%+ in NBA/WNBA
-  (only 24 and 4 cases).
-* **Bookmaker opening prices are better than the models on the home-win market in every league**
-  (by 0.001–0.009 Brier). The models do not "beat the market"; betting simulations show ROI
-  confidence intervals that include zero. Treat any "edge" flag sceptically.
-* Gains over base rates are smallest in the English Championship and MLS.
+* The ensemble **beats league base rates in all 16 competitions** tested. The smallest gains are in
+  the English Championship (0.1938 vs 0.1961) and MLS (0.1885 vs 0.1945).
+* Probability bands are generally well calibrated. Under the strict rule (the 90% lower bound of the
+  hit rate must reach the band's floor) these bands fail and therefore carry a warning when used live:
+  60–65% in Eredivisie, Ligue 1, Primeira Liga (hit rates ≈62.5–63%, intervals dip just below 60%)
+  and Saudi Pro League (60.7%); 65–75% in the Champions League (66.4% observed vs 69.9% predicted –
+  over-confident); 85%+ in NBA and WNBA (only 24 and 4 cases).
+* **Bookmaker opening prices are better than the models on the home-win market in every league with
+  price history** (by 0.001–0.009 Brier). The models do not "beat the market"; betting simulations
+  give ROI confidence intervals that include zero. Treat any "edge" flag sceptically.
 * Player projections (NBA, 8,481 player-games): points/rebounds close to calibrated but slightly
   conservative; assist over-probabilities for low-assist players are too low.
 

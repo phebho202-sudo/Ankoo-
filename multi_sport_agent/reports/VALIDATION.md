@@ -8,16 +8,21 @@ earlier VALIDATION part). Brier score: lower is better. `bookmaker` = opening pr
 | Run | Test period | Matches | Ensemble Brier* | Base-rate Brier* | Bookmaker Brier (1X2/ML home)** | Bands supported |
 |---|---|---|---|---|---|---|
 | basketball_NBA | 2026-01-24 → 2026-12-02 | 1629 | 0.1969 | 0.2181 | n/a | 3/4 |
+| basketball_NCAAM | 2026-02-02 → 2026-12-02 | 6094 | 0.1914 | 0.2176 | n/a | 4/4 |
 | basketball_WNBA | 2025-09-08 → 2026-11-01 | 662 | 0.1972 | 0.2165 | n/a | 3/4 |
-| football_BUNDES | 2025-05-04 → 2026-11-29 | 711 | 0.1852 | 0.1973 | 0.2012 (ensemble 0.2050) | 4/4 |
-| football_CHAMP | 2025-04-12 → 2026-11-29 | 1316 | 0.1945 | 0.1961 | 0.2307 (ensemble 0.2381) | 4/4 |
-| football_EPL | 2025-05-16 → 2026-11-29 | 880 | 0.1923 | 0.2001 | 0.2178 (ensemble 0.2236) | 4/4 |
-| football_EREDIV | 2025-05-10 → 2026-11-29 | 733 | 0.1807 | 0.1930 | 0.2120 (ensemble 0.2133) | 3/4 |
-| football_LALIGA | 2025-05-13 → 2026-11-30 | 899 | 0.1833 | 0.1962 | 0.2086 (ensemble 0.2157) | 4/4 |
-| football_LIGUE1 | 2025-04-19 → 2026-11-29 | 720 | 0.1940 | 0.2024 | 0.2184 (ensemble 0.2271) | 4/4 |
-| football_MLS | 2025-09-17 → 2026-11-29 | 1055 | 0.1891 | 0.1945 | n/a | 4/4 |
-| football_PRIMEIRA | 2025-04-29 → 2026-11-30 | 713 | 0.1809 | 0.2005 | 0.1860 (ensemble 0.1876) | 3/4 |
-| football_SERIEA | 2025-05-09 → 2026-11-30 | 890 | 0.1883 | 0.2011 | 0.1997 (ensemble 0.2067) | 4/4 |
+| football_BUNDES | 2025-05-04 → 2026-11-29 | 711 | 0.1846 | 0.1973 | 0.2012 (ensemble 0.2050) | 4/4 |
+| football_CHAMP | 2025-04-12 → 2026-11-29 | 1316 | 0.1938 | 0.1961 | 0.2307 (ensemble 0.2377) | 4/4 |
+| football_EPL | 2025-05-16 → 2026-11-29 | 880 | 0.1917 | 0.2001 | 0.2178 (ensemble 0.2236) | 4/4 |
+| football_EREDIV | 2025-05-10 → 2026-11-29 | 733 | 0.1800 | 0.1930 | 0.2120 (ensemble 0.2133) | 3/4 |
+| football_INTL | 2025-06-10 → 2026-11-17 | 2886 | 0.1736 | 0.2050 | n/a | 4/4 |
+| football_LALIGA | 2025-05-13 → 2026-11-30 | 899 | 0.1826 | 0.1962 | 0.2086 (ensemble 0.2157) | 4/4 |
+| football_LIGUE1 | 2025-04-19 → 2026-11-29 | 720 | 0.1935 | 0.2024 | 0.2184 (ensemble 0.2271) | 3/4 |
+| football_MLS | 2025-09-17 → 2026-11-29 | 1055 | 0.1885 | 0.1945 | n/a | 4/4 |
+| football_PRIMEIRA | 2025-04-29 → 2026-11-30 | 713 | 0.1801 | 0.2005 | 0.1860 (ensemble 0.1876) | 3/4 |
+| football_SAUDI | 2025-12-29 → 2026-11-28 | 521 | 0.1802 | 0.2027 | n/a | 3/4 |
+| football_SERIEA | 2025-05-09 → 2026-11-30 | 890 | 0.1875 | 0.2011 | 0.1997 (ensemble 0.2067) | 4/4 |
+| football_UCL | 2026-01-28 → 2026-11-25 | 276 | 0.1790 | 0.1969 | n/a | 3/4 |
+| football_UEL | 2026-02-19 → 2026-11-26 | 272 | 0.1941 | 0.2031 | n/a | 4/4 |
 
 \* pooled over markets with both ensemble and base-rate predictions. \*\* bookmaker baseline exists only where historical prices are available (football-data.co.uk leagues).
 
@@ -35,7 +40,7 @@ Interpretation: points and rebounds are close to calibrated but slightly conserv
 
 ## Backtest – basketball / NBA
 
-* Generated: 2026-12-02T16:55:27.929484+00:00
+* Generated: 2026-12-02T18:12:02.826022+00:00
 * Predicted period: 2025-10-20 → 2027-01-02 (1629 matches)
 * Validation (weights/calibration learned): 2025-10-21 → 2026-01-24
 * Test (reported below): 2026-01-24 → 2026-12-02
@@ -77,8 +82,8 @@ is at or above the band's lower edge.
 
 | bucket | n | mean_pred | hit_rate | hit_lo90 | hit_hi90 | supported |
 |---|---|---|---|---|---|---|
-| 0.60-0.65 | 903 | 0.6239 | 0.6368 | 0.6101 | 0.6626 | True |
-| 0.65-0.75 | 1016 | 0.6934 | 0.7274 | 0.7038 | 0.7497 | True |
+| 0.60-0.65 | 905 | 0.6239 | 0.6398 | 0.6131 | 0.6656 | True |
+| 0.65-0.75 | 1012 | 0.6934 | 0.7263 | 0.7026 | 0.7487 | True |
 | 0.75-0.85 | 316 | 0.7883 | 0.8133 | 0.7746 | 0.8466 | True |
 | 0.85-1.00 | 24 | 0.8655 | 0.8750 | 0.7251 | 0.9489 | False |
 
@@ -91,15 +96,78 @@ _no data_
 | period | model | n | brier | log_loss | accuracy | ece | mean_pred | hit_rate |
 |---|---|---|---|---|---|---|---|---|
 | 2025-26 | base_rate | 6534 | 0.2503 | 0.6937 | 0.5162 | 0.0152 | 0.5004 | 0.4972 |
-| 2025-26 | ensemble_calibrated | 6534 | 0.2168 | 0.6237 | 0.6618 | 0.0555 | 0.4987 | 0.4972 |
+| 2025-26 | ensemble_calibrated | 6534 | 0.2168 | 0.6237 | 0.6618 | 0.0555 | 0.4985 | 0.4972 |
 | 2025-26 | ensemble_weighted | 6534 | 0.2164 | 0.6230 | 0.6619 | 0.0551 | 0.4973 | 0.4972 |
 | 2026-27 | base_rate | 3110 | 0.2507 | 0.6947 | 0.5154 | 0.0304 | 0.4893 | 0.4807 |
-| 2026-27 | ensemble_calibrated | 3110 | 0.2385 | 0.6691 | 0.5904 | 0.0406 | 0.5019 | 0.4807 |
+| 2026-27 | ensemble_calibrated | 3110 | 0.2385 | 0.6691 | 0.5904 | 0.0406 | 0.5018 | 0.4807 |
 | 2026-27 | ensemble_weighted | 3110 | 0.2381 | 0.6681 | 0.5936 | 0.0398 | 0.5006 | 0.4807 |
+
+## Backtest – basketball / NCAAM
+
+* Generated: 2026-12-02T18:17:47.590187+00:00
+* Predicted period: 2025-12-01 → 2026-12-05 (6094 matches)
+* Validation (weights/calibration learned): 2025-12-01 → 2026-02-02
+* Test (reported below): 2026-02-02 → 2026-12-02
+* Refit every 7 days (ML every 28 days); no look-ahead.
+
+### Headline (TEST period; markets produced by every model, pooled)
+
+| model | markets | n | brier | log_loss | accuracy |
+|---|---|---|---|---|---|
+| xgboost | 3.0000 | 10344.0 | 0.1898 | 0.5578 | 0.7036 |
+| logistic | 3.0000 | 10344.0 | 0.1898 | 0.5575 | 0.7011 |
+| ensemble_weighted | 3.0000 | 10344.0 | 0.1950 | 0.5724 | 0.6957 |
+| ensemble_calibrated | 3.0000 | 10344.0 | 0.1950 | 0.5724 | 0.6957 |
+| ensemble_equal | 3.0000 | 10344.0 | 0.1967 | 0.5771 | 0.6939 |
+| random_forest | 3.0000 | 10344.0 | 0.1992 | 0.5838 | 0.6950 |
+| elo | 3.0000 | 10326.0 | 0.2042 | 0.5940 | 0.6783 |
+| efficiency | 3.0000 | 10215.0 | 0.2122 | 0.6146 | 0.6734 |
+| base_rate | 3.0000 | 10344.0 | 0.2278 | 0.6472 | 0.6263 |
+
+### Key markets (TEST period)
+
+| market | metric | n | ensemble_calibrated | ensemble_weighted | base_rate | efficiency | ensemble_equal | logistic | random_forest | xgboost | elo |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| 1H_ML:away | brier (lower=better) | 3448 | 0.1990 | 0.1997 | 0.2234 | 0.2158 | 0.2019 | 0.1988 | 0.2022 | 0.1981 |  |
+| 1H_ML:home | brier (lower=better) | 3448 | 0.2073 | 0.2076 | 0.2322 | 0.2245 | 0.2102 | 0.2066 | 0.2109 | 0.2055 |  |
+| 1H_TOTAL:over_ref | brier (lower=better) | 3448 | 0.2293 | 0.2293 | 0.2503 | 0.2302 | 0.2287 | 0.2331 | 0.2318 | 0.2333 |  |
+| ML:away | brier (lower=better) | 3448 | 0.1896 | 0.1896 | 0.2184 | 0.2050 | 0.1901 | 0.1844 | 0.1925 | 0.1874 | 0.1962 |
+| ML:home | brier (lower=better) | 3448 | 0.1896 | 0.1896 | 0.2184 | 0.2050 | 0.1901 | 0.1844 | 0.1925 | 0.1874 | 0.1962 |
+| SPREAD:home_ref | brier (lower=better) | 3448 | 0.2058 | 0.2058 | 0.2467 | 0.2266 | 0.2100 | 0.2005 | 0.2127 | 0.1946 | 0.2201 |
+| TEAM_TOTAL:home_over_ref | brier (lower=better) | 3448 | 0.2108 | 0.2108 | 0.2498 | 0.2278 | 0.2148 | 0.2145 | 0.2230 | 0.2102 |  |
+| TOTAL:over_ref | brier (lower=better) | 3448 | 0.2241 | 0.2241 | 0.2509 | 0.2258 | 0.2226 | 0.2272 | 0.2256 | 0.2304 |  |
+| TOTAL:under_ref | brier (lower=better) | 3448 | 0.2241 | 0.2241 | 0.2508 | 0.2258 | 0.2226 | 0.2272 | 0.2256 | 0.2304 |  |
+
+### Confidence buckets – calibrated ensemble (TEST period)
+
+Hit rate within each probability band. A label is only supported when the lower bound of the 90% interval
+is at or above the band's lower edge.
+
+| bucket | n | mean_pred | hit_rate | hit_lo90 | hit_hi90 | supported |
+|---|---|---|---|---|---|---|
+| 0.60-0.65 | 2601 | 0.6243 | 0.6432 | 0.6276 | 0.6585 | True |
+| 0.65-0.75 | 3941 | 0.6964 | 0.7133 | 0.7013 | 0.7250 | True |
+| 0.75-0.85 | 2080 | 0.7913 | 0.8370 | 0.8233 | 0.8499 | True |
+| 0.85-1.00 | 556 | 0.8826 | 0.9550 | 0.9382 | 0.9674 | True |
+
+### Betting simulation (opening prices, flat 1-unit stakes, edge ≥ 2%)
+
+_no data_
+
+### By period (calibrated ensemble vs baselines)
+
+| period | model | n | brier | log_loss | accuracy | ece | mean_pred | hit_rate |
+|---|---|---|---|---|---|---|---|---|
+| 2025-26 | base_rate | 16902 | 0.2476 | 0.6882 | 0.5367 | 0.0073 | 0.4952 | 0.4953 |
+| 2025-26 | ensemble_calibrated | 16902 | 0.2156 | 0.6193 | 0.6496 | 0.0178 | 0.5009 | 0.4953 |
+| 2025-26 | ensemble_weighted | 16902 | 0.2157 | 0.6196 | 0.6490 | 0.0199 | 0.5015 | 0.4953 |
+| 2026-27 | base_rate | 14130 | 0.2263 | 0.6441 | 0.6154 | 0.0203 | 0.4850 | 0.4833 |
+| 2026-27 | ensemble_calibrated | 14130 | 0.2008 | 0.5859 | 0.6885 | 0.0212 | 0.4729 | 0.4833 |
+| 2026-27 | ensemble_weighted | 14130 | 0.2009 | 0.5862 | 0.6892 | 0.0227 | 0.4734 | 0.4833 |
 
 ## Backtest – basketball / WNBA
 
-* Generated: 2026-12-02T16:56:58.962252+00:00
+* Generated: 2026-12-02T18:13:12.982784+00:00
 * Predicted period: 2025-05-15 → 2026-11-02 (662 matches)
 * Validation (weights/calibration learned): 2025-05-16 → 2025-09-08
 * Test (reported below): 2025-09-08 → 2026-11-01
@@ -163,7 +231,7 @@ _no data_
 
 ## Backtest – football / BUNDES
 
-* Generated: 2026-12-02T16:45:17.648405+00:00
+* Generated: 2026-12-02T18:00:14.315653+00:00
 * Predicted period: 2024-08-01 → 2026-11-30 (711 matches)
 * Validation (weights/calibration learned): 2024-08-23 → 2025-05-04
 * Test (reported below): 2025-05-04 → 2026-11-29
@@ -209,10 +277,10 @@ is at or above the band's lower edge.
 
 | bucket | n | mean_pred | hit_rate | hit_lo90 | hit_hi90 | supported |
 |---|---|---|---|---|---|---|
-| 0.60-0.65 | 810 | 0.6237 | 0.6481 | 0.6201 | 0.6752 | True |
-| 0.65-0.75 | 1353 | 0.7046 | 0.7191 | 0.6986 | 0.7388 | True |
-| 0.75-0.85 | 2151 | 0.7983 | 0.8187 | 0.8046 | 0.8320 | True |
-| 0.85-1.00 | 1134 | 0.9153 | 0.9215 | 0.9074 | 0.9337 | True |
+| 0.60-0.65 | 785 | 0.6237 | 0.6420 | 0.6134 | 0.6697 | True |
+| 0.65-0.75 | 1373 | 0.7054 | 0.7101 | 0.6896 | 0.7298 | True |
+| 0.75-0.85 | 2227 | 0.7983 | 0.8172 | 0.8034 | 0.8303 | True |
+| 0.85-1.00 | 1182 | 0.9149 | 0.9196 | 0.9056 | 0.9317 | True |
 
 ### Betting simulation (opening prices, flat 1-unit stakes, edge ≥ 2%)
 
@@ -256,7 +324,7 @@ is at or above the band's lower edge.
 
 ## Backtest – football / CHAMP
 
-* Generated: 2026-12-02T16:49:35.837443+00:00
+* Generated: 2026-12-02T18:04:12.186333+00:00
 * Predicted period: 2024-08-01 → 2026-11-30 (1316 matches)
 * Validation (weights/calibration learned): 2024-08-09 → 2025-04-12
 * Test (reported below): 2025-04-12 → 2026-11-29
@@ -269,7 +337,7 @@ is at or above the band's lower edge.
 | random_forest | 12.0 | 9472.0 | 0.2280 | 0.6471 | 0.6168 |
 | ensemble_equal | 12.0 | 9472.0 | 0.2282 | 0.6473 | 0.6128 |
 | ensemble_weighted | 12.0 | 9472.0 | 0.2284 | 0.6477 | 0.6111 |
-| ensemble_calibrated | 12.0 | 9472.0 | 0.2288 | 0.6486 | 0.6085 |
+| ensemble_calibrated | 12.0 | 9472.0 | 0.2288 | 0.6486 | 0.6090 |
 | xg | 12.0 | 9472.0 | 0.2294 | 0.6497 | 0.6077 |
 | elo | 12.0 | 9472.0 | 0.2296 | 0.6502 | 0.5971 |
 | poisson | 12.0 | 9472.0 | 0.2312 | 0.6544 | 0.6064 |
@@ -284,9 +352,9 @@ is at or above the band's lower edge.
 | market | metric | n | ensemble_calibrated | ensemble_weighted | bookmaker | base_rate | dixon_coles | elo | ensemble_equal | poisson | xg | lightgbm | logistic | random_forest | xgboost |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 1H_OU:over_0.5 | brier (lower=better) | 825 | 0.2023 | 0.2023 |  | 0.2006 | 0.2041 | 0.2018 | 0.2022 | 0.2040 | 0.2026 |  |  |  |  |
-| 1X2:away | brier (lower=better) | 825 | 0.2088 | 0.2088 | 0.2035 | 0.2157 | 0.2106 | 0.2103 | 0.2089 | 0.2102 | 0.2098 | 0.2150 | 0.2203 | 0.2090 | 0.2133 |
+| 1X2:away | brier (lower=better) | 825 | 0.2090 | 0.2088 | 0.2035 | 0.2157 | 0.2106 | 0.2103 | 0.2089 | 0.2102 | 0.2098 | 0.2150 | 0.2203 | 0.2090 | 0.2133 |
 | 1X2:draw | brier (lower=better) | 825 | 0.1928 | 0.1928 | 0.1925 | 0.1925 | 0.1938 | 0.1922 | 0.1928 | 0.1937 | 0.1924 | 0.1974 | 0.2010 | 0.1930 | 0.1967 |
-| 1X2:home | brier (lower=better) | 825 | 0.2381 | 0.2372 | 0.2307 | 0.2454 | 0.2416 | 0.2389 | 0.2372 | 0.2410 | 0.2376 | 0.2408 | 0.2517 | 0.2377 | 0.2396 |
+| 1X2:home | brier (lower=better) | 825 | 0.2377 | 0.2372 | 0.2307 | 0.2454 | 0.2416 | 0.2389 | 0.2372 | 0.2410 | 0.2376 | 0.2408 | 0.2517 | 0.2377 | 0.2396 |
 | BTTS:yes | brier (lower=better) | 825 | 0.2488 | 0.2488 |  | 0.2472 | 0.2508 | 0.2506 | 0.2482 | 0.2504 | 0.2510 | 0.2512 | 0.2554 | 0.2472 | 0.2517 |
 | DC:1X | brier (lower=better) | 825 | 0.2088 | 0.2088 | 0.2035 | 0.2157 | 0.2106 | 0.2103 | 0.2089 | 0.2102 | 0.2098 | 0.2150 | 0.2203 | 0.2090 | 0.2133 |
 | DC:X2 | brier (lower=better) | 825 | 0.2381 | 0.2372 | 0.2307 | 0.2454 | 0.2416 | 0.2389 | 0.2372 | 0.2410 | 0.2376 | 0.2408 | 0.2517 | 0.2377 | 0.2396 |
@@ -302,17 +370,17 @@ is at or above the band's lower edge.
 
 | bucket | n | mean_pred | hit_rate | hit_lo90 | hit_hi90 | supported |
 |---|---|---|---|---|---|---|
-| 0.60-0.65 | 1045 | 0.6265 | 0.6545 | 0.6300 | 0.6783 | True |
-| 0.65-0.75 | 4002 | 0.7075 | 0.7264 | 0.7146 | 0.7378 | True |
-| 0.75-0.85 | 2957 | 0.7881 | 0.7812 | 0.7684 | 0.7934 | True |
-| 0.85-1.00 | 1835 | 0.9167 | 0.9117 | 0.9002 | 0.9220 | True |
+| 0.60-0.65 | 975 | 0.6267 | 0.6441 | 0.6185 | 0.6689 | True |
+| 0.65-0.75 | 4137 | 0.7080 | 0.7266 | 0.7151 | 0.7379 | True |
+| 0.75-0.85 | 3184 | 0.7884 | 0.7817 | 0.7694 | 0.7935 | True |
+| 0.85-1.00 | 1865 | 0.9163 | 0.9105 | 0.8990 | 0.9207 | True |
 
 ### Betting simulation (opening prices, flat 1-unit stakes, edge ≥ 2%)
 
 | model | markets | bets | profit | roi | hit_rate | avg_odds | clv | clv_n | roi_ci90 |
 |---|---|---|---|---|---|---|---|---|---|
-| ensemble_calibrated | all | 965 | -139.1 | -0.1442 | 0.2964 | 3.4607 | -0.0038 | 965 | [-0.223, -0.068] |
-| ensemble_calibrated | 1X2 | 692 | -92.0 | -0.1330 | 0.2514 | 4.0262 | -0.0061 | 692 | [-0.230, -0.023] |
+| ensemble_calibrated | all | 902 | -128.5 | -0.1424 | 0.2971 | 3.4403 | -0.0041 | 902 | [-0.225, -0.066] |
+| ensemble_calibrated | 1X2 | 629 | -81.4 | -0.1294 | 0.2480 | 4.0536 | -0.0067 | 629 | [-0.236, -0.020] |
 | ensemble_calibrated | OU | 273 | -47.1 | -0.1724 | 0.4103 | 2.0273 | 0.0020 | 273 | [-0.273, -0.073] |
 | ensemble_weighted | all | 837 | -107.3 | -0.1282 | 0.2772 | 3.7067 | -0.0046 | 837 | [-0.211, -0.043] |
 | ensemble_weighted | 1X2 | 643 | -71.4 | -0.1110 | 0.2442 | 4.1881 | -0.0082 | 643 | [-0.217, -0.001] |
@@ -336,20 +404,20 @@ is at or above the band's lower edge.
 |---|---|---|---|---|---|---|---|---|
 | 2425 | base_rate | 649 | 0.2170 | 0.6246 | 0.6456 | 0.0176 | 0.5090 | 0.5193 |
 | 2425 | bookmaker | 354 | 0.2235 | 0.6379 | 0.6299 | 0.0367 | 0.4558 | 0.4520 |
-| 2425 | ensemble_calibrated | 649 | 0.2180 | 0.6270 | 0.6471 | 0.0371 | 0.4947 | 0.5193 |
+| 2425 | ensemble_calibrated | 649 | 0.2179 | 0.6269 | 0.6471 | 0.0395 | 0.4933 | 0.5193 |
 | 2425 | ensemble_weighted | 649 | 0.2172 | 0.6252 | 0.6564 | 0.0248 | 0.4966 | 0.5193 |
 | 2526 | base_rate | 6072 | 0.2149 | 0.6202 | 0.6645 | 0.0177 | 0.5148 | 0.5321 |
 | 2526 | bookmaker | 3312 | 0.2183 | 0.6255 | 0.6404 | 0.0176 | 0.4586 | 0.4620 |
-| 2526 | ensemble_calibrated | 6072 | 0.2121 | 0.6137 | 0.6670 | 0.0240 | 0.5105 | 0.5321 |
+| 2526 | ensemble_calibrated | 6072 | 0.2121 | 0.6137 | 0.6677 | 0.0250 | 0.5092 | 0.5321 |
 | 2526 | ensemble_weighted | 6072 | 0.2118 | 0.6130 | 0.6680 | 0.0216 | 0.5122 | 0.5321 |
 | 2627 | base_rate | 2354 | 0.2150 | 0.6204 | 0.6657 | 0.0194 | 0.5340 | 0.5510 |
 | 2627 | bookmaker | 1284 | 0.2161 | 0.6216 | 0.6480 | 0.0303 | 0.4648 | 0.4720 |
-| 2627 | ensemble_calibrated | 2354 | 0.2139 | 0.6173 | 0.6657 | 0.0307 | 0.5279 | 0.5510 |
+| 2627 | ensemble_calibrated | 2354 | 0.2139 | 0.6173 | 0.6657 | 0.0302 | 0.5267 | 0.5510 |
 | 2627 | ensemble_weighted | 2354 | 0.2131 | 0.6157 | 0.6657 | 0.0236 | 0.5299 | 0.5510 |
 
 ## Backtest – football / EPL
 
-* Generated: 2026-12-02T16:38:43.021245+00:00
+* Generated: 2026-12-02T17:52:39.183527+00:00
 * Predicted period: 2024-08-01 → 2026-11-30 (880 matches)
 * Validation (weights/calibration learned): 2024-08-16 → 2025-05-16
 * Test (reported below): 2025-05-16 → 2026-11-29
@@ -395,10 +463,10 @@ is at or above the band's lower edge.
 
 | bucket | n | mean_pred | hit_rate | hit_lo90 | hit_hi90 | supported |
 |---|---|---|---|---|---|---|
-| 0.60-0.65 | 624 | 0.6249 | 0.6538 | 0.6219 | 0.6845 | True |
-| 0.65-0.75 | 2274 | 0.7090 | 0.7137 | 0.6979 | 0.7291 | True |
-| 0.75-0.85 | 2316 | 0.7895 | 0.7962 | 0.7821 | 0.8096 | True |
-| 0.85-1.00 | 1047 | 0.9151 | 0.9255 | 0.9110 | 0.9378 | True |
+| 0.60-0.65 | 598 | 0.6250 | 0.6371 | 0.6042 | 0.6688 | True |
+| 0.65-0.75 | 2318 | 0.7092 | 0.7049 | 0.6891 | 0.7203 | True |
+| 0.75-0.85 | 2410 | 0.7899 | 0.7963 | 0.7824 | 0.8094 | True |
+| 0.85-1.00 | 1107 | 0.9141 | 0.9223 | 0.9080 | 0.9345 | True |
 
 ### Betting simulation (opening prices, flat 1-unit stakes, edge ≥ 2%)
 
@@ -442,7 +510,7 @@ is at or above the band's lower edge.
 
 ## Backtest – football / EREDIV
 
-* Generated: 2026-12-02T16:53:04.342740+00:00
+* Generated: 2026-12-02T18:07:46.795615+00:00
 * Predicted period: 2024-08-01 → 2026-11-30 (733 matches)
 * Validation (weights/calibration learned): 2024-08-10 → 2025-05-10
 * Test (reported below): 2025-05-10 → 2026-11-29
@@ -488,10 +556,10 @@ is at or above the band's lower edge.
 
 | bucket | n | mean_pred | hit_rate | hit_lo90 | hit_hi90 | supported |
 |---|---|---|---|---|---|---|
-| 0.60-0.65 | 869 | 0.6236 | 0.6272 | 0.5998 | 0.6537 | False |
-| 0.65-0.75 | 1380 | 0.7055 | 0.7413 | 0.7215 | 0.7602 | True |
-| 0.75-0.85 | 2176 | 0.8005 | 0.8231 | 0.8092 | 0.8361 | True |
-| 0.85-1.00 | 1332 | 0.9146 | 0.9362 | 0.9243 | 0.9463 | True |
+| 0.60-0.65 | 871 | 0.6233 | 0.6246 | 0.5972 | 0.6511 | False |
+| 0.65-0.75 | 1388 | 0.7057 | 0.7378 | 0.7179 | 0.7567 | True |
+| 0.75-0.85 | 2225 | 0.8007 | 0.8211 | 0.8074 | 0.8341 | True |
+| 0.85-1.00 | 1400 | 0.9135 | 0.9350 | 0.9233 | 0.9450 | True |
 
 ### Betting simulation (opening prices, flat 1-unit stakes, edge ≥ 2%)
 
@@ -533,9 +601,75 @@ is at or above the band's lower edge.
 | 2627 | ensemble_calibrated | 1364 | 0.1900 | 0.5616 | 0.7141 | 0.0493 | 0.5761 | 0.6254 |
 | 2627 | ensemble_weighted | 1364 | 0.1900 | 0.5616 | 0.7141 | 0.0493 | 0.5761 | 0.6254 |
 
+## Backtest – football / INTL
+
+* Generated: 2026-12-02T18:21:43.055270+00:00
+* Predicted period: 2024-06-01 → 2026-11-18 (2886 matches)
+* Validation (weights/calibration learned): 2024-06-01 → 2025-06-10
+* Test (reported below): 2025-06-10 → 2026-11-17
+* Refit every 7 days (ML every 28 days); no look-ahead.
+
+### Headline (TEST period; markets produced by every model, pooled)
+
+| model | markets | n | brier | log_loss | accuracy |
+|---|---|---|---|---|---|
+| ensemble_calibrated | 12.0 | 19228.0 | 0.1896 | 0.5548 | 0.7010 |
+| ensemble_weighted | 12.0 | 19228.0 | 0.1899 | 0.5562 | 0.7005 |
+| dixon_coles | 12.0 | 19084.0 | 0.1908 | 0.5576 | 0.7005 |
+| ensemble_equal | 12.0 | 19228.0 | 0.1910 | 0.5592 | 0.6976 |
+| poisson | 12.0 | 19084.0 | 0.1924 | 0.5620 | 0.6973 |
+| lightgbm | 12.0 | 19228.0 | 0.1936 | 0.5661 | 0.6914 |
+| xgboost | 12.0 | 19228.0 | 0.1939 | 0.5668 | 0.6914 |
+| logistic | 12.0 | 19228.0 | 0.1950 | 0.5688 | 0.6909 |
+| random_forest | 12.0 | 19228.0 | 0.1972 | 0.5757 | 0.6855 |
+| elo | 12.0 | 19216.0 | 0.1979 | 0.5750 | 0.6758 |
+| base_rate | 12.0 | 19228.0 | 0.2270 | 0.6452 | 0.6177 |
+
+### Key markets (TEST period)
+
+| market | metric | n | ensemble_calibrated | ensemble_weighted | base_rate | dixon_coles | elo | ensemble_equal | lightgbm | logistic | poisson | random_forest | xgboost |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 1X2:away | brier (lower=better) | 1663 | 0.1513 | 0.1516 | 0.2090 | 0.1495 | 0.1598 | 0.1536 | 0.1563 | 0.1566 | 0.1523 | 0.1619 | 0.1568 |
+| 1X2:draw | brier (lower=better) | 1663 | 0.1651 | 0.1651 | 0.1714 | 0.1657 | 0.1679 | 0.1656 | 0.1661 | 0.1686 | 0.1660 | 0.1677 | 0.1663 |
+| 1X2:home | brier (lower=better) | 1663 | 0.1851 | 0.1856 | 0.2500 | 0.1832 | 0.1945 | 0.1881 | 0.1927 | 0.1930 | 0.1863 | 0.1991 | 0.1931 |
+| BTTS:yes | brier (lower=better) | 1663 | 0.2433 | 0.2433 | 0.2478 | 0.2487 | 0.2500 | 0.2421 | 0.2427 | 0.2455 | 0.2487 | 0.2429 | 0.2434 |
+| DC:1X | brier (lower=better) | 1663 | 0.1516 | 0.1516 | 0.2090 | 0.1495 | 0.1598 | 0.1536 | 0.1563 | 0.1566 | 0.1523 | 0.1619 | 0.1568 |
+| DC:X2 | brier (lower=better) | 1663 | 0.1845 | 0.1856 | 0.2500 | 0.1832 | 0.1945 | 0.1881 | 0.1927 | 0.1930 | 0.1863 | 0.1991 | 0.1931 |
+| OU:over_1.5 | brier (lower=better) | 1662 | 0.1794 | 0.1800 | 0.1827 | 0.1853 | 0.1829 | 0.1786 |  |  | 0.1842 |  |  |
+| OU:over_2.5 | brier (lower=better) | 1663 | 0.2380 | 0.2380 | 0.2494 | 0.2440 | 0.2485 | 0.2382 | 0.2410 | 0.2436 | 0.2432 | 0.2418 | 0.2404 |
+| OU:over_3.5 | brier (lower=better) | 1662 | 0.2109 | 0.2117 | 0.2219 | 0.2134 | 0.2210 | 0.2119 |  |  | 0.2136 |  |  |
+| TEAM_OU:home_over_0.5 | brier (lower=better) | 1662 | 0.1636 | 0.1636 | 0.1920 | 0.1659 | 0.1666 | 0.1630 |  |  | 0.1670 |  |  |
+
+### Confidence buckets – calibrated ensemble (TEST period)
+
+Hit rate within each probability band. A label is only supported when the lower bound of the 90% interval
+is at or above the band's lower edge.
+
+| bucket | n | mean_pred | hit_rate | hit_lo90 | hit_hi90 | supported |
+|---|---|---|---|---|---|---|
+| 0.60-0.65 | 2210 | 0.6248 | 0.6199 | 0.6028 | 0.6367 | True |
+| 0.65-0.75 | 5193 | 0.7023 | 0.7050 | 0.6945 | 0.7153 | True |
+| 0.75-0.85 | 4631 | 0.7971 | 0.8020 | 0.7922 | 0.8114 | True |
+| 0.85-1.00 | 5763 | 0.9234 | 0.9328 | 0.9272 | 0.9381 | True |
+
+### Betting simulation (opening prices, flat 1-unit stakes, edge ≥ 2%)
+
+_no data_
+
+### By period (calibrated ensemble vs baselines)
+
+| period | model | n | brier | log_loss | accuracy | ece | mean_pred | hit_rate |
+|---|---|---|---|---|---|---|---|---|
+| 2025 | base_rate | 6840 | 0.2200 | 0.6309 | 0.6477 | 0.0090 | 0.4942 | 0.4953 |
+| 2025 | ensemble_calibrated | 6840 | 0.1843 | 0.5433 | 0.7187 | 0.0184 | 0.4924 | 0.4953 |
+| 2025 | ensemble_weighted | 6840 | 0.1846 | 0.5442 | 0.7174 | 0.0131 | 0.4934 | 0.4953 |
+| 2026 | base_rate | 9787 | 0.2171 | 0.6245 | 0.6472 | 0.0092 | 0.5036 | 0.5082 |
+| 2026 | ensemble_calibrated | 9787 | 0.1893 | 0.5573 | 0.7093 | 0.0170 | 0.4987 | 0.5082 |
+| 2026 | ensemble_weighted | 9787 | 0.1896 | 0.5582 | 0.7081 | 0.0151 | 0.5001 | 0.5082 |
+
 ## Backtest – football / LALIGA
 
-* Generated: 2026-12-02T16:41:05.405621+00:00
+* Generated: 2026-12-02T17:56:18.306673+00:00
 * Predicted period: 2024-08-01 → 2026-12-01 (899 matches)
 * Validation (weights/calibration learned): 2024-08-15 → 2025-05-13
 * Test (reported below): 2025-05-13 → 2026-11-30
@@ -581,10 +715,10 @@ is at or above the band's lower edge.
 
 | bucket | n | mean_pred | hit_rate | hit_lo90 | hit_hi90 | supported |
 |---|---|---|---|---|---|---|
-| 0.60-0.65 | 786 | 0.6252 | 0.6463 | 0.6178 | 0.6738 | True |
-| 0.65-0.75 | 2511 | 0.7062 | 0.7332 | 0.7184 | 0.7474 | True |
-| 0.75-0.85 | 1991 | 0.7913 | 0.8272 | 0.8128 | 0.8407 | True |
-| 0.85-1.00 | 1290 | 0.9113 | 0.9388 | 0.9268 | 0.9488 | True |
+| 0.60-0.65 | 778 | 0.6254 | 0.6414 | 0.6127 | 0.6691 | True |
+| 0.65-0.75 | 2599 | 0.7061 | 0.7330 | 0.7185 | 0.7470 | True |
+| 0.75-0.85 | 2060 | 0.7910 | 0.8238 | 0.8096 | 0.8372 | True |
+| 0.85-1.00 | 1356 | 0.9108 | 0.9381 | 0.9264 | 0.9480 | True |
 
 ### Betting simulation (opening prices, flat 1-unit stakes, edge ≥ 2%)
 
@@ -628,7 +762,7 @@ is at or above the band's lower edge.
 
 ## Backtest – football / LIGUE1
 
-* Generated: 2026-12-02T16:47:31.395099+00:00
+* Generated: 2026-12-02T18:02:02.005621+00:00
 * Predicted period: 2024-08-01 → 2026-11-30 (720 matches)
 * Validation (weights/calibration learned): 2024-08-16 → 2025-04-19
 * Test (reported below): 2025-04-19 → 2026-11-29
@@ -674,10 +808,10 @@ is at or above the band's lower edge.
 
 | bucket | n | mean_pred | hit_rate | hit_lo90 | hit_hi90 | supported |
 |---|---|---|---|---|---|---|
-| 0.60-0.65 | 602 | 0.6247 | 0.6395 | 0.6068 | 0.6710 | True |
-| 0.65-0.75 | 1791 | 0.7071 | 0.7091 | 0.6911 | 0.7264 | True |
-| 0.75-0.85 | 2149 | 0.7923 | 0.7878 | 0.7729 | 0.8020 | True |
-| 0.85-1.00 | 1002 | 0.9175 | 0.9192 | 0.9038 | 0.9322 | True |
+| 0.60-0.65 | 604 | 0.6250 | 0.6275 | 0.5946 | 0.6592 | False |
+| 0.65-0.75 | 1797 | 0.7071 | 0.7023 | 0.6842 | 0.7197 | True |
+| 0.75-0.85 | 2224 | 0.7928 | 0.7855 | 0.7709 | 0.7995 | True |
+| 0.85-1.00 | 1056 | 0.9165 | 0.9186 | 0.9036 | 0.9314 | True |
 
 ### Betting simulation (opening prices, flat 1-unit stakes, edge ≥ 2%)
 
@@ -721,7 +855,7 @@ is at or above the band's lower edge.
 
 ## Backtest – football / MLS
 
-* Generated: 2026-12-02T16:59:09.351110+00:00
+* Generated: 2026-12-02T18:09:30.670742+00:00
 * Predicted period: 2025-03-01 → 2026-12-07 (1055 matches)
 * Validation (weights/calibration learned): 2025-03-01 → 2025-09-17
 * Test (reported below): 2025-09-17 → 2026-11-29
@@ -767,10 +901,10 @@ is at or above the band's lower edge.
 
 | bucket | n | mean_pred | hit_rate | hit_lo90 | hit_hi90 | supported |
 |---|---|---|---|---|---|---|
-| 0.60-0.65 | 1221 | 0.6245 | 0.6618 | 0.6391 | 0.6836 | True |
-| 0.65-0.75 | 2013 | 0.7054 | 0.7178 | 0.7010 | 0.7340 | True |
-| 0.75-0.85 | 3313 | 0.7974 | 0.8080 | 0.7965 | 0.8190 | True |
-| 0.85-1.00 | 1415 | 0.9142 | 0.9314 | 0.9196 | 0.9417 | True |
+| 0.60-0.65 | 1219 | 0.6246 | 0.6423 | 0.6195 | 0.6646 | True |
+| 0.65-0.75 | 2122 | 0.7054 | 0.7149 | 0.6985 | 0.7307 | True |
+| 0.75-0.85 | 3420 | 0.7972 | 0.8102 | 0.7990 | 0.8210 | True |
+| 0.85-1.00 | 1431 | 0.9138 | 0.9315 | 0.9197 | 0.9417 | True |
 
 ### Betting simulation (opening prices, flat 1-unit stakes, edge ≥ 2%)
 
@@ -789,7 +923,7 @@ _no data_
 
 ## Backtest – football / PRIMEIRA
 
-* Generated: 2026-12-02T16:51:27.310212+00:00
+* Generated: 2026-12-02T18:06:10.575808+00:00
 * Predicted period: 2024-08-01 → 2026-12-01 (713 matches)
 * Validation (weights/calibration learned): 2024-08-09 → 2025-04-29
 * Test (reported below): 2025-04-29 → 2026-11-30
@@ -835,10 +969,10 @@ is at or above the band's lower edge.
 
 | bucket | n | mean_pred | hit_rate | hit_lo90 | hit_hi90 | supported |
 |---|---|---|---|---|---|---|
-| 0.60-0.65 | 527 | 0.6251 | 0.6262 | 0.5910 | 0.6601 | False |
-| 0.65-0.75 | 2022 | 0.7063 | 0.7310 | 0.7144 | 0.7469 | True |
-| 0.75-0.85 | 1498 | 0.7912 | 0.8104 | 0.7932 | 0.8265 | True |
-| 0.85-1.00 | 1222 | 0.9135 | 0.9435 | 0.9317 | 0.9534 | True |
+| 0.60-0.65 | 521 | 0.6254 | 0.6296 | 0.5942 | 0.6636 | False |
+| 0.65-0.75 | 2056 | 0.7068 | 0.7237 | 0.7072 | 0.7397 | True |
+| 0.75-0.85 | 1534 | 0.7914 | 0.8057 | 0.7886 | 0.8218 | True |
+| 0.85-1.00 | 1292 | 0.9150 | 0.9450 | 0.9337 | 0.9546 | True |
 
 ### Betting simulation (opening prices, flat 1-unit stakes, edge ≥ 2%)
 
@@ -880,9 +1014,77 @@ is at or above the band's lower edge.
 | 2627 | ensemble_calibrated | 1155 | 0.2027 | 0.5896 | 0.6719 | 0.0262 | 0.5165 | 0.5160 |
 | 2627 | ensemble_weighted | 1155 | 0.2027 | 0.5896 | 0.6719 | 0.0262 | 0.5165 | 0.5160 |
 
+## Backtest – football / SAUDI
+
+* Generated: 2026-12-02T18:23:35.609144+00:00
+* Predicted period: 2025-03-01 → 2027-01-01 (521 matches)
+* Validation (weights/calibration learned): 2025-03-01 → 2025-12-29
+* Test (reported below): 2025-12-29 → 2026-11-28
+* Refit every 7 days (ML every 28 days); no look-ahead.
+
+### Headline (TEST period; markets produced by every model, pooled)
+
+| model | markets | n | brier | log_loss | accuracy |
+|---|---|---|---|---|---|
+| ensemble_calibrated | 12.0 | 3772.0 | 0.1964 | 0.5726 | 0.6845 |
+| ensemble_weighted | 12.0 | 3772.0 | 0.1964 | 0.5726 | 0.6845 |
+| ensemble_equal | 12.0 | 3772.0 | 0.1965 | 0.5729 | 0.6898 |
+| elo | 12.0 | 3772.0 | 0.1970 | 0.5717 | 0.6850 |
+| random_forest | 12.0 | 3772.0 | 0.1979 | 0.5771 | 0.6888 |
+| poisson | 12.0 | 3772.0 | 0.1986 | 0.5764 | 0.6691 |
+| dixon_coles | 12.0 | 3772.0 | 0.1988 | 0.5766 | 0.6713 |
+| xg | 12.0 | 3772.0 | 0.2038 | 0.5924 | 0.6739 |
+| logistic | 12.0 | 3772.0 | 0.2040 | 0.5879 | 0.6691 |
+| xgboost | 12.0 | 3772.0 | 0.2042 | 0.5929 | 0.6766 |
+| lightgbm | 12.0 | 3772.0 | 0.2054 | 0.5946 | 0.6718 |
+| base_rate | 12.0 | 3772.0 | 0.2304 | 0.6525 | 0.6166 |
+
+### Key markets (TEST period)
+
+| market | metric | n | ensemble_calibrated | ensemble_weighted | base_rate | dixon_coles | elo | ensemble_equal | poisson | xg | lightgbm | logistic | random_forest | xgboost |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 1H_OU:over_0.5 | brier (lower=better) | 327 | 0.1899 | 0.1899 | 0.1894 | 0.1923 | 0.1887 | 0.1900 | 0.1918 | 0.1922 |  |  |  |  |
+| 1X2:away | brier (lower=better) | 327 | 0.1608 | 0.1608 | 0.2200 | 0.1600 | 0.1601 | 0.1611 | 0.1602 | 0.1721 | 0.1673 | 0.1686 | 0.1643 | 0.1679 |
+| 1X2:draw | brier (lower=better) | 327 | 0.1742 | 0.1742 | 0.1787 | 0.1741 | 0.1741 | 0.1745 | 0.1741 | 0.1758 | 0.1864 | 0.1768 | 0.1741 | 0.1842 |
+| 1X2:home | brier (lower=better) | 327 | 0.1882 | 0.1882 | 0.2472 | 0.1910 | 0.1897 | 0.1878 | 0.1906 | 0.1955 | 0.1982 | 0.1871 | 0.1883 | 0.1984 |
+| BTTS:yes | brier (lower=better) | 327 | 0.2427 | 0.2427 | 0.2481 | 0.2466 | 0.2451 | 0.2439 | 0.2466 | 0.2489 | 0.2565 | 0.2666 | 0.2481 | 0.2542 |
+| DC:1X | brier (lower=better) | 327 | 0.1608 | 0.1608 | 0.2200 | 0.1600 | 0.1601 | 0.1611 | 0.1602 | 0.1721 | 0.1673 | 0.1686 | 0.1643 | 0.1679 |
+| DC:X2 | brier (lower=better) | 327 | 0.1882 | 0.1882 | 0.2472 | 0.1910 | 0.1897 | 0.1878 | 0.1906 | 0.1955 | 0.1982 | 0.1871 | 0.1883 | 0.1984 |
+| OU:over_1.5 | brier (lower=better) | 327 | 0.1711 | 0.1711 | 0.1685 | 0.1757 | 0.1685 | 0.1712 | 0.1750 | 0.1744 |  |  |  |  |
+| OU:over_2.5 | brier (lower=better) | 327 | 0.2471 | 0.2471 | 0.2466 | 0.2538 | 0.2462 | 0.2464 | 0.2529 | 0.2544 | 0.2494 | 0.2555 | 0.2450 | 0.2458 |
+| OU:over_3.5 | brier (lower=better) | 327 | 0.2368 | 0.2368 | 0.2381 | 0.2414 | 0.2377 | 0.2369 | 0.2409 | 0.2405 |  |  |  |  |
+| TEAM_OU:home_over_0.5 | brier (lower=better) | 327 | 0.1580 | 0.1580 | 0.1703 | 0.1634 | 0.1574 | 0.1579 | 0.1628 | 0.1618 |  |  |  |  |
+
+### Confidence buckets – calibrated ensemble (TEST period)
+
+Hit rate within each probability band. A label is only supported when the lower bound of the 90% interval
+is at or above the band's lower edge.
+
+| bucket | n | mean_pred | hit_rate | hit_lo90 | hit_hi90 | supported |
+|---|---|---|---|---|---|---|
+| 0.60-0.65 | 512 | 0.6241 | 0.6074 | 0.5714 | 0.6423 | False |
+| 0.65-0.75 | 1087 | 0.7059 | 0.7240 | 0.7012 | 0.7457 | True |
+| 0.75-0.85 | 1441 | 0.7986 | 0.8015 | 0.7837 | 0.8182 | True |
+| 0.85-1.00 | 1068 | 0.9190 | 0.9419 | 0.9290 | 0.9526 | True |
+
+### Betting simulation (opening prices, flat 1-unit stakes, edge ≥ 2%)
+
+_no data_
+
+### By period (calibrated ensemble vs baselines)
+
+| period | model | n | brier | log_loss | accuracy | ece | mean_pred | hit_rate |
+|---|---|---|---|---|---|---|---|---|
+| 2025 | base_rate | 2365 | 0.2126 | 0.6144 | 0.6668 | 0.0187 | 0.5439 | 0.5552 |
+| 2025 | ensemble_calibrated | 2365 | 0.1899 | 0.5601 | 0.7112 | 0.0259 | 0.5387 | 0.5552 |
+| 2025 | ensemble_weighted | 2365 | 0.1899 | 0.5601 | 0.7112 | 0.0259 | 0.5387 | 0.5552 |
+| 2026 | base_rate | 1232 | 0.2220 | 0.6355 | 0.6518 | 0.0153 | 0.5450 | 0.5398 |
+| 2026 | ensemble_calibrated | 1232 | 0.1976 | 0.5789 | 0.7029 | 0.0316 | 0.5415 | 0.5398 |
+| 2026 | ensemble_weighted | 1232 | 0.1976 | 0.5789 | 0.7029 | 0.0316 | 0.5415 | 0.5398 |
+
 ## Backtest – football / SERIEA
 
-* Generated: 2026-12-02T16:43:17.325817+00:00
+* Generated: 2026-12-02T17:58:19.368351+00:00
 * Predicted period: 2024-08-01 → 2026-12-01 (890 matches)
 * Validation (weights/calibration learned): 2024-08-17 → 2025-05-09
 * Test (reported below): 2025-05-09 → 2026-11-30
@@ -928,10 +1130,10 @@ is at or above the band's lower edge.
 
 | bucket | n | mean_pred | hit_rate | hit_lo90 | hit_hi90 | supported |
 |---|---|---|---|---|---|---|
-| 0.60-0.65 | 628 | 0.6279 | 0.6783 | 0.6470 | 0.7082 | True |
-| 0.65-0.75 | 2825 | 0.7040 | 0.7175 | 0.7034 | 0.7312 | True |
-| 0.75-0.85 | 1812 | 0.7881 | 0.8107 | 0.7951 | 0.8254 | True |
-| 0.85-1.00 | 1206 | 0.9090 | 0.9320 | 0.9191 | 0.9430 | True |
+| 0.60-0.65 | 612 | 0.6284 | 0.6667 | 0.6346 | 0.6972 | True |
+| 0.65-0.75 | 2814 | 0.7041 | 0.7129 | 0.6986 | 0.7267 | True |
+| 0.75-0.85 | 1832 | 0.7886 | 0.8057 | 0.7900 | 0.8204 | True |
+| 0.85-1.00 | 1330 | 0.9090 | 0.9331 | 0.9209 | 0.9435 | True |
 
 ### Betting simulation (opening prices, flat 1-unit stakes, edge ≥ 2%)
 
@@ -972,3 +1174,139 @@ is at or above the band's lower edge.
 | 2627 | bookmaker | 780 | 0.1848 | 0.5499 | 0.7205 | 0.0541 | 0.4631 | 0.4628 |
 | 2627 | ensemble_calibrated | 1430 | 0.1946 | 0.5736 | 0.6923 | 0.0514 | 0.5152 | 0.5427 |
 | 2627 | ensemble_weighted | 1430 | 0.1946 | 0.5736 | 0.6923 | 0.0514 | 0.5152 | 0.5427 |
+
+## Backtest – football / UCL
+
+* Generated: 2026-12-02T18:28:42.909185+00:00
+* Predicted period: 2025-09-01 → 2026-12-31 (276 matches)
+* Validation (weights/calibration learned): 2025-09-16 → 2026-01-28
+* Test (reported below): 2026-01-28 → 2026-11-25
+* Refit every 7 days (ML every 28 days); no look-ahead.
+
+### Headline (TEST period; markets produced by every model, pooled)
+
+| model | markets | n | brier | log_loss | accuracy |
+|---|---|---|---|---|---|
+| poisson | 12.0 | 1768.0 | 0.1890 | 0.5621 | 0.7172 |
+| dixon_coles | 12.0 | 1768.0 | 0.1893 | 0.5629 | 0.7172 |
+| ensemble_weighted | 12.0 | 1768.0 | 0.1904 | 0.5654 | 0.7149 |
+| ensemble_calibrated | 12.0 | 1768.0 | 0.1904 | 0.5654 | 0.7149 |
+| ensemble_equal | 12.0 | 1768.0 | 0.1925 | 0.5707 | 0.7161 |
+| lightgbm | 12.0 | 1768.0 | 0.1964 | 0.5815 | 0.7115 |
+| xgboost | 12.0 | 1768.0 | 0.1968 | 0.5811 | 0.7081 |
+| random_forest | 12.0 | 1768.0 | 0.1981 | 0.5841 | 0.6991 |
+| elo | 12.0 | 1768.0 | 0.1982 | 0.5843 | 0.7048 |
+| logistic | 12.0 | 1768.0 | 0.1983 | 0.5908 | 0.7183 |
+| xg | 12.0 | 1768.0 | 0.2006 | 0.5878 | 0.6912 |
+| base_rate | 12.0 | 1768.0 | 0.2169 | 0.6222 | 0.6516 |
+
+### Key markets (TEST period)
+
+| market | metric | n | ensemble_calibrated | ensemble_weighted | base_rate | dixon_coles | elo | ensemble_equal | poisson | xg | lightgbm | logistic | random_forest | xgboost |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 1H_OU:over_0.5 | brier (lower=better) | 151 | 0.1863 | 0.1863 | 0.1920 | 0.1852 | 0.1931 | 0.1880 | 0.1856 | 0.1887 |  |  |  |  |
+| 1X2:away | brier (lower=better) | 151 | 0.1767 | 0.1767 | 0.2242 | 0.1716 | 0.1772 | 0.1793 | 0.1716 | 0.1984 | 0.1855 | 0.1875 | 0.1850 | 0.1835 |
+| 1X2:draw | brier (lower=better) | 151 | 0.1279 | 0.1279 | 0.1248 | 0.1281 | 0.1347 | 0.1289 | 0.1279 | 0.1269 | 0.1285 | 0.1331 | 0.1313 | 0.1285 |
+| 1X2:home | brier (lower=better) | 151 | 0.2054 | 0.2054 | 0.2503 | 0.2008 | 0.2187 | 0.2099 | 0.2004 | 0.2202 | 0.2187 | 0.2187 | 0.2249 | 0.2190 |
+| BTTS:yes | brier (lower=better) | 151 | 0.2454 | 0.2454 | 0.2413 | 0.2521 | 0.2535 | 0.2441 | 0.2513 | 0.2449 | 0.2414 | 0.2392 | 0.2379 | 0.2435 |
+| DC:1X | brier (lower=better) | 151 | 0.1767 | 0.1767 | 0.2242 | 0.1716 | 0.1772 | 0.1793 | 0.1716 | 0.1984 | 0.1855 | 0.1875 | 0.1850 | 0.1835 |
+| DC:X2 | brier (lower=better) | 151 | 0.2054 | 0.2054 | 0.2503 | 0.2008 | 0.2187 | 0.2099 | 0.2004 | 0.2202 | 0.2187 | 0.2187 | 0.2249 | 0.2190 |
+| OU:over_1.5 | brier (lower=better) | 151 | 0.1269 | 0.1269 | 0.1304 | 0.1291 | 0.1298 | 0.1269 | 0.1282 | 0.1262 |  |  |  |  |
+| OU:over_2.5 | brier (lower=better) | 151 | 0.2119 | 0.2119 | 0.2243 | 0.2139 | 0.2243 | 0.2138 | 0.2137 | 0.2135 | 0.2152 | 0.2234 | 0.2185 | 0.2178 |
+| OU:over_3.5 | brier (lower=better) | 151 | 0.2405 | 0.2405 | 0.2517 | 0.2465 | 0.2519 | 0.2404 | 0.2458 | 0.2390 |  |  |  |  |
+| TEAM_OU:home_over_0.5 | brier (lower=better) | 151 | 0.1341 | 0.1341 | 0.1432 | 0.1360 | 0.1369 | 0.1343 | 0.1349 | 0.1374 |  |  |  |  |
+
+### Confidence buckets – calibrated ensemble (TEST period)
+
+Hit rate within each probability band. A label is only supported when the lower bound of the 90% interval
+is at or above the band's lower edge.
+
+| bucket | n | mean_pred | hit_rate | hit_lo90 | hit_hi90 | supported |
+|---|---|---|---|---|---|---|
+| 0.60-0.65 | 251 | 0.6254 | 0.6813 | 0.6312 | 0.7275 | True |
+| 0.65-0.75 | 488 | 0.6995 | 0.6639 | 0.6279 | 0.6981 | False |
+| 0.75-0.85 | 678 | 0.7996 | 0.8083 | 0.7822 | 0.8319 | True |
+| 0.85-1.00 | 662 | 0.9129 | 0.9320 | 0.9141 | 0.9464 | True |
+
+### Betting simulation (opening prices, flat 1-unit stakes, edge ≥ 2%)
+
+_no data_
+
+### By period (calibrated ensemble vs baselines)
+
+| period | model | n | brier | log_loss | accuracy | ece | mean_pred | hit_rate |
+|---|---|---|---|---|---|---|---|---|
+| 2025 | base_rate | 693 | 0.2039 | 0.5945 | 0.6797 | 0.0190 | 0.5647 | 0.5729 |
+| 2025 | ensemble_calibrated | 693 | 0.1865 | 0.5529 | 0.7128 | 0.0445 | 0.5820 | 0.5729 |
+| 2025 | ensemble_weighted | 693 | 0.1865 | 0.5529 | 0.7128 | 0.0445 | 0.5820 | 0.5729 |
+| 2026 | base_rate | 968 | 0.2060 | 0.5982 | 0.6684 | 0.0175 | 0.5686 | 0.5754 |
+| 2026 | ensemble_calibrated | 968 | 0.1843 | 0.5494 | 0.7190 | 0.0331 | 0.5942 | 0.5754 |
+| 2026 | ensemble_weighted | 968 | 0.1843 | 0.5494 | 0.7190 | 0.0331 | 0.5942 | 0.5754 |
+
+## Backtest – football / UEL
+
+* Generated: 2026-12-02T18:30:30.815679+00:00
+* Predicted period: 2025-09-01 → 2026-12-31 (272 matches)
+* Validation (weights/calibration learned): 2025-09-24 → 2026-02-19
+* Test (reported below): 2026-02-19 → 2026-11-26
+* Refit every 7 days (ML every 28 days); no look-ahead.
+
+### Headline (TEST period; markets produced by every model, pooled)
+
+| model | markets | n | brier | log_loss | accuracy |
+|---|---|---|---|---|---|
+| ensemble_calibrated | 12.0 | 1516.0 | 0.2171 | 0.6230 | 0.6372 |
+| ensemble_weighted | 12.0 | 1516.0 | 0.2171 | 0.6230 | 0.6372 |
+| ensemble_equal | 12.0 | 1516.0 | 0.2178 | 0.6250 | 0.6385 |
+| poisson | 12.0 | 1516.0 | 0.2185 | 0.6256 | 0.6346 |
+| dixon_coles | 12.0 | 1516.0 | 0.2198 | 0.6290 | 0.6372 |
+| elo | 12.0 | 1516.0 | 0.2198 | 0.6309 | 0.6425 |
+| xgboost | 12.0 | 1516.0 | 0.2199 | 0.6326 | 0.6412 |
+| lightgbm | 12.0 | 1516.0 | 0.2209 | 0.6354 | 0.6438 |
+| logistic | 12.0 | 1516.0 | 0.2232 | 0.6383 | 0.6201 |
+| random_forest | 12.0 | 1516.0 | 0.2242 | 0.6412 | 0.6438 |
+| xg | 12.0 | 1516.0 | 0.2257 | 0.6422 | 0.6201 |
+| base_rate | 12.0 | 1516.0 | 0.2327 | 0.6559 | 0.5910 |
+
+### Key markets (TEST period)
+
+| market | metric | n | ensemble_calibrated | ensemble_weighted | base_rate | dixon_coles | elo | ensemble_equal | poisson | xg | lightgbm | logistic | random_forest | xgboost |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 1H_OU:over_0.5 | brier (lower=better) | 130 | 0.1890 | 0.1890 | 0.1845 | 0.1961 | 0.1837 | 0.1878 | 0.1944 | 0.1886 |  |  |  |  |
+| 1X2:away | brier (lower=better) | 130 | 0.2189 | 0.2189 | 0.2557 | 0.2186 | 0.2193 | 0.2200 | 0.2183 | 0.2338 | 0.2216 | 0.2207 | 0.2312 | 0.2200 |
+| 1X2:draw | brier (lower=better) | 130 | 0.1499 | 0.1499 | 0.1414 | 0.1527 | 0.1497 | 0.1494 | 0.1513 | 0.1496 | 0.1486 | 0.1484 | 0.1504 | 0.1503 |
+| 1X2:home | brier (lower=better) | 130 | 0.2254 | 0.2254 | 0.2509 | 0.2205 | 0.2327 | 0.2289 | 0.2210 | 0.2413 | 0.2408 | 0.2388 | 0.2432 | 0.2378 |
+| BTTS:yes | brier (lower=better) | 130 | 0.2496 | 0.2496 | 0.2500 | 0.2527 | 0.2539 | 0.2501 | 0.2509 | 0.2531 | 0.2534 | 0.2581 | 0.2518 | 0.2541 |
+| DC:1X | brier (lower=better) | 130 | 0.2189 | 0.2189 | 0.2557 | 0.2186 | 0.2193 | 0.2200 | 0.2183 | 0.2338 | 0.2216 | 0.2207 | 0.2312 | 0.2200 |
+| DC:X2 | brier (lower=better) | 130 | 0.2254 | 0.2254 | 0.2509 | 0.2205 | 0.2327 | 0.2289 | 0.2210 | 0.2413 | 0.2408 | 0.2388 | 0.2432 | 0.2378 |
+| OU:over_1.5 | brier (lower=better) | 130 | 0.1580 | 0.1580 | 0.1560 | 0.1661 | 0.1565 | 0.1572 | 0.1626 | 0.1579 |  |  |  |  |
+| OU:over_2.5 | brier (lower=better) | 130 | 0.2445 | 0.2445 | 0.2423 | 0.2617 | 0.2437 | 0.2415 | 0.2573 | 0.2413 | 0.2367 | 0.2493 | 0.2354 | 0.2362 |
+| OU:over_3.5 | brier (lower=better) | 130 | 0.2260 | 0.2260 | 0.2337 | 0.2298 | 0.2328 | 0.2262 | 0.2295 | 0.2271 |  |  |  |  |
+| TEAM_OU:home_over_0.5 | brier (lower=better) | 130 | 0.1708 | 0.1708 | 0.1743 | 0.1710 | 0.1736 | 0.1716 | 0.1701 | 0.1774 |  |  |  |  |
+
+### Confidence buckets – calibrated ensemble (TEST period)
+
+Hit rate within each probability band. A label is only supported when the lower bound of the 90% interval
+is at or above the band's lower edge.
+
+| bucket | n | mean_pred | hit_rate | hit_lo90 | hit_hi90 | supported |
+|---|---|---|---|---|---|---|
+| 0.60-0.65 | 166 | 0.6240 | 0.6807 | 0.6187 | 0.7369 | True |
+| 0.65-0.75 | 589 | 0.7068 | 0.7182 | 0.6867 | 0.7476 | True |
+| 0.75-0.85 | 559 | 0.7913 | 0.8104 | 0.7816 | 0.8361 | True |
+| 0.85-1.00 | 298 | 0.9125 | 0.9060 | 0.8745 | 0.9303 | True |
+
+### Betting simulation (opening prices, flat 1-unit stakes, edge ≥ 2%)
+
+_no data_
+
+### By period (calibrated ensemble vs baselines)
+
+| period | model | n | brier | log_loss | accuracy | ece | mean_pred | hit_rate |
+|---|---|---|---|---|---|---|---|---|
+| 2025 | base_rate | 495 | 0.2187 | 0.6272 | 0.6242 | 0.0596 | 0.5374 | 0.5273 |
+| 2025 | ensemble_calibrated | 495 | 0.2172 | 0.6251 | 0.6505 | 0.0196 | 0.5259 | 0.5273 |
+| 2025 | ensemble_weighted | 495 | 0.2172 | 0.6251 | 0.6505 | 0.0196 | 0.5259 | 0.5273 |
+| 2026 | base_rate | 935 | 0.2172 | 0.6239 | 0.6545 | 0.0462 | 0.5378 | 0.5561 |
+| 2026 | ensemble_calibrated | 935 | 0.2015 | 0.5896 | 0.6845 | 0.0419 | 0.5363 | 0.5561 |
+| 2026 | ensemble_weighted | 935 | 0.2015 | 0.5896 | 0.6845 | 0.0419 | 0.5363 | 0.5561 |

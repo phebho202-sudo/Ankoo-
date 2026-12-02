@@ -1,6 +1,6 @@
 # Backtest – football / LIGUE1
 
-* Generated: 2026-12-02T16:47:31.395099+00:00
+* Generated: 2026-12-02T18:02:02.005621+00:00
 * Predicted period: 2024-08-01 → 2026-11-30 (720 matches)
 * Validation (weights/calibration learned): 2024-08-16 → 2025-04-19
 * Test (reported below): 2025-04-19 → 2026-11-29
@@ -46,10 +46,10 @@ is at or above the band's lower edge.
 
 | bucket | n | mean_pred | hit_rate | hit_lo90 | hit_hi90 | supported |
 |---|---|---|---|---|---|---|
-| 0.60-0.65 | 602 | 0.6247 | 0.6395 | 0.6068 | 0.6710 | True |
-| 0.65-0.75 | 1791 | 0.7071 | 0.7091 | 0.6911 | 0.7264 | True |
-| 0.75-0.85 | 2149 | 0.7923 | 0.7878 | 0.7729 | 0.8020 | True |
-| 0.85-1.00 | 1002 | 0.9175 | 0.9192 | 0.9038 | 0.9322 | True |
+| 0.60-0.65 | 604 | 0.6250 | 0.6275 | 0.5946 | 0.6592 | False |
+| 0.65-0.75 | 1797 | 0.7071 | 0.7023 | 0.6842 | 0.7197 | True |
+| 0.75-0.85 | 2224 | 0.7928 | 0.7855 | 0.7709 | 0.7995 | True |
+| 0.85-1.00 | 1056 | 0.9165 | 0.9186 | 0.9036 | 0.9314 | True |
 
 ## Betting simulation (opening prices, flat 1-unit stakes, edge ≥ 2%)
 

@@ -1,6 +1,6 @@
 # Backtest – basketball / WNBA
 
-* Generated: 2026-12-02T16:56:58.962252+00:00
+* Generated: 2026-12-02T18:13:12.982784+00:00
 * Predicted period: 2025-05-15 → 2026-11-02 (662 matches)
 * Validation (weights/calibration learned): 2025-05-16 → 2025-09-08
 * Test (reported below): 2025-09-08 → 2026-11-01

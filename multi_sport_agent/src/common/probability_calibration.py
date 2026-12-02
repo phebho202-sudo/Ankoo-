@@ -109,8 +109,14 @@ class MarketCalibrators:
     def load(path: Path) -> "MarketCalibrators":
         try:
             with open(path, "rb") as f:
-                return pickle.load(f)
-        except (FileNotFoundError, EOFError, pickle.UnpicklingError, AttributeError):
+                obj = pickle.load(f)
+            return obj if isinstance(obj, MarketCalibrators) else MarketCalibrators()
+        except FileNotFoundError:
+            return MarketCalibrators()
+        except Exception as exc:  # e.g. pickled with another scikit-learn version
+            import logging
+            logging.getLogger(__name__).warning("calibrators at %s unusable (%s) – re-run the backtest; "
+                                                "continuing without calibration", path, exc)
             return MarketCalibrators()
 
 

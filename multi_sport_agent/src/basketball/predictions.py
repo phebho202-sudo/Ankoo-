@@ -159,7 +159,9 @@ class BasketballEngine:
             sd_t = self.eff.sd_total if not getattr(self.eff, "_failed", True) else 18.0
             spread_m = float(np.std(margins)) if len(margins) > 1 else 1.5
             expected = {"home_pts": (mu_t + mu_m) / 2, "away_pts": (mu_t - mu_m) / 2, "margin": mu_m, "total": mu_t,
-                        "sd_margin": sd_m, "sd_total": sd_t, "model_spread_margin": spread_m}
+                        "sd_margin": sd_m, "sd_total": sd_t, "model_spread_margin": spread_m,
+                        "line_source": {"spread": "bookmaker" if pd.notna(row.get("spread_line")) else "model",
+                                        "total": "bookmaker" if pd.notna(row.get("total_line")) else "model"}}
             mc, intervals = _simulate(mu_m, mu_t, sd_m, sd_t, max(spread_m, 1.0), self.period, lines)
             outs.append(mc)
             for k, (lo, med, hi) in intervals.items():
@@ -177,6 +179,26 @@ class BasketballEngine:
                     lo, hi = (self.calibrators.apply(gk, x)[0] for x in c.interval)
                     c.interval = (min(lo, hi), max(lo, hi))
         renormalise(cons)
+        # market reference: probability of each line market if the bookmaker's own line were the true
+        # centre (same spread as our model). Alternative lines far from the book line are "likely" for the
+        # market too, so ranking compares the model with this reference instead of a league base rate.
+        if expected:
+            from scipy.stats import norm as _norm
+            sp, tot = row.get("spread_line"), row.get("total_line")
+            for k, c in cons.items():
+                g, sel = k.split(":", 1)
+                try:
+                    if g == "SPREAD" and pd.notna(sp):
+                        side, L = sel.split("_")
+                        mkt_margin = -float(sp)                      # book's expected home margin
+                        p_home = 1 - _norm.cdf(-float(L) if side == "home" else float(L), mkt_margin, expected["sd_margin"])
+                        c.market_reference = float(p_home if side == "home" else 1 - p_home)
+                    elif g == "TOTAL" and pd.notna(tot):
+                        side, L = sel.split("_")
+                        p_over = 1 - _norm.cdf(float(L), float(tot), expected["sd_total"])
+                        c.market_reference = float(p_over if side == "over" else 1 - p_over)
+                except ValueError:
+                    continue
         if feat_row is not None and len(feat_row):
             fr = feat_row.iloc[0]
             for side in ("home", "away"):
@@ -190,7 +212,9 @@ class BasketballEngine:
         return MatchPrediction(
             sport="basketball", league=self.league_code, match_id=str(row["game_id"]),
             start_time=pd.Timestamp(row["date"]).isoformat(), home=row["home"], away=row["away"],
-            consensus={k: {**c.to_dict(), "raw_probability": getattr(c, "raw_probability", c.probability)} for k, c in cons.items()},
+            consensus={k: {**c.to_dict(), "raw_probability": getattr(c, "raw_probability", c.probability),
+                           **({"market_reference": c.market_reference} if hasattr(c, "market_reference") else {})}
+                       for k, c in cons.items()},
             model_outputs=[o.to_dict() for o in outs], expected=expected, notes=notes, market_prices=prices,
             generated_at=datetime.now(timezone.utc).isoformat(), model_version=config.MODEL_VERSION,
         )

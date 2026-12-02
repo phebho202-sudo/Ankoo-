@@ -1,6 +1,6 @@
 # Backtest – football / PRIMEIRA
 
-* Generated: 2026-12-02T16:51:27.310212+00:00
+* Generated: 2026-12-02T18:06:10.575808+00:00
 * Predicted period: 2024-08-01 → 2026-12-01 (713 matches)
 * Validation (weights/calibration learned): 2024-08-09 → 2025-04-29
 * Test (reported below): 2025-04-29 → 2026-11-30
@@ -46,10 +46,10 @@ is at or above the band's lower edge.
 
 | bucket | n | mean_pred | hit_rate | hit_lo90 | hit_hi90 | supported |
 |---|---|---|---|---|---|---|
-| 0.60-0.65 | 527 | 0.6251 | 0.6262 | 0.5910 | 0.6601 | False |
-| 0.65-0.75 | 2022 | 0.7063 | 0.7310 | 0.7144 | 0.7469 | True |
-| 0.75-0.85 | 1498 | 0.7912 | 0.8104 | 0.7932 | 0.8265 | True |
-| 0.85-1.00 | 1222 | 0.9135 | 0.9435 | 0.9317 | 0.9534 | True |
+| 0.60-0.65 | 521 | 0.6254 | 0.6296 | 0.5942 | 0.6636 | False |
+| 0.65-0.75 | 2056 | 0.7068 | 0.7237 | 0.7072 | 0.7397 | True |
+| 0.75-0.85 | 1534 | 0.7914 | 0.8057 | 0.7886 | 0.8218 | True |
+| 0.85-1.00 | 1292 | 0.9150 | 0.9450 | 0.9337 | 0.9546 | True |
 
 ## Betting simulation (opening prices, flat 1-unit stakes, edge ≥ 2%)
 

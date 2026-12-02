@@ -70,7 +70,7 @@ class FootballLeague:
     @property
     def model_key(self) -> str:
         """League label used inside fitted models (cups use the ESPN slug of the pooled data)."""
-        return self.espn_slug if self.is_cup else self.code
+        return self.espn_slug if (self.is_cup and self.espn_slug) else self.code
 
 
 FOOTBALL_LEAGUES: dict[str, FootballLeague] = {

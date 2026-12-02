@@ -1,6 +1,6 @@
 # Backtest – football / BUNDES
 
-* Generated: 2026-12-02T16:45:17.648405+00:00
+* Generated: 2026-12-02T18:00:14.315653+00:00
 * Predicted period: 2024-08-01 → 2026-11-30 (711 matches)
 * Validation (weights/calibration learned): 2024-08-23 → 2025-05-04
 * Test (reported below): 2025-05-04 → 2026-11-29
@@ -46,10 +46,10 @@ is at or above the band's lower edge.
 
 | bucket | n | mean_pred | hit_rate | hit_lo90 | hit_hi90 | supported |
 |---|---|---|---|---|---|---|
-| 0.60-0.65 | 810 | 0.6237 | 0.6481 | 0.6201 | 0.6752 | True |
-| 0.65-0.75 | 1353 | 0.7046 | 0.7191 | 0.6986 | 0.7388 | True |
-| 0.75-0.85 | 2151 | 0.7983 | 0.8187 | 0.8046 | 0.8320 | True |
-| 0.85-1.00 | 1134 | 0.9153 | 0.9215 | 0.9074 | 0.9337 | True |
+| 0.60-0.65 | 785 | 0.6237 | 0.6420 | 0.6134 | 0.6697 | True |
+| 0.65-0.75 | 1373 | 0.7054 | 0.7101 | 0.6896 | 0.7298 | True |
+| 0.75-0.85 | 2227 | 0.7983 | 0.8172 | 0.8034 | 0.8303 | True |
+| 0.85-1.00 | 1182 | 0.9149 | 0.9196 | 0.9056 | 0.9317 | True |
 
 ## Betting simulation (opening prices, flat 1-unit stakes, edge ≥ 2%)
 

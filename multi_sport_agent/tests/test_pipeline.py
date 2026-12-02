@@ -121,3 +121,26 @@ def test_odds_api_mapping_offline(monkeypatch):
     prices = ResearchAgent(verbose=False)._odds_api_prices("basketball", "NBA", fx, ScanResult("x"))
     assert prices["g1"] == {"ML:home": 1.5, "SPREAD:home_-5.5": 1.91, "TOTAL:over_221.5": 1.9}
     assert fx.loc[0, "spread_line"] == -5.5 and fx.loc[0, "total_line"] == 221.5
+
+
+def test_basketball_model_lines_not_ranked():
+    th = config.OpportunityThresholds()
+    th.require_backtest = False
+    m = _mp(0.72, sport="basketball", market="TOTAL:over_200.5")
+    m.expected = {"line_source": {"spread": "model", "total": "model"}}
+    assert find_opportunities([m], th) == []
+    m.expected = {"line_source": {"spread": "model", "total": "bookmaker"}}
+    assert len(find_opportunities([m], th)) == 1
+    w = _mp(0.72, sport="basketball", market="ML:home")
+    assert len(find_opportunities([w], th)) == 1
+
+
+def test_alt_lines_compared_with_market_reference():
+    th = config.OpportunityThresholds()
+    th.require_backtest = False
+    m = _mp(0.72, sport="basketball", market="TOTAL:over_212.5")
+    m.expected = {"line_source": {"spread": "bookmaker", "total": "bookmaker"}}
+    m.consensus["TOTAL:over_212.5"]["market_reference"] = 0.70   # the book line implies ~70% too
+    assert find_opportunities([m], th) == []                    # model merely agrees with the market
+    m.consensus["TOTAL:over_212.5"]["market_reference"] = 0.55
+    assert len(find_opportunities([m], th)) == 1

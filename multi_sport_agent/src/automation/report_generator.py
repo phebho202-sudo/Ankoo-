@@ -149,8 +149,8 @@ def html_report(md_text: str, title: str) -> str:
             out.append(f"<h2>{esc[3:]}</h2>")
         elif line.startswith("# "):
             out.append(f"<h1>{esc[2:]}</h1>")
-        elif line.startswith("&gt; "):
-            out.append(f"<p class='note'>{esc[5:]}</p>")
+        elif line.startswith("> "):
+            out.append(f"<p class='note'>{esc[5:]}</p>")  # esc starts with "&gt; "
         elif line.strip():
             out.append(f"<p>{esc}</p>")
     if in_table:

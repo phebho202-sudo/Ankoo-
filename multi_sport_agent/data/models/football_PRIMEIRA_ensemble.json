@@ -1,0 +1,94 @@
+{
+ "weights": {
+  "dixon_coles": 1.6407820120893066,
+  "elo": 1.0652798773577021,
+  "lightgbm": 0.20255178864763984,
+  "logistic": 0.24201077007671595,
+  "poisson": 1.7376694250490727,
+  "random_forest": 1.3207950692256454,
+  "xg": 1.500754041156487,
+  "xgboost": 0.29015701639743097
+ },
+ "correlations": {
+  "dixon_coles": {
+   "dixon_coles": 1.0,
+   "elo": 0.938,
+   "lightgbm": 0.831,
+   "logistic": 0.815,
+   "poisson": 1.0,
+   "random_forest": 0.923,
+   "xg": 0.953,
+   "xgboost": 0.84
+  },
+  "elo": {
+   "dixon_coles": 0.938,
+   "elo": 1.0,
+   "lightgbm": 0.803,
+   "logistic": 0.8,
+   "poisson": 0.941,
+   "random_forest": 0.893,
+   "xg": 0.932,
+   "xgboost": 0.813
+  },
+  "lightgbm": {
+   "dixon_coles": 0.831,
+   "elo": 0.803,
+   "lightgbm": 1.0,
+   "logistic": 0.876,
+   "poisson": 0.833,
+   "random_forest": 0.926,
+   "xg": 0.83,
+   "xgboost": 0.986
+  },
+  "logistic": {
+   "dixon_coles": 0.815,
+   "elo": 0.8,
+   "lightgbm": 0.876,
+   "logistic": 1.0,
+   "poisson": 0.818,
+   "random_forest": 0.88,
+   "xg": 0.832,
+   "xgboost": 0.88
+  },
+  "poisson": {
+   "dixon_coles": 1.0,
+   "elo": 0.941,
+   "lightgbm": 0.833,
+   "logistic": 0.818,
+   "poisson": 1.0,
+   "random_forest": 0.926,
+   "xg": 0.958,
+   "xgboost": 0.843
+  },
+  "random_forest": {
+   "dixon_coles": 0.923,
+   "elo": 0.893,
+   "lightgbm": 0.926,
+   "logistic": 0.88,
+   "poisson": 0.926,
+   "random_forest": 1.0,
+   "xg": 0.924,
+   "xgboost": 0.933
+  },
+  "xg": {
+   "dixon_coles": 0.953,
+   "elo": 0.932,
+   "lightgbm": 0.83,
+   "logistic": 0.832,
+   "poisson": 0.958,
+   "random_forest": 0.924,
+   "xg": 1.0,
+   "xgboost": 0.841
+  },
+  "xgboost": {
+   "dixon_coles": 0.84,
+   "elo": 0.813,
+   "lightgbm": 0.986,
+   "logistic": 0.88,
+   "poisson": 0.843,
+   "random_forest": 0.933,
+   "xg": 0.841,
+   "xgboost": 1.0
+  }
+ }
+}

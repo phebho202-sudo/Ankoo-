@@ -1,0 +1,46 @@
+{
+ "weights": {
+  "efficiency": 0.5611677599557706,
+  "elo": 1.0583946225649958,
+  "logistic": 0.004990447030069922,
+  "random_forest": 0.798985771955692,
+  "xgboost": 2.576461398493472
+ },
+ "correlations": {
+  "efficiency": {
+   "efficiency": 1.0,
+   "elo": 0.844,
+   "logistic": 0.75,
+   "random_forest": 0.909,
+   "xgboost": 0.86
+  },
+  "elo": {
+   "efficiency": 0.844,
+   "elo": 1.0,
+   "logistic": 0.789,
+   "random_forest": 0.917,
+   "xgboost": 0.913
+  },
+  "logistic": {
+   "efficiency": 0.75,
+   "elo": 0.789,
+   "logistic": 1.0,
+   "random_forest": 0.799,
+   "xgboost": 0.838
+  },
+  "random_forest": {
+   "efficiency": 0.909,
+   "elo": 0.917,
+   "logistic": 0.799,
+   "random_forest": 1.0,
+   "xgboost": 0.937
+  },
+  "xgboost": {
+   "efficiency": 0.86,
+   "elo": 0.913,
+   "logistic": 0.838,
+   "random_forest": 0.937,
+   "xgboost": 1.0
+  }
+ }
+}

@@ -1,6 +1,6 @@
 # Backtest – football / LALIGA
 
-* Generated: 2026-12-02T16:41:05.405621+00:00
+* Generated: 2026-12-02T17:56:18.306673+00:00
 * Predicted period: 2024-08-01 → 2026-12-01 (899 matches)
 * Validation (weights/calibration learned): 2024-08-15 → 2025-05-13
 * Test (reported below): 2025-05-13 → 2026-11-30
@@ -46,10 +46,10 @@ is at or above the band's lower edge.
 
 | bucket | n | mean_pred | hit_rate | hit_lo90 | hit_hi90 | supported |
 |---|---|---|---|---|---|---|
-| 0.60-0.65 | 786 | 0.6252 | 0.6463 | 0.6178 | 0.6738 | True |
-| 0.65-0.75 | 2511 | 0.7062 | 0.7332 | 0.7184 | 0.7474 | True |
-| 0.75-0.85 | 1991 | 0.7913 | 0.8272 | 0.8128 | 0.8407 | True |
-| 0.85-1.00 | 1290 | 0.9113 | 0.9388 | 0.9268 | 0.9488 | True |
+| 0.60-0.65 | 778 | 0.6254 | 0.6414 | 0.6127 | 0.6691 | True |
+| 0.65-0.75 | 2599 | 0.7061 | 0.7330 | 0.7185 | 0.7470 | True |
+| 0.75-0.85 | 2060 | 0.7910 | 0.8238 | 0.8096 | 0.8372 | True |
+| 0.85-1.00 | 1356 | 0.9108 | 0.9381 | 0.9264 | 0.9480 | True |
 
 ## Betting simulation (opening prices, flat 1-unit stakes, edge ≥ 2%)
 

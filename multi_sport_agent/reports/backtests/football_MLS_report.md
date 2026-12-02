@@ -1,6 +1,6 @@
 # Backtest – football / MLS
 
-* Generated: 2026-12-02T16:59:09.351110+00:00
+* Generated: 2026-12-02T18:09:30.670742+00:00
 * Predicted period: 2025-03-01 → 2026-12-07 (1055 matches)
 * Validation (weights/calibration learned): 2025-03-01 → 2025-09-17
 * Test (reported below): 2025-09-17 → 2026-11-29
@@ -46,10 +46,10 @@ is at or above the band's lower edge.
 
 | bucket | n | mean_pred | hit_rate | hit_lo90 | hit_hi90 | supported |
 |---|---|---|---|---|---|---|
-| 0.60-0.65 | 1221 | 0.6245 | 0.6618 | 0.6391 | 0.6836 | True |
-| 0.65-0.75 | 2013 | 0.7054 | 0.7178 | 0.7010 | 0.7340 | True |
-| 0.75-0.85 | 3313 | 0.7974 | 0.8080 | 0.7965 | 0.8190 | True |
-| 0.85-1.00 | 1415 | 0.9142 | 0.9314 | 0.9196 | 0.9417 | True |
+| 0.60-0.65 | 1219 | 0.6246 | 0.6423 | 0.6195 | 0.6646 | True |
+| 0.65-0.75 | 2122 | 0.7054 | 0.7149 | 0.6985 | 0.7307 | True |
+| 0.75-0.85 | 3420 | 0.7972 | 0.8102 | 0.7990 | 0.8210 | True |
+| 0.85-1.00 | 1431 | 0.9138 | 0.9315 | 0.9197 | 0.9417 | True |
 
 ## Betting simulation (opening prices, flat 1-unit stakes, edge ≥ 2%)
 

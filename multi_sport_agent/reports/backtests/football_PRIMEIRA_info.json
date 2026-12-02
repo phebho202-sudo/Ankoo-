@@ -1,6 +1,6 @@
 {
  "info": {
-  "generated_at": "2026-12-02T16:51:27.310212+00:00",
+  "generated_at": "2026-12-02T18:06:10.575808+00:00",
   "start": "2024-08-01",
   "end": "2026-12-01",
   "refit_days": 7,
@@ -34,7 +34,7 @@
    "xg": 0.5932167174914662,
    "xgboost": 0.6260827323429872
   },
-  "runtime_s": 88.2
+  "runtime_s": 93.5
  },
  "weights": {
   "dixon_coles": 1.6407820120893066,
@@ -64,7 +64,7 @@
    "logistic": 0.8,
    "poisson": 0.941,
    "random_forest": 0.893,
-   "xg": 0.933,
+   "xg": 0.932,
    "xgboost": 0.813
   },
   "lightgbm": {
@@ -109,7 +109,7 @@
   },
   "xg": {
    "dixon_coles": 0.953,
-   "elo": 0.933,
+   "elo": 0.932,
    "lightgbm": 0.83,
    "logistic": 0.832,
    "poisson": 0.958,

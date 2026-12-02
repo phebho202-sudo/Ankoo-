@@ -1,6 +1,6 @@
 # Backtest – football / EREDIV
 
-* Generated: 2026-12-02T16:53:04.342740+00:00
+* Generated: 2026-12-02T18:07:46.795615+00:00
 * Predicted period: 2024-08-01 → 2026-11-30 (733 matches)
 * Validation (weights/calibration learned): 2024-08-10 → 2025-05-10
 * Test (reported below): 2025-05-10 → 2026-11-29
@@ -46,10 +46,10 @@ is at or above the band's lower edge.
 
 | bucket | n | mean_pred | hit_rate | hit_lo90 | hit_hi90 | supported |
 |---|---|---|---|---|---|---|
-| 0.60-0.65 | 869 | 0.6236 | 0.6272 | 0.5998 | 0.6537 | False |
-| 0.65-0.75 | 1380 | 0.7055 | 0.7413 | 0.7215 | 0.7602 | True |
-| 0.75-0.85 | 2176 | 0.8005 | 0.8231 | 0.8092 | 0.8361 | True |
-| 0.85-1.00 | 1332 | 0.9146 | 0.9362 | 0.9243 | 0.9463 | True |
+| 0.60-0.65 | 871 | 0.6233 | 0.6246 | 0.5972 | 0.6511 | False |
+| 0.65-0.75 | 1388 | 0.7057 | 0.7378 | 0.7179 | 0.7567 | True |
+| 0.75-0.85 | 2225 | 0.8007 | 0.8211 | 0.8074 | 0.8341 | True |
+| 0.85-1.00 | 1400 | 0.9135 | 0.9350 | 0.9233 | 0.9450 | True |
 
 ## Betting simulation (opening prices, flat 1-unit stakes, edge ≥ 2%)
 

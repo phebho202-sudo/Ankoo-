@@ -1,6 +1,6 @@
 {
  "info": {
-  "generated_at": "2026-12-02T16:49:35.837443+00:00",
+  "generated_at": "2026-12-02T18:04:12.186333+00:00",
   "start": "2024-08-01",
   "end": "2026-11-30",
   "refit_days": 7,
@@ -28,43 +28,43 @@
    "dixon_coles": 0.6257559500009744,
    "elo": 0.6340405789285009,
    "lightgbm": 0.6381023141834434,
-   "logistic": 0.6562298289936495,
+   "logistic": 0.6562298289937266,
    "poisson": 0.6255051665610601,
    "random_forest": 0.636079604394712,
    "xg": 0.6240391194346967,
    "xgboost": 0.6411113822462292
   },
-  "runtime_s": 129.6
+  "runtime_s": 139.0
  },
  "weights": {
-  "dixon_coles": 1.4333746256853357,
-  "elo": 0.9472427298284766,
-  "lightgbm": 0.7731465464791567,
-  "logistic": 0.312340166640558,
-  "poisson": 1.451461114469067,
-  "random_forest": 0.855429858888183,
-  "xg": 1.5618532087797532,
-  "xgboost": 0.6651517492294704
+  "dixon_coles": 1.4333746256855515,
+  "elo": 0.9472427298286191,
+  "lightgbm": 0.7731465464792731,
+  "logistic": 0.31234016663939995,
+  "poisson": 1.4514611144692855,
+  "random_forest": 0.8554298588883118,
+  "xg": 1.5618532087799881,
+  "xgboost": 0.6651517492295705
  },
  "correlations": {
   "dixon_coles": {
    "dixon_coles": 1.0,
-   "elo": 0.944,
+   "elo": 0.943,
    "lightgbm": 0.795,
    "logistic": 0.737,
    "poisson": 0.999,
    "random_forest": 0.864,
-   "xg": 0.955,
+   "xg": 0.954,
    "xgboost": 0.796
   },
   "elo": {
-   "dixon_coles": 0.944,
+   "dixon_coles": 0.943,
    "elo": 1.0,
    "lightgbm": 0.846,
    "logistic": 0.787,
    "poisson": 0.952,
    "random_forest": 0.941,
-   "xg": 0.975,
+   "xg": 0.974,
    "xgboost": 0.854
   },
   "lightgbm": {
@@ -94,7 +94,7 @@
    "logistic": 0.746,
    "poisson": 1.0,
    "random_forest": 0.875,
-   "xg": 0.962,
+   "xg": 0.961,
    "xgboost": 0.806
   },
   "random_forest": {
@@ -108,11 +108,11 @@
    "xgboost": 0.941
   },
   "xg": {
-   "dixon_coles": 0.955,
-   "elo": 0.975,
+   "dixon_coles": 0.954,
+   "elo": 0.974,
    "lightgbm": 0.844,
    "logistic": 0.795,
-   "poisson": 0.962,
+   "poisson": 0.961,
    "random_forest": 0.921,
    "xg": 1.0,
    "xgboost": 0.85

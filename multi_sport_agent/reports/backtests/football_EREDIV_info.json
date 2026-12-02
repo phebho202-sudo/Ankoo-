@@ -1,6 +1,6 @@
 {
  "info": {
-  "generated_at": "2026-12-02T16:53:04.342740+00:00",
+  "generated_at": "2026-12-02T18:07:46.795615+00:00",
   "start": "2024-08-01",
   "end": "2026-11-30",
   "refit_days": 7,
@@ -28,23 +28,23 @@
    "dixon_coles": 0.618467325965825,
    "elo": 0.6130671120681729,
    "lightgbm": 0.6345494862690426,
-   "logistic": 0.6435284054893999,
+   "logistic": 0.6435284054894063,
    "poisson": 0.6157805114327267,
    "random_forest": 0.6063388541005982,
    "xg": 0.6007748165298806,
    "xgboost": 0.631462571765003
   },
-  "runtime_s": 90.6
+  "runtime_s": 91.7
  },
  "weights": {
-  "dixon_coles": 0.8923604705376291,
-  "elo": 1.1689729956059907,
-  "lightgbm": 0.39931962075437466,
-  "logistic": 0.2548859498759079,
-  "poisson": 1.0206662635089725,
-  "random_forest": 1.6364650860052312,
-  "xg": 2.161365847617108,
-  "xgboost": 0.46596376609478607
+  "dixon_coles": 0.8923604705376381,
+  "elo": 1.1689729956060024,
+  "lightgbm": 0.39931962075437866,
+  "logistic": 0.25488594987582974,
+  "poisson": 1.0206662635089827,
+  "random_forest": 1.6364650860052479,
+  "xg": 2.16136584761713,
+  "xgboost": 0.4659637660947908
  },
  "correlations": {
   "dixon_coles": {
@@ -54,7 +54,7 @@
    "logistic": 0.788,
    "poisson": 0.999,
    "random_forest": 0.909,
-   "xg": 0.952,
+   "xg": 0.951,
    "xgboost": 0.817
   },
   "elo": {
@@ -62,9 +62,9 @@
    "elo": 1.0,
    "lightgbm": 0.836,
    "logistic": 0.809,
-   "poisson": 0.946,
+   "poisson": 0.945,
    "random_forest": 0.929,
-   "xg": 0.933,
+   "xg": 0.932,
    "xgboost": 0.841
   },
   "lightgbm": {
@@ -89,12 +89,12 @@
   },
   "poisson": {
    "dixon_coles": 0.999,
-   "elo": 0.946,
+   "elo": 0.945,
    "lightgbm": 0.816,
    "logistic": 0.787,
    "poisson": 1.0,
    "random_forest": 0.911,
-   "xg": 0.956,
+   "xg": 0.955,
    "xgboost": 0.82
   },
   "random_forest": {
@@ -108,11 +108,11 @@
    "xgboost": 0.938
   },
   "xg": {
-   "dixon_coles": 0.952,
-   "elo": 0.933,
+   "dixon_coles": 0.951,
+   "elo": 0.932,
    "lightgbm": 0.833,
    "logistic": 0.809,
-   "poisson": 0.956,
+   "poisson": 0.955,
    "random_forest": 0.929,
    "xg": 1.0,
    "xgboost": 0.841

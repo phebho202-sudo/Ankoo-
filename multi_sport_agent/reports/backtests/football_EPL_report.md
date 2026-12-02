@@ -1,6 +1,6 @@
 # Backtest – football / EPL
 
-* Generated: 2026-12-02T16:38:43.021245+00:00
+* Generated: 2026-12-02T17:52:39.183527+00:00
 * Predicted period: 2024-08-01 → 2026-11-30 (880 matches)
 * Validation (weights/calibration learned): 2024-08-16 → 2025-05-16
 * Test (reported below): 2025-05-16 → 2026-11-29
@@ -46,10 +46,10 @@ is at or above the band's lower edge.
 
 | bucket | n | mean_pred | hit_rate | hit_lo90 | hit_hi90 | supported |
 |---|---|---|---|---|---|---|
-| 0.60-0.65 | 624 | 0.6249 | 0.6538 | 0.6219 | 0.6845 | True |
-| 0.65-0.75 | 2274 | 0.7090 | 0.7137 | 0.6979 | 0.7291 | True |
-| 0.75-0.85 | 2316 | 0.7895 | 0.7962 | 0.7821 | 0.8096 | True |
-| 0.85-1.00 | 1047 | 0.9151 | 0.9255 | 0.9110 | 0.9378 | True |
+| 0.60-0.65 | 598 | 0.6250 | 0.6371 | 0.6042 | 0.6688 | True |
+| 0.65-0.75 | 2318 | 0.7092 | 0.7049 | 0.6891 | 0.7203 | True |
+| 0.75-0.85 | 2410 | 0.7899 | 0.7963 | 0.7824 | 0.8094 | True |
+| 0.85-1.00 | 1107 | 0.9141 | 0.9223 | 0.9080 | 0.9345 | True |
 
 ## Betting simulation (opening prices, flat 1-unit stakes, edge ≥ 2%)
 

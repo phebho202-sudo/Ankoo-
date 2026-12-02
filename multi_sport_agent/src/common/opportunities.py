@@ -130,6 +130,20 @@ def _history_check(profile: dict | None, sport: str, market: str, p: float, th) 
     return support, detail, hist, warns
 
 
+LINE_GROUPS = {"SPREAD": "spread", "TOTAL": "total"}
+
+
+def _line_is_real(p: MatchPrediction, mk: str) -> bool:
+    """Basketball line markets are rankable only at/around a bookmaker line."""
+    group = mk.split(":")[0]
+    if group in ("ML", "1H_ML", "Q1_ML"):
+        return True
+    kind = LINE_GROUPS.get(group)
+    if kind is None:          # team totals, half / quarter totals: lines are always model-derived
+        return False
+    return (p.expected or {}).get("line_source", {}).get(kind) == "bookmaker"
+
+
 def _base_rate(profile: dict | None, sport: str, market: str) -> float | None:
     """League frequency of the outcome observed in the backtest period."""
     if not profile:
@@ -162,6 +176,8 @@ def find_opportunities(preds: list[MatchPrediction], th: config.OpportunityThres
             prob = float(c["probability"])
             if prob < th.minimum or prob > MAX_USEFUL_PROB:
                 continue
+            if p.sport == "basketball" and not _line_is_real(p, mk):
+                continue  # probability at a model-chosen line: shown in predictions, never ranked
             warns = []
             if dq < th.min_data_quality:
                 continue
@@ -176,10 +192,12 @@ def find_opportunities(preds: list[MatchPrediction], th: config.OpportunityThres
                 warns.append(f"90% interval reaches {iv[0]:.0%} – below the minimum threshold")
             support, detail, hist, hw = _history_check(prof, p.sport, mk, prob, th)
             warns += hw
-            base = _base_rate(prof, p.sport, mk)
+            base = c.get("market_reference")
+            if base is None:
+                base = _base_rate(prof, p.sport, mk)
             lift = abs(prob - base) if base is not None else None
             explicitly_requested = bool(markets) and (mk in markets or mk.split(":")[0] in markets)
-            if prof and base is None and not explicitly_requested:
+            if prof and _base_rate(prof, p.sport, mk) is None and not explicitly_requested:
                 continue  # market never validated in this league's backtest -> no evidence to rank it
             if lift is not None and lift < th.min_lift_over_base and not explicitly_requested:
                 continue  # the model adds nothing beyond "this usually happens in this league"

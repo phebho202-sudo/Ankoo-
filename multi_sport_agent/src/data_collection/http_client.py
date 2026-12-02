@@ -159,7 +159,8 @@ class HttpClient:
         if stale is not None:
             log.warning("Using stale cache for %s (%s)", public_url, last_err)
             return stale
-        raise SourceUnavailable(f"Could not fetch {public_url}: {last_err}")
+        reason = "network blocked or unreachable" if isinstance(last_err, requests.ConnectionError) else str(last_err)[:120]
+        raise SourceUnavailable(f"Could not fetch {public_url}: {reason}")
 
 
 _default_client: HttpClient | None = None

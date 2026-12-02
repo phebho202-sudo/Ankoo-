@@ -95,7 +95,7 @@ def run(league_code: str, history: pd.DataFrame, test_start: str | pd.Timestamp,
                          calibrators=MarketCalibrators())
     feats = eng.compute_features() if use_ml else None
     own = hist[(hist["league"].astype(str) == lg.model_key) | (hist["league"].astype(str) == league_code)]
-    if lg.is_cup:
+    if lg.is_cup and lg.espn_slug:
         own = hist[hist["league"].astype(str) == lg.espn_slug]
     targets = own[(own["status"] == "final") & own["fthg"].notna() & (own["date"] >= start) & (own["date"] < end)]
     if targets.empty:

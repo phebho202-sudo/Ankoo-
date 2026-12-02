@@ -1,6 +1,6 @@
 {
  "info": {
-  "generated_at": "2026-12-02T16:38:43.021245+00:00",
+  "generated_at": "2026-12-02T17:52:39.183527+00:00",
   "start": "2024-08-01",
   "end": "2026-11-30",
   "refit_days": 7,
@@ -28,23 +28,23 @@
    "dixon_coles": 0.6134169540833401,
    "elo": 0.626366990655399,
    "lightgbm": 0.6297839477980751,
-   "logistic": 0.6246710794692627,
+   "logistic": 0.6246710794696673,
    "poisson": 0.6165924281283753,
    "random_forest": 0.6238934034692862,
    "xg": 0.6239829148465778,
    "xgboost": 0.6279398437014467
   },
-  "runtime_s": 483.2
+  "runtime_s": 1096.3
  },
  "weights": {
-  "dixon_coles": 1.5832191645741502,
-  "elo": 0.828580230610253,
-  "lightgbm": 0.6984515500478573,
-  "logistic": 0.9019050332547982,
-  "poisson": 1.3507858280384202,
-  "random_forest": 0.937665269597793,
-  "xg": 0.9334780611710154,
-  "xgboost": 0.7659148627057126
+  "dixon_coles": 1.5832191645777607,
+  "elo": 0.8285802306121426,
+  "lightgbm": 0.6984515500494501,
+  "logistic": 0.9019050332386109,
+  "poisson": 1.3507858280415006,
+  "random_forest": 0.9376652695999312,
+  "xg": 0.9334780611731442,
+  "xgboost": 0.7659148627074593
  },
  "correlations": {
   "dixon_coles": {
@@ -54,7 +54,7 @@
    "logistic": 0.828,
    "poisson": 0.999,
    "random_forest": 0.916,
-   "xg": 0.956,
+   "xg": 0.955,
    "xgboost": 0.877
   },
   "elo": {
@@ -64,7 +64,7 @@
    "logistic": 0.849,
    "poisson": 0.965,
    "random_forest": 0.94,
-   "xg": 0.966,
+   "xg": 0.965,
    "xgboost": 0.887
   },
   "lightgbm": {
@@ -94,7 +94,7 @@
    "logistic": 0.83,
    "poisson": 1.0,
    "random_forest": 0.92,
-   "xg": 0.962,
+   "xg": 0.961,
    "xgboost": 0.88
   },
   "random_forest": {
@@ -108,11 +108,11 @@
    "xgboost": 0.957
   },
   "xg": {
-   "dixon_coles": 0.956,
-   "elo": 0.966,
+   "dixon_coles": 0.955,
+   "elo": 0.965,
    "lightgbm": 0.886,
    "logistic": 0.854,
-   "poisson": 0.962,
+   "poisson": 0.961,
    "random_forest": 0.934,
    "xg": 1.0,
    "xgboost": 0.893
