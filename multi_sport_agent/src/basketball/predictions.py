@@ -13,7 +13,7 @@ from src.basketball.efficiency import EfficiencyModel
 from src.basketball.elo import BasketballElo
 from src.basketball.markets import PeriodParams, half_lines, markets
 from src.basketball.ml_models import BasketballMLModel, all_ml_models, make_targets
-from src.common.ensemble import Ensemble, basketball_ensemble
+from src.common.ensemble import Ensemble, basketball_ensemble, centre_interval, renormalise
 from src.common.probability_calibration import MarketCalibrators
 from src.common.types import MatchPrediction, ModelOutput
 from src.feature_engineering.basketball_features import add_possessions, build_features
@@ -162,9 +162,9 @@ class BasketballEngine:
                         "sd_margin": sd_m, "sd_total": sd_t, "model_spread_margin": spread_m}
             mc, intervals = _simulate(mu_m, mu_t, sd_m, sd_t, max(spread_m, 1.0), self.period, lines)
             outs.append(mc)
-            for k, iv in intervals.items():
+            for k, (lo, med, hi) in intervals.items():
                 if k in cons:
-                    cons[k].interval = iv
+                    cons[k].interval = centre_interval(cons[k].probability, lo, med, hi)
         for k, c in cons.items():
             gk = _generic_key(k)
             if gk is None:
@@ -176,6 +176,7 @@ class BasketballEngine:
                 if c.interval:
                     lo, hi = (self.calibrators.apply(gk, x)[0] for x in c.interval)
                     c.interval = (min(lo, hi), max(lo, hi))
+        renormalise(cons)
         if feat_row is not None and len(feat_row):
             fr = feat_row.iloc[0]
             for side in ("home", "away"):
@@ -213,8 +214,7 @@ def _simulate(mu_m, mu_t, sd_m, sd_t, mean_sd, period, lines, n_param: int = 200
     from src.basketball.markets import line_kwargs
     draws = [markets((t + m) / 2, (t - m) / 2, sd_m, sd_t, period, **line_kwargs(lines)) for m, t in zip(dm, dt)]
     common = set(draws[0]).intersection(*draws[1:])  # line keys centred on projections can shift between draws
-    intervals = {k: (float(np.quantile([d[k] for d in draws], .05)), float(np.quantile([d[k] for d in draws], .95)))
-                 for k in common}
+    intervals = {k: tuple(float(q) for q in np.quantile([d[k] for d in draws], [0.05, 0.5, 0.95])) for k in common}
     sm = rng.normal(mu_m, mean_sd, n_sims) + rng.normal(0, sd_m, n_sims)
     st = rng.normal(mu_t, mean_sd * 1.5, n_sims) + rng.normal(0, sd_t, n_sims)
     sim = {"ML:home": float((sm > 0).mean()), "ML:away": float((sm < 0).mean())}

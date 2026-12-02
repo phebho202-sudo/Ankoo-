@@ -1,0 +1,131 @@
+{
+ "info": {
+  "generated_at": "2026-12-02T16:49:35.837443+00:00",
+  "start": "2024-08-01",
+  "end": "2026-11-30",
+  "refit_days": 7,
+  "ml_refit_days": 28,
+  "history_rows": 3719,
+  "data_sources": [
+   "football-data.co.uk"
+  ],
+  "val_start": "2024-08-09",
+  "val_end": "2025-04-12",
+  "test_start": "2025-04-12",
+  "test_end": "2026-11-29",
+  "n_matches": 1316,
+  "models": [
+   "dixon_coles",
+   "elo",
+   "lightgbm",
+   "logistic",
+   "poisson",
+   "random_forest",
+   "xg",
+   "xgboost"
+  ],
+  "validation_logloss": {
+   "dixon_coles": 0.6257559500009744,
+   "elo": 0.6340405789285009,
+   "lightgbm": 0.6381023141834434,
+   "logistic": 0.6562298289936495,
+   "poisson": 0.6255051665610601,
+   "random_forest": 0.636079604394712,
+   "xg": 0.6240391194346967,
+   "xgboost": 0.6411113822462292
+  },
+  "runtime_s": 129.6
+ },
+ "weights": {
+  "dixon_coles": 1.4333746256853357,
+  "elo": 0.9472427298284766,
+  "lightgbm": 0.7731465464791567,
+  "logistic": 0.312340166640558,
+  "poisson": 1.451461114469067,
+  "random_forest": 0.855429858888183,
+  "xg": 1.5618532087797532,
+  "xgboost": 0.6651517492294704
+ },
+ "correlations": {
+  "dixon_coles": {
+   "dixon_coles": 1.0,
+   "elo": 0.944,
+   "lightgbm": 0.795,
+   "logistic": 0.737,
+   "poisson": 0.999,
+   "random_forest": 0.864,
+   "xg": 0.955,
+   "xgboost": 0.796
+  },
+  "elo": {
+   "dixon_coles": 0.944,
+   "elo": 1.0,
+   "lightgbm": 0.846,
+   "logistic": 0.787,
+   "poisson": 0.952,
+   "random_forest": 0.941,
+   "xg": 0.975,
+   "xgboost": 0.854
+  },
+  "lightgbm": {
+   "dixon_coles": 0.795,
+   "elo": 0.846,
+   "lightgbm": 1.0,
+   "logistic": 0.844,
+   "poisson": 0.805,
+   "random_forest": 0.935,
+   "xg": 0.844,
+   "xgboost": 0.978
+  },
+  "logistic": {
+   "dixon_coles": 0.737,
+   "elo": 0.787,
+   "lightgbm": 0.844,
+   "logistic": 1.0,
+   "poisson": 0.746,
+   "random_forest": 0.838,
+   "xg": 0.795,
+   "xgboost": 0.844
+  },
+  "poisson": {
+   "dixon_coles": 0.999,
+   "elo": 0.952,
+   "lightgbm": 0.805,
+   "logistic": 0.746,
+   "poisson": 1.0,
+   "random_forest": 0.875,
+   "xg": 0.962,
+   "xgboost": 0.806
+  },
+  "random_forest": {
+   "dixon_coles": 0.864,
+   "elo": 0.941,
+   "lightgbm": 0.935,
+   "logistic": 0.838,
+   "poisson": 0.875,
+   "random_forest": 1.0,
+   "xg": 0.921,
+   "xgboost": 0.941
+  },
+  "xg": {
+   "dixon_coles": 0.955,
+   "elo": 0.975,
+   "lightgbm": 0.844,
+   "logistic": 0.795,
+   "poisson": 0.962,
+   "random_forest": 0.921,
+   "xg": 1.0,
+   "xgboost": 0.85
+  },
+  "xgboost": {
+   "dixon_coles": 0.796,
+   "elo": 0.854,
+   "lightgbm": 0.978,
+   "logistic": 0.844,
+   "poisson": 0.806,
+   "random_forest": 0.941,
+   "xg": 0.85,
+   "xgboost": 1.0
+  }
+ }
+}

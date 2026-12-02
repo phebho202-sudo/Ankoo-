@@ -80,6 +80,11 @@ class ResearchAgent:
         self._step(res, "10-rank", "ranking opportunities")
         res.opportunities = find_opportunities(res.predictions, self.settings.thresholds, self.settings.markets,
                                                getattr(self.settings, "min_reliability", 0.0), describe)
+        from src.common.opportunities import unvalidated_leagues
+        missing = unvalidated_leagues(res.predictions)
+        if missing and self.settings.thresholds.require_backtest:
+            res.limitations.append("not ranked (no backtest yet – run `python main.py backtest`): " + ", ".join(missing))
+            self._step(res, "10-rank", f"excluded from ranking, no backtest evidence: {', '.join(missing)}")
         self._step(res, "10-rank", f"{len(res.opportunities)} opportunities passed the filters "
                    f"(min probability {self.settings.thresholds.minimum:.0%}, min data quality {self.settings.thresholds.min_data_quality:.0%})")
         res.finished_at = datetime.now(timezone.utc).isoformat()
@@ -134,11 +139,16 @@ class ResearchAgent:
                 continue
             self._step(res, "7/8/9-models", f"{lg_code}: {len(preds)} matches priced in {time.time() - t0:.0f}s")
             for p, (_, row) in zip(preds, fxl.iterrows()):
-                extra = self._football_extras(lg_code, row) if self.fetch_extras else {"limitations": ["extras skipped"]}
-                p.research = D.football_dossier(hist, row, extra)
-                xg_out = next((o for o in p.model_outputs if o["model"] == "xg" and o["available"]), None)
-                p.data_quality = D.football_quality(p.research, p.model_outputs, p.market_prices,
-                                                    xg_out["expected"] if xg_out else None)
+                try:
+                    extra = self._football_extras(lg_code, row) if self.fetch_extras else {"limitations": ["extras skipped"]}
+                    p.research = D.football_dossier(hist, row, extra)
+                    xg_out = next((o for o in p.model_outputs if o["model"] == "xg" and o["available"]), None)
+                    p.data_quality = D.football_quality(p.research, p.model_outputs, p.market_prices,
+                                                        xg_out["expected"] if xg_out else None)
+                except Exception as exc:  # isolate per-match failures; data quality stays 0 -> never ranked
+                    log.exception("football dossier failed")
+                    res.limitations.append(f"{lg_code} {p.home} v {p.away}: research dossier failed ({exc}); excluded from ranking")
+                    p.data_quality = {"score": 0.0, "error": str(exc)}
                 res.predictions.append(p)
 
     def _football_extras(self, lg_code: str, row: pd.Series) -> dict:
@@ -308,14 +318,19 @@ class ResearchAgent:
                 continue
             self._step(res, "7/8/9-models", f"{lg_code}: {len(preds)} games priced in {time.time() - t0:.0f}s")
             exact_share = float(eng.history["poss_exact"].mean()) if "poss_exact" in eng.history else 0.0
+            ratings = (eng.eff.ratings_table().set_index("team")["adj_net"].to_dict()
+                       if not getattr(eng.eff, "_failed", True) else None)
             for p, (_, row) in zip(preds, fixtures.iterrows()):
-                ratings = (eng.eff.ratings_table().set_index("team")["adj_net"].to_dict()
-                           if not getattr(eng.eff, "_failed", True) else None)
-                p.research = D.basketball_dossier(eng.history, row, lg_code, injuries, inj_prov, ratings)
-                p.data_quality = D.basketball_quality(p.research, p.model_outputs, p.market_prices, exact_share)
-                if self.settings.include_player_props and injuries is not None and lg.source == "espn":
-                    p.player_props = self._player_props(lg, eng.history, row, injuries, inj_prov, res,
-                                                        p.research.setdefault("lineups", {}))
+                try:
+                    p.research = D.basketball_dossier(eng.history, row, lg_code, injuries, inj_prov, ratings)
+                    p.data_quality = D.basketball_quality(p.research, p.model_outputs, p.market_prices, exact_share)
+                    if self.settings.include_player_props and injuries is not None and lg.source == "espn":
+                        p.player_props = self._player_props(lg, eng.history, row, injuries, inj_prov, res,
+                                                            p.research.setdefault("lineups", {}))
+                except Exception as exc:  # isolate per-game failures; data quality 0 -> never ranked
+                    log.exception("basketball dossier failed")
+                    res.limitations.append(f"{lg_code} {p.away} @ {p.home}: research failed ({exc}); excluded from ranking")
+                    p.data_quality = {"score": 0.0, "error": str(exc)}
                 res.predictions.append(p)
 
     def _player_props(self, lg, hist: pd.DataFrame, row: pd.Series, injuries, inj_prov, res: ScanResult,

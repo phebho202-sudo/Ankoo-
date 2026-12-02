@@ -28,8 +28,7 @@ def football_monte_carlo(lh: float, la: float, log_sd: float = 0.12, rho: float 
     las = np.exp(np.log(la) + rng.normal(0, log_sd, n_param))
     draws = [markets_from_lambdas(a, b, rho, ht_share) for a, b in zip(lhs, las)]
     keys = set(draws[0]).intersection(*draws[1:])  # top-N correct scores can differ between draws
-    intervals = {k: (float(np.quantile([d[k] for d in draws], 0.05)), float(np.quantile([d[k] for d in draws], 0.95)))
-                 for k in keys}
+    intervals = {k: tuple(float(q) for q in np.quantile([d[k] for d in draws], [0.05, 0.5, 0.95])) for k in keys}
     # match simulation (goal by half) with lambda uncertainty
     sl = np.exp(np.log(lh) + rng.normal(0, log_sd, n_sims))
     sa = np.exp(np.log(la) + rng.normal(0, log_sd, n_sims))

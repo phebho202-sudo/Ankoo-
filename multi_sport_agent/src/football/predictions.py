@@ -9,7 +9,7 @@ import numpy as np
 import pandas as pd
 
 import config
-from src.common.ensemble import Ensemble, football_ensemble
+from src.common.ensemble import Ensemble, centre_interval, football_ensemble, renormalise
 from src.common.monte_carlo import football_monte_carlo
 from src.common.probability_calibration import MarketCalibrators
 from src.common.types import MatchPrediction, ModelOutput
@@ -125,9 +125,9 @@ class FootballEngine:
             log_sd = float(np.sqrt(spread ** 2 + 0.08 ** 2))  # model spread + estimation error floor
             mc, intervals = football_monte_carlo(lh, la, log_sd, self.dc.rho, self.dc.ht_share)
             outs.append(mc)
-            for k, iv in intervals.items():
+            for k, (lo, med, hi) in intervals.items():
                 if k in cons:
-                    cons[k].interval = iv
+                    cons[k].interval = centre_interval(cons[k].probability, lo, med, hi)
             mat = dixon_coles_matrix(lh, la, self.dc.rho)
             i, j = np.unravel_index(np.argmax(mat), mat.shape)
             expected = {"goals_home": lh, "goals_away": la, "total_goals": lh + la,
@@ -142,6 +142,7 @@ class FootballEngine:
                 if c.interval:
                     lo, hi = (self.calibrators.apply(k, x)[0] for x in c.interval)
                     c.interval = (min(lo, hi), max(lo, hi))
+        renormalise(cons)  # calibrated exclusive outcomes (1X2, HT) must still sum to one
         avail = [o for o in outs if o.available and o.model != "monte_carlo"]
         if len(avail) < 3:
             notes.append(f"only {len(avail)} models available – treat with caution")

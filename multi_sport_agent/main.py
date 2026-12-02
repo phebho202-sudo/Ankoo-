@@ -69,6 +69,7 @@ def build_settings(a) -> config.ScanSettings:
     if a.max_disagreement is not None:
         th.max_model_disagreement = a.max_disagreement
     st.min_reliability = a.min_confidence or 0.0
+    th.require_backtest = not a.include_unvalidated
     st.include_player_props = not a.no_props
     return st
 
@@ -87,7 +88,9 @@ def print_opportunities(res):
     print(f"\n=== BEST OPPORTUNITIES {res.target_date} ===")
     if not res.opportunities:
         print("No prediction met the reliability filters. None is forced.")
-    for i, o in enumerate(res.opportunities, 1):
+    if len(res.opportunities) > 30:
+        print(f"{len(res.opportunities)} selections passed the filters; top 30 by reliability shown (all in the report/dashboard).")
+    for i, o in enumerate(res.opportunities[:30], 1):
         iv = f" [{o.interval[0]:.0%}-{o.interval[1]:.0%}]" if o.interval and o.interval[0] is not None else ""
         price = f" | odds {o.odds:.2f} edge {o.edge:+.1%}" if o.odds else ""
         print(f"{i:>2}. {o.start_time[:16]} {o.league:<8} {o.home} v {o.away}: {o.description} "
@@ -140,6 +143,67 @@ def cmd_backtest(a):
         finally:
             s.close()
         print(f"Report: {out_dir / f'{sport}_{lg}_report.md'}")
+
+
+def cmd_backtest_props(a):
+    """Walk-forward check of the player projection model on recent box scores."""
+    from src.basketball.player_models import evaluate_player_model
+    from src.common import metrics as M
+    from src.data_collection import espn, repository
+    from src.data_collection.http_client import SourceUnavailable
+    lg = config.BASKETBALL_LEAGUES[a.league.upper()]
+    hist = repository.load_basketball_history(lg.code).data
+    games = hist[hist["status"] == "final"].tail(a.games)
+    logs = []
+    for i, (gid, d) in enumerate(zip(games["game_id"], games["date"])):
+        try:
+            s, _ = espn.fetch_basketball_summary(lg.espn_path, gid.replace("espn-", ""))
+        except SourceUnavailable as exc:
+            print("skip", gid, exc)
+            continue
+        df = pd.DataFrame(s["players"])
+        if not df.empty:
+            logs.append(df.assign(date=d))
+        if i % 50 == 0:
+            print(f"{i}/{len(games)} box scores", flush=True)
+    logs = pd.concat(logs, ignore_index=True)
+    logs = logs[~logs["dnp"]]
+    ev = evaluate_player_model(logs)
+    out = config.REPORTS_DIR / "backtests" / f"basketball_{lg.code}_props_eval.csv"
+    ev.to_csv(out, index=False)
+    print(f"{len(ev)} player-game predictions from {logs['event_id'].nunique()} games")
+    for stat, g in ev.groupby("stat"):
+        s = M.summarise_binary(g["p_over"], g["outcome"])
+        mae = float((g["mean"] - g["actual"]).abs().mean())
+        print(f"{stat}: n={s['n']} brier={s['brier']:.4f} mean_pred={s['mean_pred']:.3f} hit_rate={s['hit_rate']:.3f} MAE={mae:.2f}")
+        print(M.calibration_table(g["p_over"], g["outcome"], bins=(0, .4, .45, .5, .55, .6, 1.0001)).to_string(index=False))
+    print(f"saved {out}")
+
+
+def cmd_report(a):
+    """Rebuild a day's report from saved analyses with the current thresholds
+    (no new data is fetched and no model is re-run)."""
+    import json
+    from src.automation.report_generator import write_reports
+    from src.common.opportunities import find_opportunities
+    from src.common.types import MatchPrediction
+    from src.research.agent import ScanResult, describe
+    day = str(parse_day(a.date))
+    files = sorted((config.ANALYSES_DIR / day).glob("*.json"))
+    if not files:
+        sys.exit(f"no saved analyses for {day} – run `python main.py scan --date {day}` first")
+    fields = MatchPrediction.__dataclass_fields__
+    preds = [MatchPrediction(**{k: v for k, v in json.loads(f.read_text()).items() if k in fields}) for f in files]
+    old = config.REPORTS_DIR / day / "report.json"
+    prev = json.loads(old.read_text()) if old.exists() else {}
+    st = build_settings(a)
+    res = ScanResult(day, predictions=[p for p in preds if p.sport in st.sports],
+                     limitations=prev.get("limitations", []), steps=prev.get("steps", []),
+                     started_at=prev.get("started_at", ""), finished_at=prev.get("finished_at", ""))
+    res.opportunities = find_opportunities(res.predictions, st.thresholds, st.markets, st.min_reliability, describe)
+    paths = write_reports(res)
+    print_opportunities(res)
+    print("Reports:", {k: str(v) for k, v in paths.items()})
 
 
 def cmd_settle(a):
@@ -231,6 +295,19 @@ def cmd_validation_summary(a):
             details.append(md.read_text().replace("# Backtest", "## Backtest", 1).replace("\n## ", "\n### "))
     L += ["", "\\* pooled over markets with both ensemble and base-rate predictions. "
           "\\*\\* bookmaker baseline exists only where historical prices are available (football-data.co.uk leagues).", ""]
+    for pe in sorted(base.glob("basketball_*_props_eval.csv")):
+        from src.common import metrics as M
+        ev = pd.read_csv(pe)
+        L += [f"## Player projections – {pe.name.split('_')[1]} (walk-forward, each game predicted from earlier games)", "",
+              "Line = the projection's median − 0.5 for each player-game.", "",
+              "| Stat | n | Mean predicted P(over) | Observed hit rate | Brier | MAE of mean |", "|---|---|---|---|---|---|"]
+        for stat, g in ev.groupby("stat"):
+            sm = M.summarise_binary(g["p_over"], g["outcome"])
+            L.append(f"| {stat} | {sm['n']} | {sm['mean_pred']:.3f} | {sm['hit_rate']:.3f} | {sm['brier']:.4f} | "
+                     f"{(g['mean'] - g['actual']).abs().mean():.2f} |")
+        L += ["", "Interpretation: points and rebounds are close to calibrated but slightly conservative (players go over "
+              "a little more often than predicted); for low-assist players the over-probability is clearly too low. "
+              "Treat player probabilities as indicative only.", ""]
     out = config.REPORTS_DIR / "VALIDATION.md"
     out.write_text("\n".join(L + details))
     print(f"wrote {out}")
@@ -255,6 +332,8 @@ def main(argv=None):
         sp.add_argument("--min-confidence", type=float, help="minimum reliability score 0-100")
         sp.add_argument("--no-ml", action="store_true", help="skip ML models (faster)")
         sp.add_argument("--no-props", action="store_true", help="skip player projections")
+        sp.add_argument("--include-unvalidated", action="store_true",
+                        help="also rank leagues that have no backtest yet (labels marked unverified)")
 
     s = sub.add_parser("scan", help="analyse one date")
     common(s)
@@ -281,6 +360,16 @@ def main(argv=None):
     s.add_argument("--refit-days", type=int, default=7)
     s.add_argument("--no-ml", action="store_true")
     s.set_defaults(func=cmd_backtest)
+
+    s = sub.add_parser("report", help="rebuild a day's report from saved analyses (current thresholds)")
+    common(s)
+    s.add_argument("--date", default="today")
+    s.set_defaults(func=cmd_report)
+
+    s = sub.add_parser("backtest-props", help="walk-forward check of player projections")
+    s.add_argument("--league", default="NBA")
+    s.add_argument("--games", type=int, default=300, help="most recent completed games to use")
+    s.set_defaults(func=cmd_backtest_props)
 
     sub.add_parser("settle", help="fetch results and settle predictions").set_defaults(func=cmd_settle)
     sub.add_parser("performance", help="live performance summary").set_defaults(func=cmd_performance)

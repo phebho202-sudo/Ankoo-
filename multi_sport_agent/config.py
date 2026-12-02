@@ -173,6 +173,7 @@ class OpportunityThresholds:
     min_edge_for_value: float = 0.02         # p*odds-1 needed to call something "value"
     max_per_match: int = 3                   # avoid flooding the list with one game's correlated markets
     min_lift_over_base: float = 0.04         # |p - league base rate| needed: filters "always true" selections
+    require_backtest: bool = True            # only leagues with walk-forward evidence can produce opportunities
 
 
 DEFAULT_THRESHOLDS = OpportunityThresholds()

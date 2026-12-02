@@ -21,8 +21,10 @@ def test_matrix_and_market_consistency():
     assert mk["1H_OU:over_0.5"] < mk["OU:over_0.5"]
     # handicap -0.5 for home equals home win
     assert abs(mk["AH:home_-0.5"] - mk["1X2:home"]) < 1e-12
-    # whole-line push probabilities make the books balance
-    assert abs(mk["AH:home_-1.0"] + mk["AH_PUSH:home_-1.0"] + mk["AH:away_+1.0"] - 1) < 1e-9
+    # whole lines are conditional on no push (like draw-no-bet): home -1 and away +1 are complementary
+    assert abs(mk["AH:home_-1.0"] + mk["AH:away_+1.0"] - 1) < 1e-9
+    assert 0 < mk["AH_PUSH:home_-1.0"] < 0.3
+    assert abs(mk["AH:home_+0.0"] - mk["DNB:home"]) < 1e-9
 
 
 def test_dixon_coles_tau_changes_low_scores():

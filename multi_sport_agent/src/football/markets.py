@@ -68,16 +68,19 @@ def markets_from_matrix(m: np.ndarray, lh: float | None = None, la: float | None
         out[f"OU:over_{line}"] = m[total > line].sum()
     for line in UNDER_LINES:
         out[f"OU:under_{line}"] = m[total < line].sum()
-    # Asian handicap from the home side's perspective; away = mirrored line
+    # Asian handicap from the home side's perspective; away = mirrored line.
+    # Whole lines can push (stake returned): like a bookmaker price and like
+    # draw-no-bet, the probability is CONDITIONAL on the bet not being voided;
+    # the push probability is reported separately.
     for line in AH_LINES:
         adj = diff + line
         win, push = m[adj > 0].sum(), m[adj == 0].sum()
-        out[f"AH:home_{line:+.1f}"] = win
+        win_a = m[-diff - line > 0].sum()
+        denom = max(1 - push, 1e-12)
+        out[f"AH:home_{line:+.1f}"] = win / denom
+        out[f"AH:away_{-line:+.1f}"] = win_a / denom
         if push > 1e-9:
             out[f"AH_PUSH:home_{line:+.1f}"] = push
-        adj_a = -diff - line
-        out[f"AH:away_{-line:+.1f}"] = m[adj_a > 0].sum()
-        if push > 1e-9:
             out[f"AH_PUSH:away_{-line:+.1f}"] = push
     # correct scores (top N)
     flat = [(m[i, j], i, j) for i in range(min(n, 7)) for j in range(min(n, 7))]

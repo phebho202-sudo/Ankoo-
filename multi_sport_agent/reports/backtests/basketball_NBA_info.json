@@ -1,6 +1,6 @@
 {
  "info": {
-  "generated_at": "2026-12-02T16:29:09.253538+00:00",
+  "generated_at": "2026-12-02T16:55:27.929484+00:00",
   "start": "2025-10-20",
   "end": "2027-01-02",
   "refit_days": 7,
@@ -21,16 +21,16 @@
    "xgboost"
   ],
   "validation_logloss": {
-   "efficiency": 0.6453053877245079,
+   "efficiency": 0.6492672396633197,
    "elo": 0.6387400181342623,
-   "logistic": 0.7255235976826429,
-   "random_forest": 0.633658615161999,
-   "xgboost": 0.6438670272490981
+   "logistic": 0.724727326679358,
+   "random_forest": 0.6310542961033175,
+   "xgboost": 0.6452304645087168
   },
   "regression_test": {
    "efficiency": {
-    "margin_mae": 12.359005841317547,
-    "total_mae": 15.014367962095825,
+    "margin_mae": 12.334569793881412,
+    "total_mae": 15.049424549502021,
     "n": 964
    },
    "elo": {
@@ -39,62 +39,62 @@
     "n": 964
    },
    "logistic": {
-    "margin_mae": 12.022427631471906,
-    "total_mae": 15.579588393750939,
+    "margin_mae": 12.023095591508081,
+    "total_mae": 15.579709301934855,
     "n": 965
    },
    "random_forest": {
-    "margin_mae": 11.911767147690126,
-    "total_mae": 15.453404447565834,
+    "margin_mae": 11.906119312920472,
+    "total_mae": 15.46868260378703,
     "n": 965
    },
    "xgboost": {
-    "margin_mae": 12.080070984162814,
-    "total_mae": 15.499244587161998,
+    "margin_mae": 12.060838525228858,
+    "total_mae": 15.534796616944625,
     "n": 965
    }
   },
-  "runtime_s": 152.4
+  "runtime_s": 132.4
  },
  "weights": {
-  "efficiency": 0.9485027388108067,
-  "elo": 1.3170545969160683,
-  "logistic": 0.01718392199608423,
-  "random_forest": 1.6980287612104539,
-  "xgboost": 1.0192299810665868
+  "efficiency": 0.7781706680193322,
+  "elo": 1.3172571594291784,
+  "logistic": 0.01788462699865843,
+  "random_forest": 1.934478472257982,
+  "xgboost": 0.9522090732948486
  },
  "correlations": {
   "efficiency": {
    "efficiency": 1.0,
-   "elo": 0.837,
-   "logistic": 0.841,
-   "random_forest": 0.922,
-   "xgboost": 0.895
+   "elo": 0.864,
+   "logistic": 0.832,
+   "random_forest": 0.904,
+   "xgboost": 0.881
   },
   "elo": {
-   "efficiency": 0.837,
+   "efficiency": 0.864,
    "elo": 1.0,
    "logistic": 0.783,
-   "random_forest": 0.89,
-   "xgboost": 0.882
+   "random_forest": 0.888,
+   "xgboost": 0.88
   },
   "logistic": {
-   "efficiency": 0.841,
+   "efficiency": 0.832,
    "elo": 0.783,
    "logistic": 1.0,
    "random_forest": 0.878,
    "xgboost": 0.88
   },
   "random_forest": {
-   "efficiency": 0.922,
-   "elo": 0.89,
+   "efficiency": 0.904,
+   "elo": 0.888,
    "logistic": 0.878,
    "random_forest": 1.0,
    "xgboost": 0.976
   },
   "xgboost": {
-   "efficiency": 0.895,
-   "elo": 0.882,
+   "efficiency": 0.881,
+   "elo": 0.88,
    "logistic": 0.88,
    "random_forest": 0.976,
    "xgboost": 1.0

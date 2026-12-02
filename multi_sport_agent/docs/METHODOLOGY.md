@@ -59,6 +59,10 @@ period-to-game variability; ties in a half/quarter are priced explicitly.
 
 ## Best opportunities
 
+Only leagues with a walk-forward backtest can produce opportunities (override with
+`--include-unvalidated`; labels are then marked *unverified*). Other leagues are still
+predicted and shown, and the report lists them as "not ranked".
+
 Filters: probability ≥ 60% (configurable), data quality ≥ 0.6, between-family SD
 ≤ 0.12, market validated in the league's backtest, and probability at least 4
 points away from the league base rate (otherwise the "prediction" is just "this

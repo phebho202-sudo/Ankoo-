@@ -149,6 +149,8 @@ def find_opportunities(preds: list[MatchPrediction], th: config.OpportunityThres
         if key not in profiles:
             profiles[key] = load_profile(*key)
         prof = profiles[key]
+        if prof is None and th.require_backtest:
+            continue  # no walk-forward evidence for this league: predictions shown, but never ranked
         dq = float(p.data_quality.get("score", 0.0))
         inj_unc = float(p.research.get("injury_uncertainty", 0.5)) if p.research else 0.5
         cands = []
@@ -234,3 +236,8 @@ def _dedupe(cands: list[Opportunity]) -> list[Opportunity]:
         seen.add(g)
         keep.append(o)
     return keep
+
+
+def unvalidated_leagues(preds: list[MatchPrediction]) -> list[str]:
+    """Leagues with predictions but no backtest profile (excluded from ranking)."""
+    return sorted({f"{p.sport}/{p.league}" for p in preds if load_profile(p.sport, p.league) is None})

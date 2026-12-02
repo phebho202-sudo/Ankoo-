@@ -38,7 +38,7 @@ League, internationals; NBA, WNBA, NCAA men/women, EuroLeague.
 ```bash
 cd multi_sport_agent
 pip install -r requirements.txt
-python -m pytest -q                                   # 63 tests
+python -m pytest -q                                   # test suite (offline, ~20 s)
 python main.py backtest --sport football --league EPL --start 2024-08-01
 python main.py backtest --sport basketball --league NBA --start 2025-10-20
 python main.py daily                                  # settle + scan today & tomorrow
@@ -78,8 +78,38 @@ multi_sport_agent/
   dashboard/app.py     database/models.py     tests/     docs/     reports/
 ```
 
-## Validation results
+## Validation results (real data, walk-forward, TEST period only)
 
-See [reports/VALIDATION.md](reports/VALIDATION.md) for the backtests run while
-building this (real data, walk-forward, test period only), and
-`reports/<date>/report.html` for sample daily reports.
+| Run | Test period | Matches | Ensemble Brier* | Base-rate Brier* | Bookmaker Brier (1X2/ML home)** | Bands supported |
+|---|---|---|---|---|---|---|
+| basketball_NBA | 2026-01-24 → 2026-12-02 | 1629 | 0.1969 | 0.2181 | n/a | 3/4 |
+| basketball_WNBA | 2025-09-08 → 2026-11-01 | 662 | 0.1972 | 0.2165 | n/a | 3/4 |
+| football_BUNDES | 2025-05-04 → 2026-11-29 | 711 | 0.1852 | 0.1973 | 0.2012 (ensemble 0.2050) | 4/4 |
+| football_CHAMP | 2025-04-12 → 2026-11-29 | 1316 | 0.1945 | 0.1961 | 0.2307 (ensemble 0.2381) | 4/4 |
+| football_EPL | 2025-05-16 → 2026-11-29 | 880 | 0.1923 | 0.2001 | 0.2178 (ensemble 0.2236) | 4/4 |
+| football_EREDIV | 2025-05-10 → 2026-11-29 | 733 | 0.1807 | 0.1930 | 0.2120 (ensemble 0.2133) | 3/4 |
+| football_LALIGA | 2025-05-13 → 2026-11-30 | 899 | 0.1833 | 0.1962 | 0.2086 (ensemble 0.2157) | 4/4 |
+| football_LIGUE1 | 2025-04-19 → 2026-11-29 | 720 | 0.1940 | 0.2024 | 0.2184 (ensemble 0.2271) | 4/4 |
+| football_MLS | 2025-09-17 → 2026-11-29 | 1055 | 0.1891 | 0.1945 | n/a | 4/4 |
+| football_PRIMEIRA | 2025-04-29 → 2026-11-30 | 713 | 0.1809 | 0.2005 | 0.1860 (ensemble 0.1876) | 3/4 |
+| football_SERIEA | 2025-05-09 → 2026-11-30 | 890 | 0.1883 | 0.2011 | 0.1997 (ensemble 0.2067) | 4/4 |
+
+Brier score, lower is better (pooled across all evaluated markets for the ensemble/base-rate columns;
+home-win market only for the bookmaker column).
+
+What this shows – plainly:
+
+* The ensemble **beats league base rates in every competition** tested, and its probability bands are
+  well calibrated (observed hit rates within a few points of the predictions). Under the strict rule
+  (90% lower bound must reach the band's floor) two bands fail and carry warnings live: 60–65% in the
+  Eredivisie and Primeira Liga (≈62.7% hit rate, but the interval dips below 60%) and 85%+ in NBA/WNBA
+  (only 24 and 4 cases).
+* **Bookmaker opening prices are better than the models on the home-win market in every league**
+  (by 0.001–0.009 Brier). The models do not "beat the market"; betting simulations show ROI
+  confidence intervals that include zero. Treat any "edge" flag sceptically.
+* Gains over base rates are smallest in the English Championship and MLS.
+* Player projections (NBA, 8,481 player-games): points/rebounds close to calibrated but slightly
+  conservative; assist over-probabilities for low-assist players are too low.
+
+Full per-league reports: [reports/VALIDATION.md](reports/VALIDATION.md) and `reports/backtests/`.
+Sample daily reports: `reports/<date>/report.html`.

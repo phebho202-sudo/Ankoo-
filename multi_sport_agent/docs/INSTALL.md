@@ -16,7 +16,7 @@ source .venv/bin/activate
 pip install -r requirements.txt
 cp .env.example .env          # optional: add API keys (see API_CONFIGURATION.md)
 python main.py sources        # check connectivity
-python -m pytest -q           # 63 tests, ~20 s, no network needed
+python -m pytest -q           # full test suite, ~20 s, no network needed
 ```
 
 macOS: XGBoost/LightGBM need OpenMP – `brew install libomp` if import fails.

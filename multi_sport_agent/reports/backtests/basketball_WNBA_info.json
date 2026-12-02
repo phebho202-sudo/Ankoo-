@@ -1,0 +1,103 @@
+{
+ "info": {
+  "generated_at": "2026-12-02T16:56:58.962252+00:00",
+  "start": "2025-05-15",
+  "end": "2026-11-02",
+  "refit_days": 7,
+  "ml_refit_days": 28,
+  "reference_lines": "league trailing averages (300 games), rounded to .5",
+  "odds_note": "historical basketball odds not available from free sources: ROI/CLV not computed",
+  "possessions": "turnovers/off. rebounds unavailable for most games: TOV-OREB approximated by 5.0 (league default)",
+  "val_start": "2025-05-16",
+  "val_end": "2025-09-08",
+  "test_start": "2025-09-08",
+  "test_end": "2026-11-01",
+  "n_matches": 662,
+  "models": [
+   "efficiency",
+   "elo",
+   "logistic",
+   "random_forest",
+   "xgboost"
+  ],
+  "validation_logloss": {
+   "efficiency": 0.6288404572009918,
+   "elo": 0.6145144525352793,
+   "logistic": 0.641366179840333,
+   "random_forest": 0.6203757887528212,
+   "xgboost": 0.636585619813183
+  },
+  "regression_test": {
+   "efficiency": {
+    "margin_mae": 10.856093796515312,
+    "total_mae": 14.944072314948686,
+    "n": 386
+   },
+   "elo": {
+    "margin_mae": 10.23536871920054,
+    "total_mae": null,
+    "n": 386
+   },
+   "logistic": {
+    "margin_mae": 11.047376033146074,
+    "total_mae": 16.3989171817406,
+    "n": 388
+   },
+   "random_forest": {
+    "margin_mae": 10.333948765403258,
+    "total_mae": 15.197215320343906,
+    "n": 388
+   },
+   "xgboost": {
+    "margin_mae": 10.620222857231562,
+    "total_mae": 15.45959193436141,
+    "n": 388
+   }
+  },
+  "runtime_s": 62.8
+ },
+ "weights": {
+  "efficiency": 0.8639717481542399,
+  "elo": 1.768417402392625,
+  "logistic": 0.46185636173576883,
+  "random_forest": 1.3191903969673913,
+  "xgboost": 0.5865640907499751
+ },
+ "correlations": {
+  "efficiency": {
+   "efficiency": 1.0,
+   "elo": 0.897,
+   "logistic": 0.849,
+   "random_forest": 0.92,
+   "xgboost": 0.879
+  },
+  "elo": {
+   "efficiency": 0.897,
+   "elo": 1.0,
+   "logistic": 0.753,
+   "random_forest": 0.863,
+   "xgboost": 0.775
+  },
+  "logistic": {
+   "efficiency": 0.849,
+   "elo": 0.753,
+   "logistic": 1.0,
+   "random_forest": 0.886,
+   "xgboost": 0.885
+  },
+  "random_forest": {
+   "efficiency": 0.92,
+   "elo": 0.863,
+   "logistic": 0.886,
+   "random_forest": 1.0,
+   "xgboost": 0.954
+  },
+  "xgboost": {
+   "efficiency": 0.879,
+   "elo": 0.775,
+   "logistic": 0.885,
+   "random_forest": 0.954,
+   "xgboost": 1.0
+  }
+ }
+}

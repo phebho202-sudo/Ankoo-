@@ -37,6 +37,11 @@ def test_football_engine_and_backtest(football_league, tmp_path):
     p = eng.predict(fx, df["date"].max() + pd.Timedelta(days=1))[0]
     assert abs(sum(p.consensus[k]["probability"] for k in ("1X2:home", "1X2:draw", "1X2:away")) - 1) < 1e-6
     assert p.consensus["1X2:home"]["interval"] is not None
+    for k, c in p.consensus.items():  # every probability lies inside its own interval
+        if c.get("interval"):
+            assert c["interval"][0] - 1e-9 <= c["probability"] <= c["interval"][1] + 1e-9, k
+    # whole-line Asian handicap is conditional on no push -> complementary sides sum to one
+    assert abs(p.consensus["AH:home_-1.0"]["probability"] + p.consensus["AH:away_+1.0"]["probability"] - 1) < 0.02
     assert p.expected["most_likely_score"]
     assert p.market_prices["1X2:home"] == 2.0
 
@@ -60,6 +65,8 @@ def _mp(prob, family_sd=0.02, dq=0.9, sport="football", market="1X2:home"):
 
 def test_opportunities_filters_and_never_forces():
     th = config.OpportunityThresholds()
+    assert find_opportunities([_mp(0.78)], th) == []                 # no backtest for the league -> not ranked
+    th.require_backtest = False
     assert find_opportunities([_mp(0.55)], th) == []                 # below minimum
     assert find_opportunities([_mp(0.70, dq=0.3)], th) == []         # poor data
     assert find_opportunities([_mp(0.70, family_sd=0.3)], th) == []  # families disagree

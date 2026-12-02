@@ -172,6 +172,7 @@ def finalize(result: BacktestResult, families: dict[str, str], key_markets: list
     C = E[E["model"] == "ensemble_weighted"].copy()
     C["model"] = "ensemble_calibrated"
     C["prob"] = [cal.apply(m, p)[0] for m, p in zip(C["market"], C["prob"])]
+    C = _renormalise_frame(C)
     # baselines
     meta = P.drop_duplicates(["match_id", "market"])[["match_id", "date", "period", "market", "outcome", "split"]]
     B = meta.merge(base_rate, on=["match_id", "market"], how="inner").assign(model="base_rate")
@@ -225,6 +226,22 @@ def finalize(result: BacktestResult, families: dict[str, str], key_markets: list
         "n_matches": int(P["match_id"].nunique()), "models": models, "validation_logloss": scores,
     })
     return result
+
+
+def _renormalise_frame(C: pd.DataFrame) -> pd.DataFrame:
+    from src.common.ensemble import EXCLUSIVE_GROUPS
+    C = C.copy()
+    grp = C["market"].str.split(":").str[0]
+    for g, sels in EXCLUSIVE_GROUPS.items():
+        m = grp == g
+        if not m.any():
+            continue
+        sub = C[m]
+        full = sub.groupby("match_id")["market"].transform("size") == len(sels)
+        tot = sub.groupby("match_id")["prob"].transform("sum")
+        idx = sub.index[full.to_numpy()]
+        C.loc[idx, "prob"] = (sub.loc[idx, "prob"] / tot.loc[idx]).to_numpy()
+    return C
 
 
 def bucket_table(df: pd.DataFrame, by_group: bool = False) -> pd.DataFrame:

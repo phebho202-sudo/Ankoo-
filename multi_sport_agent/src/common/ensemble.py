@@ -112,6 +112,18 @@ class Ensemble:
             return cls(families)
 
 
+def renormalise(result: dict[str, MarketConsensus]) -> None:
+    """Public alias used after calibration."""
+    _renormalise(result)
+
+
+def centre_interval(p: float, lo: float, med: float, hi: float) -> tuple[float, float]:
+    """Keep the width/shape of a simulated interval but centre it on the
+    consensus probability (the simulation's own centre can differ because it
+    only uses the expected-score models)."""
+    return (float(min(max(p + lo - med, 0.0), p)), float(max(min(p + hi - med, 1.0), p)))
+
+
 def _renormalise(result: dict[str, MarketConsensus]) -> None:
     for group, sels in EXCLUSIVE_GROUPS.items():
         keys = [f"{group}:{s}" for s in sels]

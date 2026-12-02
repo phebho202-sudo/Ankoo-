@@ -199,7 +199,8 @@ def basketball_dossier(history: pd.DataFrame, fixture: pd.Series, league: str, i
             # recent results against opponents rated similarly to tonight's opponent
             ref = ratings[opp]
             recent = tl[tl["date"] >= tip - pd.Timedelta(days=365)]
-            sim = recent[recent["opp"].map(lambda o: o in ratings and abs(ratings[o] - ref) <= 3.0)]
+            mask = np.array([o in ratings and abs(ratings[o] - ref) <= 3.0 for o in recent["opp"]], dtype=bool)
+            sim = recent.loc[mask]
             t["vs_similar_opponents"] = {
                 "definition": f"last 365 days vs teams with adjusted net rating within ±3 of {opp} ({ref:+.1f})",
                 "games": _stat(int(len(sim)), prov), "record": _stat(f"{int(sim['win'].sum())}-{int(len(sim) - sim['win'].sum())}", prov),

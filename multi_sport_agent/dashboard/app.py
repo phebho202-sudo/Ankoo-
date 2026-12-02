@@ -220,6 +220,7 @@ def page_opportunities():
     th.max_model_disagreement = c[2].slider("Max family disagreement", 0.02, 0.3, float(th.max_model_disagreement), 0.01)
     min_rel = c[3].slider("Min reliability score", 0, 100, 0, 5)
     th.max_per_match = c[4].number_input("Max per match", 1, 10, int(th.max_per_match))
+    th.require_backtest = not st.checkbox("Include leagues without a backtest (labels unverified)", value=not th.require_backtest)
     sports = st.multiselect("Sport", ["football", "basketball"], default=["football", "basketball"])
     groups = sorted({k.split(":")[0] for p in preds for k in p.consensus})
     mk = st.multiselect("Market groups (empty = all validated)", groups)
@@ -301,6 +302,17 @@ def page_match():
                                     "families": p.consensus[k]["n_families"], "family SD": p.consensus[k]["family_sd"],
                                     "range across models": p.consensus[k]["model_range"], "effective models": p.consensus[k]["n_eff"]}
                                    for k in key_m]), hide_index=True)
+        summ_file = config.REPORTS_DIR / "backtests" / f"{p.sport}_{p.league}_summary.csv"
+        if summ_file.exists():
+            hist = pd.read_csv(summ_file)
+            hm = st.selectbox("Historical accuracy for market", key_m, key="hist_mk") if key_m else None
+            h = hist[hist["market"] == hm].sort_values("brier") if hm else pd.DataFrame()
+            if not h.empty:
+                st.write(f"**Backtest record (TEST period) – {hm}** · lower Brier/log loss is better")
+                st.dataframe(h[["model", "n", "brier", "log_loss", "accuracy", "ece", "mean_pred", "hit_rate"]],
+                             hide_index=True, width="stretch")
+        else:
+            st.info(f"No backtest for {p.sport} {p.league} yet – historical accuracy unavailable.")
         with st.expander("Model notes"):
             for o in p.model_outputs:
                 st.write(f"**{o['model']}** ({o['family']}) – {'available' if o['available'] else 'NOT available'}: {'; '.join(o['notes'])}")

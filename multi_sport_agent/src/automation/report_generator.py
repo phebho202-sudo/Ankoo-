@@ -17,6 +17,9 @@ DISCLAIMER = ("Probabilities are model estimates, not guarantees. Categories (60
               "no long-run profit is implied. Bet responsibly and only with money you can afford to lose.")
 
 
+MAX_REPORT_ROWS = 25
+
+
 def _pct(x) -> str:
     return "" if x is None or (isinstance(x, float) and np.isnan(x)) else f"{100 * x:.1f}%"
 
@@ -47,11 +50,16 @@ def markdown(result) -> str:
          f"_Generated {result.finished_at[:16].replace('T', ' ')} UTC · model version {config.MODEL_VERSION}_", "",
          f"> {DISCLAIMER}", ""]
     for sport in ("football", "basketball"):
-        opps = [o for o in result.opportunities if o.sport == sport]
+        all_opps = [o for o in result.opportunities if o.sport == sport]
+        opps = all_opps[:MAX_REPORT_ROWS]
         preds = [p for p in result.predictions if p.sport == sport]
         if not preds:
             continue
         L += [f"## {sport.title()} – best opportunities", ""]
+        if len(all_opps) > len(opps):
+            by_lg = pd.Series([o.league for o in all_opps]).value_counts().to_dict()
+            L += [f"_{len(all_opps)} selections passed the filters ({', '.join(f'{k}: {v}' for k, v in by_lg.items())}); "
+                  f"the {len(opps)} with the highest reliability score are shown. All are in report.json and the dashboard._", ""]
         if not opps:
             L += ["**No prediction met the reliability filters today.** None is forced.", ""]
         else:
