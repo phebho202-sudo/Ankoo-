@@ -1,127 +1,143 @@
 {
  "target_date": "2026-12-03",
- "started_at": "2026-12-02T18:46:18.860359+00:00",
- "finished_at": "2026-12-02T18:48:34.419901+00:00",
+ "started_at": "2026-12-02T23:45:28.937892+00:00",
+ "finished_at": "2026-12-02T23:48:38.802796+00:00",
  "disclaimer": "Probabilities are model estimates, not guarantees. Categories (60/65/75/85%) are filters. Backtests show these models roughly match \u2013 and on some markets trail \u2013 bookmaker prices; no long-run profit is implied. Bet responsibly and only with money you can afford to lose.",
  "steps": [
   {
-   "time": "2026-12-02T18:46:18.860400+00:00",
+   "time": "2026-12-02T23:45:28.938051+00:00",
    "step": "1-fixtures",
    "detail": "football: looking for fixtures on 2026-12-03 in EPL, CHAMP, LALIGA, SERIEA, BUNDES, LIGUE1, PRIMEIRA, EREDIV, SAUDI, MLS, UCL, UEL, UECL, INTL"
   },
   {
-   "time": "2026-12-02T18:46:19.272936+00:00",
+   "time": "2026-12-02T23:45:44.839349+00:00",
    "step": "1-fixtures",
    "detail": "football: 4 fixtures in 2 competitions"
   },
   {
-   "time": "2026-12-02T18:46:19.273924+00:00",
+   "time": "2026-12-02T23:45:44.840285+00:00",
    "step": "2/3-history",
    "detail": "EPL: loading results/statistics history"
   },
   {
-   "time": "2026-12-02T18:46:19.289100+00:00",
+   "time": "2026-12-02T23:45:45.448418+00:00",
    "step": "5/6-form+strength",
    "detail": "EPL: fitting Poisson, Dixon-Coles, xG, Elo and ML models"
   },
   {
-   "time": "2026-12-02T18:46:25.592547+00:00",
+   "time": "2026-12-02T23:45:52.619793+00:00",
    "step": "7/8/9-models",
-   "detail": "EPL: 1 matches priced in 6s"
+   "detail": "EPL: 1 matches priced in 8s"
   },
   {
-   "time": "2026-12-02T18:46:33.643926+00:00",
+   "time": "2026-12-02T23:46:00.084219+00:00",
    "step": "2/3-history",
    "detail": "SAUDI: loading results/statistics history"
   },
   {
-   "time": "2026-12-02T18:46:34.039229+00:00",
+   "time": "2026-12-02T23:46:02.183054+00:00",
    "step": "5/6-form+strength",
    "detail": "SAUDI: fitting Poisson, Dixon-Coles, xG, Elo and ML models"
   },
   {
-   "time": "2026-12-02T18:46:38.729349+00:00",
+   "time": "2026-12-02T23:46:06.717688+00:00",
    "step": "7/8/9-models",
-   "detail": "SAUDI: 3 matches priced in 5s"
+   "detail": "SAUDI: 3 matches priced in 7s"
   },
   {
-   "time": "2026-12-02T18:47:02.429513+00:00",
+   "time": "2026-12-02T23:46:30.858504+00:00",
    "step": "1-fixtures",
    "detail": "NBA: looking for games on 2026-12-03"
   },
   {
-   "time": "2026-12-02T18:47:02.443016+00:00",
+   "time": "2026-12-02T23:46:30.952842+00:00",
    "step": "1-fixtures",
    "detail": "NBA: 3 games"
   },
   {
-   "time": "2026-12-02T18:47:02.455954+00:00",
-   "step": "4-injuries",
-   "detail": "NBA: injury report with 107 entries (retrieved 2026-12-02T18:32 UTC)"
+   "time": "2026-12-02T23:46:30.952881+00:00",
+   "step": "2/3-history",
+   "detail": "NBA: loading game history"
   },
   {
-   "time": "2026-12-02T18:47:02.456022+00:00",
+   "time": "2026-12-02T23:46:34.659177+00:00",
+   "step": "4-injuries",
+   "detail": "NBA: injury report with 106 entries (retrieved 2026-12-02T23:46 UTC)"
+  },
+  {
+   "time": "2026-12-02T23:46:34.659233+00:00",
    "step": "5/6-form+strength",
    "detail": "NBA: fitting Elo, efficiency/pace and ML models"
   },
   {
-   "time": "2026-12-02T18:47:17.619691+00:00",
+   "time": "2026-12-02T23:46:48.484112+00:00",
    "step": "7/8/9-models",
-   "detail": "NBA: 3 games priced in 15s"
+   "detail": "NBA: 3 games priced in 14s"
   },
   {
-   "time": "2026-12-02T18:47:18.987395+00:00",
+   "time": "2026-12-02T23:46:50.197157+00:00",
    "step": "1-fixtures",
    "detail": "WNBA: looking for games on 2026-12-03"
   },
   {
-   "time": "2026-12-02T18:47:19.003251+00:00",
+   "time": "2026-12-02T23:46:50.278290+00:00",
    "step": "1-fixtures",
    "detail": "WNBA: no games"
   },
   {
-   "time": "2026-12-02T18:47:19.003284+00:00",
+   "time": "2026-12-02T23:46:50.278333+00:00",
    "step": "1-fixtures",
    "detail": "NCAAM: looking for games on 2026-12-03"
   },
   {
-   "time": "2026-12-02T18:47:19.022756+00:00",
+   "time": "2026-12-02T23:46:50.895850+00:00",
    "step": "1-fixtures",
    "detail": "NCAAM: 29 games"
   },
   {
-   "time": "2026-12-02T18:47:19.022844+00:00",
+   "time": "2026-12-02T23:46:50.895891+00:00",
+   "step": "2/3-history",
+   "detail": "NCAAM: loading game history"
+  },
+  {
+   "time": "2026-12-02T23:47:06.848460+00:00",
    "step": "5/6-form+strength",
    "detail": "NCAAM: fitting Elo, efficiency/pace and ML models"
   },
   {
-   "time": "2026-12-02T18:48:32.569301+00:00",
+   "time": "2026-12-02T23:48:14.045912+00:00",
    "step": "7/8/9-models",
-   "detail": "NCAAM: 29 games priced in 74s"
+   "detail": "NCAAM: 29 games priced in 67s"
   },
   {
-   "time": "2026-12-02T18:48:34.395838+00:00",
+   "time": "2026-12-02T23:48:15.729335+00:00",
    "step": "1-fixtures",
    "detail": "EUROLEAGUE: looking for games on 2026-12-03"
   },
   {
-   "time": "2026-12-02T18:48:34.408223+00:00",
+   "time": "2026-12-02T23:48:38.776131+00:00",
    "step": "1-fixtures",
    "detail": "EUROLEAGUE: no games"
   },
   {
-   "time": "2026-12-02T18:48:34.410750+00:00",
+   "time": "2026-12-02T23:48:38.776216+00:00",
    "step": "10-rank",
    "detail": "ranking opportunities"
   },
   {
-   "time": "2026-12-02T18:48:34.419882+00:00",
+   "time": "2026-12-02T23:48:38.802757+00:00",
    "step": "10-rank",
-   "detail": "46 opportunities passed the filters (min probability 60%, min data quality 60%)"
+   "detail": "71 opportunities passed the filters (min probability 60%, min data quality 60%)"
   }
  ],
  "limitations": [
+  "EPL: EPL history: 1 rows with shots on target > shots: shot data blanked",
+  "EUROLEAGUE: EuroLeague E2024: Could not fetch https://api-live.euroleague.net/v2/competitions/E/seasons/E2024/games: network blocked or unreachable",
+  "EUROLEAGUE: EuroLeague E2025: Could not fetch https://api-live.euroleague.net/v2/competitions/E/seasons/E2025/games: network blocked or unreachable",
+  "EUROLEAGUE: EuroLeague E2026: Could not fetch https://api-live.euroleague.net/v2/competitions/E/seasons/E2026/games: network blocked or unreachable",
   "EuroLeague schedule unavailable",
+  "NBA: NBA history: dropped 3 rows (missing/identical teams)",
+  "NCAAM: NCAAM history: dropped 1 rows (impossible final score)",
   "NCAAM: no injury feed configured \u2013 availability unverified, no player props"
  ],
  "opportunities": [
@@ -134,23 +150,23 @@
    "away": "Virginia Lynchburg Dragons",
    "market": "ML:home",
    "description": "Match winner: Radford Highlanders",
-   "probability": 0.9631203768902981,
+   "probability": 0.964036322042637,
    "category": "very-high-probability (85%+)",
    "interval": [
-    0.877322269715835,
-    0.9741724435350795
+    0.8800691231153045,
+    0.9752637810626377
    ],
    "reliability_score": 80.5,
    "data_quality": 0.636,
-   "family_sd": 0.020555711112545675,
+   "family_sd": 0.02086841889255156,
    "n_families": 3,
    "n_eff": 1.1306078147612155,
    "model_probs": {
-    "elo": 0.9633651612873384,
-    "efficiency": 0.9138829841696504,
-    "logistic": 0.9764942001128597,
-    "random_forest": 0.9417384198080834,
-    "xgboost": 0.9481673240661621
+    "elo": 0.963384620349444,
+    "efficiency": 0.9138484440079075,
+    "logistic": 0.9764764460045658,
+    "random_forest": 0.9390743975863829,
+    "xgboost": 0.9527340531349182
    },
    "odds": null,
    "implied_probability": null,
@@ -161,13 +177,13 @@
    "base_rate": 0.6661832946635731,
    "warnings": [],
    "components": {
-    "probability": 0.9078009422257451,
+    "probability": 0.9100908051065926,
     "history": 1.0,
     "data_quality": 0.636,
-    "agreement": 0.8287024073954528,
+    "agreement": 0.826096509228737,
     "specificity": 1.0,
     "injury_certainty": 0.19999999999999996,
-    "interval": 0.6771660872691851
+    "interval": 0.6826844735088894
    }
   },
   {
@@ -179,23 +195,23 @@
    "away": "Al Diriyah",
    "market": "DC:1X",
    "description": "Double chance: Al Hilal or draw",
-   "probability": 0.9620679100087266,
+   "probability": 0.9620581917462598,
    "category": "very-high-probability (85%+)",
    "interval": [
-    0.9248571396195602,
-    0.9827649052287185
+    0.9248769432304457,
+    0.9827478787661644
    ],
    "reliability_score": 79.5,
    "data_quality": 0.608,
-   "family_sd": 0.04613170713398172,
+   "family_sd": 0.04614673635147483,
    "n_families": 4,
    "n_eff": 1.111072532203743,
    "model_probs": {
-    "poisson": 0.9193006248035877,
-    "dixon_coles": 0.9280479260301728,
-    "xg": 0.8358395163756915,
-    "elo": 0.9550449920652955,
-    "logistic": 0.9677981514071246,
+    "poisson": 0.9192748139072014,
+    "dixon_coles": 0.9280401234893133,
+    "xg": 0.8358015163705783,
+    "elo": 0.9550449920652956,
+    "logistic": 0.9677981514071282,
     "random_forest": 0.9328856461276602,
     "xgboost": 0.9406813383102417,
     "lightgbm": 0.951483281881256
@@ -209,13 +225,13 @@
    "base_rate": 0.6758409785932722,
    "warnings": [],
    "components": {
-    "probability": 0.9051697750218165,
+    "probability": 0.9051454793656496,
     "history": 1.0,
     "data_quality": 0.608,
-    "agreement": 0.615569107216819,
+    "agreement": 0.6154438637377098,
     "specificity": 1.0,
     "injury_certainty": 0.4,
-    "interval": 0.8069741146361389
+    "interval": 0.8070968815476041
    }
   },
   {
@@ -227,21 +243,21 @@
    "away": "Abha",
    "market": "AH:home_+1.5",
    "description": "Asian handicap: Al Taawoun +1.5",
-   "probability": 0.9396727620481139,
+   "probability": 0.9396712412662,
    "category": "very-high-probability (85%+)",
    "interval": [
-    0.8938794391408738,
-    0.961508672579684
+    0.8938855319090537,
+    0.9615049837530623
    ],
    "reliability_score": 78.1,
    "data_quality": 0.85,
-   "family_sd": 0.05000935018121528,
+   "family_sd": 0.05001822298307938,
    "n_families": 3,
    "n_eff": 1.0369410239792611,
    "model_probs": {
-    "poisson": 0.9568630002887167,
-    "dixon_coles": 0.960848126821949,
-    "xg": 0.8405055433037011,
+    "poisson": 0.9568728486936813,
+    "dixon_coles": 0.960850371033296,
+    "xg": 0.8404905472927604,
     "elo": 0.9271768236378495
    },
    "odds": null,
@@ -253,13 +269,13 @@
    "base_rate": 0.8226299694189603,
    "warnings": [],
    "components": {
-    "probability": 0.8491819051202848,
+    "probability": 0.8491781031655001,
     "history": 1.0,
     "data_quality": 0.85,
-    "agreement": 0.5832554151565393,
-    "specificity": 0.7802852841943575,
+    "agreement": 0.5831814751410052,
+    "specificity": 0.7802751456482653,
     "injury_certainty": 0.4,
-    "interval": 0.7745692218706326
+    "interval": 0.7746018271866382
    }
   },
   {
@@ -271,22 +287,22 @@
    "away": "Al Ettifaq",
    "market": "AH:home_+1.5",
    "description": "Asian handicap: Al Shabab +1.5",
-   "probability": 0.8856419970563496,
+   "probability": 0.8856404586945041,
    "category": "very-high-probability (85%+)",
    "interval": [
-    0.8263332796170125,
-    0.9203286316889562
+    0.8263398491961239,
+    0.9203238473407195
    ],
    "reliability_score": 74.5,
    "data_quality": 0.85,
-   "family_sd": 0.010024973784855026,
+   "family_sd": 0.010022558944735324,
    "n_families": 3,
    "n_eff": 1.0369410239792611,
    "model_probs": {
-    "poisson": 0.8643745200795007,
-    "dixon_coles": 0.8644394859830707,
-    "xg": 0.8708269316811879,
-    "elo": 0.847090229053815
+    "poisson": 0.8643808818027312,
+    "dixon_coles": 0.8644360748070391,
+    "xg": 0.8708191316802995,
+    "elo": 0.8470902290538153
    },
    "odds": null,
    "implied_probability": null,
@@ -297,13 +313,13 @@
    "base_rate": 0.8226299694189603,
    "warnings": [],
    "components": {
-    "probability": 0.714104992640874,
+    "probability": 0.7141011467362604,
     "history": 1.0,
     "data_quality": 0.85,
-    "agreement": 0.9164585517928747,
-    "specificity": 0.42008018424926225,
+    "agreement": 0.916478675460539,
+    "specificity": 0.4200699285036258,
     "injury_certainty": 0.4,
-    "interval": 0.6866821597601878
+    "interval": 0.6867200061846814
    }
   },
   {
@@ -315,23 +331,23 @@
    "away": "Western Illinois Leathernecks",
    "market": "ML:home",
    "description": "Match winner: Indiana Hoosiers",
-   "probability": 0.9350709715854452,
+   "probability": 0.9358503205202786,
    "category": "very-high-probability (85%+)",
    "interval": [
-    0.8985530892872277,
-    0.9683079975175243
+    0.8991450816709802,
+    0.9690949778122255
    ],
-   "reliability_score": 72.8,
+   "reliability_score": 72.7,
    "data_quality": 0.66,
-   "family_sd": 0.07762493503804493,
+   "family_sd": 0.07826438754866043,
    "n_families": 3,
    "n_eff": 1.1306078147612155,
    "model_probs": {
-    "elo": 0.9317436607203975,
-    "efficiency": 0.7820578852837656,
-    "logistic": 0.9519987873336437,
-    "random_forest": 0.9368596899135008,
-    "xgboost": 0.9651495814323425
+    "elo": 0.9317715981611924,
+    "efficiency": 0.7820804487025884,
+    "logistic": 0.9519836436957989,
+    "random_forest": 0.9370392060504505,
+    "xgboost": 0.9679866433143616
    },
    "odds": null,
    "implied_probability": null,
@@ -342,13 +358,13 @@
    "base_rate": 0.6661832946635731,
    "warnings": [],
    "components": {
-    "probability": 0.837677428963613,
+    "probability": 0.8396258013006965,
     "history": 1.0,
     "data_quality": 0.66,
-    "agreement": 0.3531255413496255,
+    "agreement": 0.34779677042782975,
     "specificity": 1.0,
     "injury_certainty": 0.19999999999999996,
-    "interval": 0.7674836392323445
+    "interval": 0.7668336795291821
    }
   },
   {
@@ -360,23 +376,23 @@
    "away": "Eastern Washington Eagles",
    "market": "ML:home",
    "description": "Match winner: Portland State Vikings",
-   "probability": 0.8478285475062722,
+   "probability": 0.8481140526654906,
    "category": "high-probability (75-85%)",
    "interval": [
-    0.8107045900638803,
-    0.8862058062392019
+    0.8098519809900095,
+    0.887528439034611
    ],
    "reliability_score": 72.5,
    "data_quality": 0.66,
-   "family_sd": 0.04407322049590617,
+   "family_sd": 0.044206696896799444,
    "n_families": 3,
    "n_eff": 1.1306078147612155,
    "model_probs": {
-    "elo": 0.8323103748818708,
-    "efficiency": 0.7419432580679615,
-    "logistic": 0.870922050395222,
-    "random_forest": 0.8449841782554819,
-    "xgboost": 0.8361340165138245
+    "elo": 0.8323475447439586,
+    "efficiency": 0.7420307879175604,
+    "logistic": 0.8715154526196625,
+    "random_forest": 0.8421031013189538,
+    "xgboost": 0.8378713726997375
    },
    "odds": null,
    "implied_probability": null,
@@ -387,13 +403,13 @@
    "base_rate": 0.6661832946635731,
    "warnings": [],
    "components": {
-    "probability": 0.6195713687656806,
+    "probability": 0.6202851316637265,
     "history": 1.0,
     "data_quality": 0.66,
-    "agreement": 0.6327231625341152,
+    "agreement": 0.631610859193338,
     "specificity": 1.0,
     "injury_certainty": 0.19999999999999996,
-    "interval": 0.7483292794155947
+    "interval": 0.7410784731846618
    }
   },
   {
@@ -405,20 +421,20 @@
    "away": "Washington Wizards",
    "market": "ML:home",
    "description": "Match winner: Miami Heat",
-   "probability": 0.794598871162816,
+   "probability": 0.79430298910047,
    "category": "high-probability (75-85%)",
    "interval": [
-    0.7176632236326308,
-    0.8691723985328557
+    0.7167892628153236,
+    0.8693583801667142
    ],
-   "reliability_score": 72.3,
+   "reliability_score": 72.2,
    "data_quality": 0.823,
-   "family_sd": 0.08574004987759751,
+   "family_sd": 0.0862886160356796,
    "n_families": 3,
    "n_eff": 1.1095331084679567,
    "model_probs": {
     "elo": 0.8365353592409149,
-    "efficiency": 0.659596771771275,
+    "efficiency": 0.6584318990607603,
     "logistic": 0.8628594077215006,
     "random_forest": 0.8439144100138332,
     "xgboost": 0.8500698208808899
@@ -432,13 +448,13 @@
    "base_rate": 0.5398963730569948,
    "warnings": [],
    "components": {
-    "probability": 0.4864971779070401,
+    "probability": 0.48575747275117515,
     "history": 1.0,
     "data_quality": 0.823,
-    "agreement": 0.2854995843533541,
+    "agreement": 0.28092819970267,
     "specificity": 1.0,
     "injury_certainty": 0.85,
-    "interval": 0.49496941699925046
+    "interval": 0.4914362754953647
    }
   },
   {
@@ -450,23 +466,23 @@
    "away": "Sacramento State Hornets",
    "market": "ML:home",
    "description": "Match winner: Cal State Fullerton Titans",
-   "probability": 0.8701299977404099,
+   "probability": 0.8691427810656943,
    "category": "very-high-probability (85%+)",
    "interval": [
-    0.8355264460115789,
-    0.9057296733411954
+    0.8344814480493539,
+    0.9048060768504519
    ],
    "reliability_score": 71.5,
    "data_quality": 0.66,
-   "family_sd": 0.062279503245449806,
+   "family_sd": 0.06185576214415479,
    "n_families": 3,
    "n_eff": 1.1306078147612155,
    "model_probs": {
-    "elo": 0.8804853130908064,
-    "efficiency": 0.7367033884215146,
-    "logistic": 0.8520739990883708,
-    "random_forest": 0.8321397723188305,
-    "xgboost": 0.8591377139091492
+    "elo": 0.8805204438862541,
+    "efficiency": 0.7367727916510473,
+    "logistic": 0.8524265222910999,
+    "random_forest": 0.832415425874059,
+    "xgboost": 0.8556063175201416
    },
    "odds": null,
    "implied_probability": null,
@@ -477,13 +493,13 @@
    "base_rate": 0.6661832946635731,
    "warnings": [],
    "components": {
-    "probability": 0.6753249943510248,
+    "probability": 0.6728569526642358,
     "history": 1.0,
     "data_quality": 0.66,
-    "agreement": 0.48100413962125155,
+    "agreement": 0.48453531546537676,
     "specificity": 1.0,
     "injury_certainty": 0.19999999999999996,
-    "interval": 0.7659892422346117
+    "interval": 0.7655845706630066
    }
   },
   {
@@ -495,20 +511,20 @@
    "away": "Utah Jazz",
    "market": "ML:home",
    "description": "Match winner: Portland Trail Blazers",
-   "probability": 0.7831339389694953,
+   "probability": 0.7831159600053877,
    "category": "high-probability (75-85%)",
    "interval": [
-    0.7336084171202208,
-    0.8339595578765548
+    0.7335605334104096,
+    0.833969510068169
    ],
    "reliability_score": 71.4,
    "data_quality": 0.722,
-   "family_sd": 0.051338560353357064,
+   "family_sd": 0.051370691800142365,
    "n_families": 3,
    "n_eff": 1.1095331084679567,
    "model_probs": {
     "elo": 0.824796908075795,
-    "efficiency": 0.702969151174347,
+    "efficiency": 0.7028983689022276,
     "logistic": 0.796664171363704,
     "random_forest": 0.7634551299810038,
     "xgboost": 0.8464912176132202
@@ -522,13 +538,13 @@
    "base_rate": 0.5398963730569948,
    "warnings": [],
    "components": {
-    "probability": 0.4578348474237384,
+    "probability": 0.4577899000134694,
     "history": 1.0,
     "data_quality": 0.722,
-    "agreement": 0.5721786637220245,
+    "agreement": 0.5719109016654802,
     "specificity": 1.0,
     "injury_certainty": 0.44999999999999996,
-    "interval": 0.6654961974788867
+    "interval": 0.665303411140802
    }
   },
   {
@@ -540,23 +556,23 @@
    "away": "Al Diriyah",
    "market": "DNB:home",
    "description": "Draw no bet: Al Hilal",
-   "probability": 0.8869618228855374,
+   "probability": 0.8869466825739339,
    "category": "very-high-probability (85%+)",
    "interval": [
-    0.8143957260071053,
-    0.9373394026755921
+    0.8144444802345732,
+    0.9372984495969581
    ],
    "reliability_score": 71.1,
    "data_quality": 0.608,
-   "family_sd": 0.07450296988277327,
+   "family_sd": 0.07451463621196898,
    "n_families": 4,
    "n_eff": 1.111072532203743,
    "model_probs": {
-    "poisson": 0.9033596482625501,
-    "dixon_coles": 0.9124153203341657,
-    "xg": 0.7588411658593526,
+    "poisson": 0.9033246439791415,
+    "dixon_coles": 0.9124056916509012,
+    "xg": 0.7588097294818021,
     "elo": 0.9482869289189,
-    "logistic": 0.9618806948640231,
+    "logistic": 0.9618806948640254,
     "random_forest": 0.9225228234245196,
     "xgboost": 0.9233759641647339,
     "lightgbm": 0.9349574613447919
@@ -570,13 +586,60 @@
    "base_rate": 0.5776892430278885,
    "warnings": [],
    "components": {
-    "probability": 0.7174045572138434,
+    "probability": 0.7173667064348349,
     "history": 1.0,
     "data_quality": 0.608,
-    "agreement": 0.379141917643556,
+    "agreement": 0.37904469823359177,
     "specificity": 1.0,
     "injury_certainty": 0.4,
-    "interval": 0.5901877444383772
+    "interval": 0.5904867687920503
+   }
+  },
+  {
+   "sport": "basketball",
+   "league": "NCAAM",
+   "match_id": "espn-401920955",
+   "start_time": "2026-12-04T01:00:00+00:00",
+   "home": "Southern Illinois Salukis",
+   "away": "Washington State Cougars",
+   "market": "SPREAD:home_+5.5",
+   "description": "Point spread: Southern Illinois Salukis +5.5",
+   "probability": 0.759431325633992,
+   "category": "high-probability (75-85%)",
+   "interval": [
+    0.730964292115696,
+    0.7910451165424768
+   ],
+   "reliability_score": 70.4,
+   "data_quality": 0.66,
+   "family_sd": 0.028138924734612693,
+   "n_families": 3,
+   "n_eff": 1.1306078147612155,
+   "model_probs": {
+    "elo": 0.7931616297303679,
+    "efficiency": 0.726729069728421,
+    "logistic": 0.7770541472281585,
+    "random_forest": 0.7521073046767321,
+    "xgboost": 0.7414680370748994
+   },
+   "odds": null,
+   "implied_probability": null,
+   "edge": null,
+   "value": false,
+   "backtest_support": "supported",
+   "backtest_detail": "SPREAD 0.75-0.85: backtest hit rate 82.5% (90% CI 77.7%-86.5%, n=200)",
+   "base_rate": 0.5778006772984265,
+   "warnings": [
+    "bookmaker line used, but no price was available \u2013 edge cannot be measured"
+   ],
+   "components": {
+    "probability": 0.39857831408497996,
+    "history": 1.0,
+    "data_quality": 0.66,
+    "agreement": 0.7655089605448943,
+    "specificity": 1.0,
+    "injury_certainty": 0.19999999999999996,
+    "interval": 0.7997305852440642
    }
   },
   {
@@ -588,22 +651,22 @@
    "away": "Western Illinois Leathernecks",
    "market": "1H_ML:home",
    "description": "First-half winner: Indiana Hoosiers",
-   "probability": 0.8395252333599984,
+   "probability": 0.8440526189774147,
    "category": "high-probability (75-85%)",
    "interval": [
-    0.8041625356031956,
-    0.8864213256493069
+    0.8087930797089221,
+    0.8909108219809079
    ],
-   "reliability_score": 69.8,
+   "reliability_score": 69.6,
    "data_quality": 0.66,
-   "family_sd": 0.061965975538631646,
+   "family_sd": 0.06522123135950836,
    "n_families": 2,
    "n_eff": 1.1278725504018046,
    "model_probs": {
-    "efficiency": 0.6974507418723915,
-    "logistic": 0.8602642608759296,
-    "random_forest": 0.8080998907438801,
-    "xgboost": 0.8254265080733845
+    "efficiency": 0.6974679932677836,
+    "logistic": 0.8606626761132057,
+    "random_forest": 0.8104797455311809,
+    "xgboost": 0.8332524500246343
    },
    "odds": null,
    "implied_probability": null,
@@ -614,13 +677,154 @@
    "base_rate": 0.617169373549884,
    "warnings": [],
    "components": {
-    "probability": 0.5988130833999961,
+    "probability": 0.6101315474435367,
     "history": 1.0,
     "data_quality": 0.66,
-    "agreement": 0.4836168705114029,
+    "agreement": 0.4564897386707637,
     "specificity": 1.0,
     "injury_certainty": 0.19999999999999996,
-    "interval": 0.7258040331796292
+    "interval": 0.7262741924267141
+   }
+  },
+  {
+   "sport": "basketball",
+   "league": "NCAAM",
+   "match_id": "espn-401913416",
+   "start_time": "2026-12-04T03:00:00+00:00",
+   "home": "Portland State Vikings",
+   "away": "Eastern Washington Eagles",
+   "market": "SPREAD:home_-2.5",
+   "description": "Point spread: Portland State Vikings -2.5",
+   "probability": 0.7358270017249231,
+   "category": "preferred (65-75%)",
+   "interval": [
+    0.6941361074158574,
+    0.7812198947269815
+   ],
+   "reliability_score": 69.1,
+   "data_quality": 0.66,
+   "family_sd": 0.025374158845996853,
+   "n_families": 3,
+   "n_eff": 1.1306078147612155,
+   "model_probs": {
+    "elo": 0.7628640753645703,
+    "efficiency": 0.7008858410670521,
+    "logistic": 0.8359485952853317,
+    "random_forest": 0.740836667057862,
+    "xgboost": 0.7235906746713389
+   },
+   "odds": null,
+   "implied_probability": null,
+   "edge": null,
+   "value": false,
+   "backtest_support": "supported",
+   "backtest_detail": "SPREAD 0.65-0.75: backtest hit rate 74.9% (90% CI 70.9%-78.5%, n=350)",
+   "base_rate": 0.5778006772984265,
+   "warnings": [
+    "bookmaker line used, but no price was available \u2013 edge cannot be measured"
+   ],
+   "components": {
+    "probability": 0.3395675043123078,
+    "history": 1.0,
+    "data_quality": 0.66,
+    "agreement": 0.7885486762833596,
+    "specificity": 1.0,
+    "injury_certainty": 0.19999999999999996,
+    "interval": 0.7097207089629196
+   }
+  },
+  {
+   "sport": "basketball",
+   "league": "NCAAM",
+   "match_id": "espn-401917378",
+   "start_time": "2026-12-04T02:30:00+00:00",
+   "home": "Cal State Bakersfield Roadrunners",
+   "away": "UC Santa Barbara Gauchos",
+   "market": "SPREAD:home_+14.5",
+   "description": "Point spread: Cal State Bakersfield Roadrunners +14.5",
+   "probability": 0.7337797421199416,
+   "category": "preferred (65-75%)",
+   "interval": [
+    0.6774712268161203,
+    0.794121716348289
+   ],
+   "reliability_score": 68.7,
+   "data_quality": 0.66,
+   "family_sd": 0.023323333734240868,
+   "n_families": 3,
+   "n_eff": 1.1306078147612155,
+   "model_probs": {
+    "elo": 0.7028118921202559,
+    "efficiency": 0.7466406535358384,
+    "logistic": 0.6905427728105028,
+    "random_forest": 0.7893819457496773,
+    "xgboost": 0.7463813799399279
+   },
+   "odds": null,
+   "implied_probability": null,
+   "edge": null,
+   "value": false,
+   "backtest_support": "supported",
+   "backtest_detail": "SPREAD 0.65-0.75: backtest hit rate 74.9% (90% CI 70.9%-78.5%, n=350)",
+   "base_rate": 0.5778006772984265,
+   "warnings": [
+    "bookmaker line used, but no price was available \u2013 edge cannot be measured"
+   ],
+   "components": {
+    "probability": 0.334449355299854,
+    "history": 1.0,
+    "data_quality": 0.66,
+    "agreement": 0.8056388855479928,
+    "specificity": 1.0,
+    "injury_certainty": 0.19999999999999996,
+    "interval": 0.6111650348927709
+   }
+  },
+  {
+   "sport": "basketball",
+   "league": "NCAAM",
+   "match_id": "espn-401917374",
+   "start_time": "2026-12-04T03:00:00+00:00",
+   "home": "Cal State Fullerton Titans",
+   "away": "Sacramento State Hornets",
+   "market": "SPREAD:home_-2.5",
+   "description": "Point spread: Cal State Fullerton Titans -2.5",
+   "probability": 0.772007383405546,
+   "category": "high-probability (75-85%)",
+   "interval": [
+    0.7332291285132996,
+    0.8142230890619641
+   ],
+   "reliability_score": 67.9,
+   "data_quality": 0.66,
+   "family_sd": 0.05028617668068648,
+   "n_families": 3,
+   "n_eff": 1.1306078147612155,
+   "model_probs": {
+    "elo": 0.8177921927029778,
+    "efficiency": 0.695239997688716,
+    "logistic": 0.8060748280907049,
+    "random_forest": 0.7336304309721771,
+    "xgboost": 0.777579205661431
+   },
+   "odds": null,
+   "implied_probability": null,
+   "edge": null,
+   "value": false,
+   "backtest_support": "supported",
+   "backtest_detail": "SPREAD 0.75-0.85: backtest hit rate 82.5% (90% CI 77.7%-86.5%, n=200)",
+   "base_rate": 0.5778006772984265,
+   "warnings": [
+    "bookmaker line used, but no price was available \u2013 edge cannot be measured"
+   ],
+   "components": {
+    "probability": 0.430018458513865,
+    "history": 1.0,
+    "data_quality": 0.66,
+    "agreement": 0.580948527660946,
+    "specificity": 1.0,
+    "injury_certainty": 0.19999999999999996,
+    "interval": 0.7300201315044517
    }
   },
   {
@@ -632,68 +836,23 @@
    "away": "Weber State Wildcats",
    "market": "ML:home",
    "description": "Match winner: Utah Tech Trailblazers",
-   "probability": 0.7850023874775152,
+   "probability": 0.7826741572063375,
    "category": "high-probability (75-85%)",
    "interval": [
-    0.7115383441488953,
-    0.8581422877640413
-   ],
-   "reliability_score": 68.3,
-   "data_quality": 0.66,
-   "family_sd": 0.018635216881258614,
-   "n_families": 3,
-   "n_eff": 1.1306078147612155,
-   "model_probs": {
-    "elo": 0.7566370748077708,
-    "efficiency": 0.7809463172813702,
-    "logistic": 0.6798752649796826,
-    "random_forest": 0.7457578525698785,
-    "xgboost": 0.7322069406509399
-   },
-   "odds": null,
-   "implied_probability": null,
-   "edge": null,
-   "value": false,
-   "backtest_support": "supported",
-   "backtest_detail": "ML 0.75-0.85: backtest hit rate 85.9% (90% CI 83.7%-87.8%, n=751)",
-   "base_rate": 0.6661832946635731,
-   "warnings": [],
-   "components": {
-    "probability": 0.46250596869378796,
-    "history": 1.0,
-    "data_quality": 0.66,
-    "agreement": 0.8447065259895116,
-    "specificity": 0.7921272854262806,
-    "injury_certainty": 0.19999999999999996,
-    "interval": 0.5113201879495131
-   }
-  },
-  {
-   "sport": "basketball",
-   "league": "NCAAM",
-   "match_id": "espn-401928391",
-   "start_time": "2026-12-04T01:00:00+00:00",
-   "home": "Howard Bison",
-   "away": "Grambling Tigers",
-   "market": "ML:home",
-   "description": "Match winner: Howard Bison",
-   "probability": 0.806113494639592,
-   "category": "high-probability (75-85%)",
-   "interval": [
-    0.7373712161619708,
-    0.875303809248947
+    0.7092645548854725,
+    0.8558064050434271
    ],
    "reliability_score": 67.6,
    "data_quality": 0.66,
-   "family_sd": 0.050473052249960584,
+   "family_sd": 0.020978133847491604,
    "n_families": 3,
    "n_eff": 1.1306078147612155,
    "model_probs": {
-    "elo": 0.83282057034468,
-    "efficiency": 0.7121812477728153,
-    "logistic": 0.6818845301187141,
-    "random_forest": 0.7035291082149654,
-    "xgboost": 0.7633371353149414
+    "elo": 0.7566713854870136,
+    "efficiency": 0.7810356006687511,
+    "logistic": 0.6806288600441922,
+    "random_forest": 0.7461126860537297,
+    "xgboost": 0.7246690988540649
    },
    "odds": null,
    "implied_probability": null,
@@ -704,13 +863,13 @@
    "base_rate": 0.6661832946635731,
    "warnings": [],
    "components": {
-    "probability": 0.5152837365989801,
+    "probability": 0.45668539301584377,
     "history": 1.0,
     "data_quality": 0.66,
-    "agreement": 0.5793912312503284,
-    "specificity": 0.9328679998401265,
+    "agreement": 0.82518221793757,
+    "specificity": 0.7766057502850962,
     "injury_certainty": 0.19999999999999996,
-    "interval": 0.5402246897100791
+    "interval": 0.5115271661401513
    }
   },
   {
@@ -722,22 +881,22 @@
    "away": "Sacramento State Hornets",
    "market": "1H_ML:home",
    "description": "First-half winner: Cal State Fullerton Titans",
-   "probability": 0.7507019650088493,
+   "probability": 0.7502682515383972,
    "category": "high-probability (75-85%)",
    "interval": [
-    0.7172399156322002,
-    0.7934896851156183
+    0.7167477558986852,
+    0.7930926368966755
    ],
    "reliability_score": 67.6,
    "data_quality": 0.66,
-   "family_sd": 0.030998225914650013,
+   "family_sd": 0.03069124147711494,
    "n_families": 2,
    "n_eff": 1.1278725504018046,
    "model_probs": {
-    "efficiency": 0.6603162005313885,
-    "logistic": 0.7526744098249103,
-    "random_forest": 0.6946611562298223,
-    "xgboost": 0.7308288417560797
+    "efficiency": 0.6603693232748111,
+    "logistic": 0.7533155279355439,
+    "random_forest": 0.6950193260964871,
+    "xgboost": 0.7299806716823126
    },
    "odds": null,
    "implied_probability": null,
@@ -748,13 +907,13 @@
    "base_rate": 0.617169373549884,
    "warnings": [],
    "components": {
-    "probability": 0.3767549125221234,
+    "probability": 0.37567062884599295,
     "history": 1.0,
     "data_quality": 0.66,
-    "agreement": 0.7416814507112499,
-    "specificity": 0.8902172763931023,
+    "agreement": 0.7442396543573755,
+    "specificity": 0.8873258532567545,
     "injury_certainty": 0.19999999999999996,
-    "interval": 0.7458341017219396
+    "interval": 0.7455170633400323
    }
   },
   {
@@ -766,23 +925,23 @@
    "away": "UC Riverside Highlanders",
    "market": "ML:home",
    "description": "Match winner: UC Irvine Anteaters",
-   "probability": 0.8160231821332132,
+   "probability": 0.8196456772258349,
    "category": "high-probability (75-85%)",
    "interval": [
-    0.7177301077114174,
-    0.9085215227019746
+    0.7195406375767811,
+    0.9134507679006884
    ],
-   "reliability_score": 67.0,
+   "reliability_score": 67.4,
    "data_quality": 0.66,
-   "family_sd": 0.059850145071119985,
+   "family_sd": 0.05784953704265851,
    "n_families": 3,
    "n_eff": 1.1306078147612155,
    "model_probs": {
-    "elo": 0.8619001751820761,
-    "efficiency": 0.7354469269556325,
-    "logistic": 0.7353613741502114,
-    "random_forest": 0.7102561757882359,
-    "xgboost": 0.7419336438179016
+    "elo": 0.8619365365090819,
+    "efficiency": 0.7355263762423541,
+    "logistic": 0.7366707734831356,
+    "random_forest": 0.7105161603485844,
+    "xgboost": 0.7534525990486145
    },
    "odds": null,
    "implied_probability": null,
@@ -793,13 +952,58 @@
    "base_rate": 0.6661832946635731,
    "warnings": [],
    "components": {
-    "probability": 0.5400579553330331,
+    "probability": 0.5491141930645873,
     "history": 1.0,
     "data_quality": 0.66,
-    "agreement": 0.5012487910740001,
-    "specificity": 0.9989325831309345,
+    "agreement": 0.5179205246445124,
+    "specificity": 1.0,
     "injury_certainty": 0.19999999999999996,
-    "interval": 0.3640286166981427
+    "interval": 0.35363289892030914
+   }
+  },
+  {
+   "sport": "basketball",
+   "league": "NCAAM",
+   "match_id": "espn-401928391",
+   "start_time": "2026-12-04T01:00:00+00:00",
+   "home": "Howard Bison",
+   "away": "Grambling Tigers",
+   "market": "ML:home",
+   "description": "Match winner: Howard Bison",
+   "probability": 0.8023193144941753,
+   "category": "high-probability (75-85%)",
+   "interval": [
+    0.7323743025400401,
+    0.8726993471784913
+   ],
+   "reliability_score": 66.9,
+   "data_quality": 0.66,
+   "family_sd": 0.051442530911320776,
+   "n_families": 3,
+   "n_eff": 1.1306078147612155,
+   "model_probs": {
+    "elo": 0.8328577369637222,
+    "efficiency": 0.712911345307198,
+    "logistic": 0.6833189037671056,
+    "random_forest": 0.7024527829871415,
+    "xgboost": 0.7510263919830322
+   },
+   "odds": null,
+   "implied_probability": null,
+   "edge": null,
+   "value": false,
+   "backtest_support": "supported",
+   "backtest_detail": "ML 0.75-0.85: backtest hit rate 85.9% (90% CI 83.7%-87.8%, n=751)",
+   "base_rate": 0.6661832946635731,
+   "warnings": [],
+   "components": {
+    "probability": 0.5057982862354382,
+    "history": 1.0,
+    "data_quality": 0.66,
+    "agreement": 0.5713122424056603,
+    "specificity": 0.907573465537348,
+    "injury_certainty": 0.19999999999999996,
+    "interval": 0.5322498512051627
    }
   },
   {
@@ -811,19 +1015,19 @@
    "away": "Utah Jazz",
    "market": "1H_ML:home",
    "description": "First-half winner: Portland Trail Blazers",
-   "probability": 0.6756891698423705,
+   "probability": 0.6756626623186843,
    "category": "preferred (65-75%)",
    "interval": [
-    0.622720568830806,
-    0.704810397165974
+    0.6226755850057855,
+    0.7048101390749495
    ],
    "reliability_score": 66.6,
    "data_quality": 0.722,
-   "family_sd": 0.032817560602724505,
+   "family_sd": 0.03284365113740412,
    "n_families": 2,
    "n_eff": 1.0882873078492723,
    "model_probs": {
-    "efficiency": 0.6253501511691644,
+    "efficiency": 0.6252979700998051,
     "logistic": 0.6799408806236142,
     "random_forest": 0.685500203605595,
     "xgboost": 0.7023360067695457
@@ -837,13 +1041,13 @@
    "base_rate": 0.4974039460020768,
    "warnings": [],
    "components": {
-    "probability": 0.18922292460592627,
+    "probability": 0.18915665579671087,
     "history": 0.8991700241885376,
     "data_quality": 0.722,
-    "agreement": 0.7265203283106292,
+    "agreement": 0.7263029071882989,
     "specificity": 1.0,
     "injury_certainty": 0.44999999999999996,
-    "interval": 0.726367238882773
+    "interval": 0.7262181531027865
    }
   },
   {
@@ -855,22 +1059,22 @@
    "away": "Eastern Washington Eagles",
    "market": "1H_ML:home",
    "description": "First-half winner: Portland State Vikings",
-   "probability": 0.7288102111941089,
+   "probability": 0.7270769432303031,
    "category": "preferred (65-75%)",
    "interval": [
-    0.6924035644495825,
-    0.7735517474420442
+    0.689373750603687,
+    0.7730295637868522
    ],
-   "reliability_score": 66.3,
+   "reliability_score": 66.2,
    "data_quality": 0.66,
-   "family_sd": 0.014528428473128463,
+   "family_sd": 0.013438402928598436,
    "n_families": 2,
    "n_eff": 1.1278725504018046,
    "model_probs": {
-    "efficiency": 0.6645070968440605,
-    "logistic": 0.7775850565531361,
-    "random_forest": 0.6993745789561494,
-    "xgboost": 0.6915992786357147
+    "efficiency": 0.6645751204558772,
+    "logistic": 0.7782524038069645,
+    "random_forest": 0.7004995441139408,
+    "xgboost": 0.6884780447394616
    },
    "odds": null,
    "implied_probability": null,
@@ -881,13 +1085,60 @@
    "base_rate": 0.617169373549884,
    "warnings": [],
    "components": {
-    "probability": 0.3220255279852724,
+    "probability": 0.3176923580757579,
     "history": 1.0,
     "data_quality": 0.66,
-    "agreement": 0.8789297627239294,
-    "specificity": 0.7442722509614996,
+    "agreement": 0.8880133089283464,
+    "specificity": 0.7327171312027944,
     "injury_certainty": 0.19999999999999996,
-    "interval": 0.7295060566917941
+    "interval": 0.7211472893894494
+   }
+  },
+  {
+   "sport": "basketball",
+   "league": "NCAAM",
+   "match_id": "espn-401911526",
+   "start_time": "2026-12-04T01:00:00+00:00",
+   "home": "North Dakota State Bison",
+   "away": "UC Davis Aggies",
+   "market": "TOTAL:over_137.5",
+   "description": "Total points: over 137.5",
+   "probability": 0.7067030411206744,
+   "category": "preferred (65-75%)",
+   "interval": [
+    0.5926420538606689,
+    0.8047537000132603
+   ],
+   "reliability_score": 65.9,
+   "data_quality": 0.66,
+   "family_sd": 0.0015232361450960852,
+   "n_families": 2,
+   "n_eff": 1.1278725504018046,
+   "model_probs": {
+    "efficiency": 0.7046693662142849,
+    "logistic": 0.6684707058246373,
+    "random_forest": 0.7021714384172003,
+    "xgboost": 0.7095112263733951
+   },
+   "odds": null,
+   "implied_probability": null,
+   "edge": null,
+   "value": false,
+   "backtest_support": "supported",
+   "backtest_detail": "TOTAL 0.65-0.75: backtest hit rate 69.8% (90% CI 67.3%-72.2%, n=956)",
+   "base_rate": 0.5830800469081562,
+   "warnings": [
+    "90% interval reaches 59% \u2013 below the minimum threshold",
+    "bookmaker line used, but no price was available \u2013 edge cannot be measured"
+   ],
+   "components": {
+    "probability": 0.26675760280168603,
+    "history": 1.0,
+    "data_quality": 0.66,
+    "agreement": 0.9873063654575326,
+    "specificity": 0.8241532947501214,
+    "injury_certainty": 0.19999999999999996,
+    "interval": 0.292961179491362
    }
   },
   {
@@ -899,23 +1150,23 @@
    "away": "Coppin State Eagles",
    "market": "ML:home",
    "description": "Match winner: VCU Rams",
-   "probability": 0.9027665428843464,
+   "probability": 0.9033224510909315,
    "category": "very-high-probability (85%+)",
    "interval": [
-    0.8063283046053091,
-    0.9760202056815209
+    0.8059979261213867,
+    0.9772139616625088
    ],
    "reliability_score": 65.9,
    "data_quality": 0.66,
-   "family_sd": 0.10670116695440891,
+   "family_sd": 0.10636760576578025,
    "n_families": 3,
    "n_eff": 1.1306078147612155,
    "model_probs": {
-    "elo": 0.9534185687108453,
-    "efficiency": 0.7016067428740062,
-    "logistic": 0.931259535172657,
-    "random_forest": 0.828774401169982,
-    "xgboost": 0.9064723253250122
+    "elo": 0.9534411533049684,
+    "efficiency": 0.7026254690300544,
+    "logistic": 0.9315827778489991,
+    "random_forest": 0.8246345722858531,
+    "xgboost": 0.9090389609336853
    },
    "odds": null,
    "implied_probability": null,
@@ -926,13 +1177,107 @@
    "base_rate": 0.6661832946635731,
    "warnings": [],
    "components": {
-    "probability": 0.7569163572108661,
+    "probability": 0.7583061277273286,
     "history": 1.0,
     "data_quality": 0.66,
-    "agreement": 0.11082360871325903,
+    "agreement": 0.11360328528516461,
     "specificity": 1.0,
     "injury_certainty": 0.19999999999999996,
-    "interval": 0.4343603297459606
+    "interval": 0.4292798815295926
+   }
+  },
+  {
+   "sport": "basketball",
+   "league": "NCAAM",
+   "match_id": "espn-401913420",
+   "start_time": "2026-12-04T02:00:00+00:00",
+   "home": "Utah Tech Trailblazers",
+   "away": "Weber State Wildcats",
+   "market": "SPREAD:home_-0.5",
+   "description": "Point spread: Utah Tech Trailblazers -0.5",
+   "probability": 0.7227812804233379,
+   "category": "preferred (65-75%)",
+   "interval": [
+    0.6515238925397226,
+    0.7979125798620021
+   ],
+   "reliability_score": 65.8,
+   "data_quality": 0.66,
+   "family_sd": 0.03410471416209182,
+   "n_families": 3,
+   "n_eff": 1.1306078147612155,
+   "model_probs": {
+    "elo": 0.7304581284429247,
+    "efficiency": 0.7737223315894641,
+    "logistic": 0.7466613597940662,
+    "random_forest": 0.6751250827407569,
+    "xgboost": 0.694767129260783
+   },
+   "odds": null,
+   "implied_probability": null,
+   "edge": null,
+   "value": false,
+   "backtest_support": "supported",
+   "backtest_detail": "SPREAD 0.65-0.75: backtest hit rate 74.9% (90% CI 70.9%-78.5%, n=350)",
+   "base_rate": 0.5778006772984265,
+   "warnings": [
+    "bookmaker line used, but no price was available \u2013 edge cannot be measured"
+   ],
+   "components": {
+    "probability": 0.3069532010583448,
+    "history": 1.0,
+    "data_quality": 0.66,
+    "agreement": 0.7157940486492348,
+    "specificity": 0.9665373541660757,
+    "injury_certainty": 0.19999999999999996,
+    "interval": 0.512037708925735
+   }
+  },
+  {
+   "sport": "basketball",
+   "league": "NCAAM",
+   "match_id": "espn-401919206",
+   "start_time": "2026-12-04T00:30:00+00:00",
+   "home": "Green Bay Phoenix",
+   "away": "Northern Illinois Huskies",
+   "market": "SPREAD:home_+2.5",
+   "description": "Point spread: Green Bay Phoenix +2.5",
+   "probability": 0.7157740466512399,
+   "category": "preferred (65-75%)",
+   "interval": [
+    0.6717945941395369,
+    0.7643553566988777
+   ],
+   "reliability_score": 65.4,
+   "data_quality": 0.66,
+   "family_sd": 0.03644351569016022,
+   "n_families": 3,
+   "n_eff": 1.1306078147612155,
+   "model_probs": {
+    "elo": 0.7637116117462458,
+    "efficiency": 0.6888903822771972,
+    "logistic": 0.6859453768202827,
+    "random_forest": 0.6903423159001633,
+    "xgboost": 0.6822073117390961
+   },
+   "odds": null,
+   "implied_probability": null,
+   "edge": null,
+   "value": false,
+   "backtest_support": "supported",
+   "backtest_detail": "SPREAD 0.65-0.75: backtest hit rate 74.9% (90% CI 70.9%-78.5%, n=350)",
+   "base_rate": 0.5778006772984265,
+   "warnings": [
+    "bookmaker line used, but no price was available \u2013 edge cannot be measured"
+   ],
+   "components": {
+    "probability": 0.2894351166280998,
+    "history": 1.0,
+    "data_quality": 0.66,
+    "agreement": 0.6963040359153314,
+    "specificity": 0.919822462352089,
+    "injury_certainty": 0.19999999999999996,
+    "interval": 0.6914641248021974
    }
   },
   {
@@ -944,22 +1289,22 @@
    "away": "Coppin State Eagles",
    "market": "1H_ML:home",
    "description": "First-half winner: VCU Rams",
-   "probability": 0.7752534719803722,
+   "probability": 0.7671489174373618,
    "category": "high-probability (75-85%)",
    "interval": [
-    0.6741358035718734,
-    0.8720612926435691
+    0.6641520507864923,
+    0.8656881971924425
    ],
-   "reliability_score": 64.0,
+   "reliability_score": 64.2,
    "data_quality": 0.66,
-   "family_sd": 0.06706600741093632,
+   "family_sd": 0.06132747853796544,
    "n_families": 2,
    "n_eff": 1.1278725504018046,
    "model_probs": {
-    "efficiency": 0.6327920677485814,
-    "logistic": 0.8249648380603817,
-    "random_forest": 0.7200245596910181,
-    "xgboost": 0.7813556600037754
+    "efficiency": 0.6335762493071813,
+    "logistic": 0.8254135008290927,
+    "random_forest": 0.719561810728519,
+    "xgboost": 0.7674687412576155
    },
    "odds": null,
    "implied_probability": null,
@@ -970,13 +1315,59 @@
    "base_rate": 0.617169373549884,
    "warnings": [],
    "components": {
-    "probability": 0.43813367995093055,
+    "probability": 0.41787229359340455,
     "history": 1.0,
     "data_quality": 0.66,
-    "agreement": 0.44111660490886395,
-    "specificity": 1.0,
+    "agreement": 0.48893767885028794,
+    "specificity": 0.9998636259165188,
     "injury_certainty": 0.19999999999999996,
-    "interval": 0.34024836976101425
+    "interval": 0.32821284531349937
+   }
+  },
+  {
+   "sport": "basketball",
+   "league": "NCAAM",
+   "match_id": "espn-401919206",
+   "start_time": "2026-12-04T00:30:00+00:00",
+   "home": "Green Bay Phoenix",
+   "away": "Northern Illinois Huskies",
+   "market": "TOTAL:over_133.5",
+   "description": "Total points: over 133.5",
+   "probability": 0.7453083450475075,
+   "category": "preferred (65-75%)",
+   "interval": [
+    0.6627738424970735,
+    0.8162474819686771
+   ],
+   "reliability_score": 64.1,
+   "data_quality": 0.66,
+   "family_sd": 0.006337378406080785,
+   "n_families": 2,
+   "n_eff": 1.1278725504018046,
+   "model_probs": {
+    "efficiency": 0.7368473014475155,
+    "logistic": 0.753130177821358,
+    "random_forest": 0.7490771231497434,
+    "xgboost": 0.7496530482651658
+   },
+   "odds": null,
+   "implied_probability": null,
+   "edge": null,
+   "value": false,
+   "backtest_support": "supported",
+   "backtest_detail": "TOTAL 0.65-0.75: backtest hit rate 69.8% (90% CI 67.3%-72.2%, n=956)",
+   "base_rate": 0.6625960533661732,
+   "warnings": [
+    "bookmaker line used, but no price was available \u2013 edge cannot be measured"
+   ],
+   "components": {
+    "probability": 0.3632708626187689,
+    "history": 1.0,
+    "data_quality": 0.66,
+    "agreement": 0.9471885132826601,
+    "specificity": 0.5514152778755621,
+    "injury_certainty": 0.19999999999999996,
+    "interval": 0.4884212017613212
    }
   },
   {
@@ -988,23 +1379,23 @@
    "away": "California Baptist Lancers",
    "market": "ML:home",
    "description": "Match winner: UC San Diego Tritons",
-   "probability": 0.7675234152281681,
+   "probability": 0.7690988691830657,
    "category": "high-probability (75-85%)",
    "interval": [
-    0.7408367345025694,
-    0.7969041950837068
+    0.7424056905993117,
+    0.7984726435723645
    ],
-   "reliability_score": 62.9,
+   "reliability_score": 63.1,
    "data_quality": 0.66,
-   "family_sd": 0.052482045825525195,
+   "family_sd": 0.05256564398164459,
    "n_families": 3,
    "n_eff": 1.1306078147612155,
    "model_probs": {
-    "elo": 0.7859501939398637,
-    "efficiency": 0.657569318407471,
-    "logistic": 0.7877942445531354,
-    "random_forest": 0.6861800053283094,
-    "xgboost": 0.7402488589286804
+    "elo": 0.7859863267354832,
+    "efficiency": 0.657681270605149,
+    "logistic": 0.7888210966062426,
+    "random_forest": 0.6875267309845791,
+    "xgboost": 0.7446175217628479
    },
    "odds": null,
    "implied_probability": null,
@@ -1015,58 +1406,384 @@
    "base_rate": 0.6661832946635731,
    "warnings": [],
    "components": {
-    "probability": 0.4188085380704204,
+    "probability": 0.4227471729576643,
     "history": 1.0,
     "data_quality": 0.66,
-    "agreement": 0.5626496181206233,
-    "specificity": 0.6756008037639671,
+    "agreement": 0.5619529668196284,
+    "specificity": 0.6861038301299509,
     "injury_certainty": 0.19999999999999996,
-    "interval": 0.8131084647295419
+    "interval": 0.8131101567564908
    }
   },
   {
    "sport": "basketball",
    "league": "NCAAM",
-   "match_id": "espn-401928626",
-   "start_time": "2026-12-04T01:00:00+00:00",
-   "home": "Arkansas State Red Wolves",
-   "away": "Missouri State Bears",
-   "market": "ML:home",
-   "description": "Match winner: Arkansas State Red Wolves",
-   "probability": 0.8024322403916472,
-   "category": "high-probability (75-85%)",
+   "match_id": "espn-401917378",
+   "start_time": "2026-12-04T02:30:00+00:00",
+   "home": "Cal State Bakersfield Roadrunners",
+   "away": "UC Santa Barbara Gauchos",
+   "market": "TOTAL:over_138.5",
+   "description": "Total points: over 138.5",
+   "probability": 0.7486562500414137,
+   "category": "preferred (65-75%)",
    "interval": [
-    0.7133461715705484,
-    0.8867423513416391
+    0.6396414037228477,
+    0.8375484427297359
    ],
-   "reliability_score": 60.3,
+   "reliability_score": 63.1,
    "data_quality": 0.66,
-   "family_sd": 0.09977547220428844,
-   "n_families": 3,
-   "n_eff": 1.1306078147612155,
+   "family_sd": 0.012240060435432187,
+   "n_families": 2,
+   "n_eff": 1.1278725504018046,
    "model_probs": {
-    "elo": 0.8486000338892176,
-    "efficiency": 0.6102162224774326,
-    "logistic": 0.8534857087998168,
-    "random_forest": 0.7116319489116247,
-    "xgboost": 0.7959126234054565
+    "efficiency": 0.7323145266386643,
+    "logistic": 0.7682757842416643,
+    "random_forest": 0.7555214464741257,
+    "xgboost": 0.7571672412957118
    },
    "odds": null,
    "implied_probability": null,
    "edge": null,
    "value": false,
    "backtest_support": "supported",
-   "backtest_detail": "ML 0.75-0.85: backtest hit rate 85.9% (90% CI 83.7%-87.8%, n=751)",
-   "base_rate": 0.6661832946635731,
-   "warnings": [],
+   "backtest_detail": "TOTAL 0.65-0.75: backtest hit rate 69.8% (90% CI 67.3%-72.2%, n=956)",
+   "base_rate": 0.6625960533661732,
+   "warnings": [
+    "bookmaker line used, but no price was available \u2013 edge cannot be measured"
+   ],
    "components": {
-    "probability": 0.506080600979118,
+    "probability": 0.37164062510353424,
     "history": 1.0,
     "data_quality": 0.66,
-    "agreement": 0.16853773163092967,
-    "specificity": 0.9083263048538275,
+    "agreement": 0.8979994963713984,
+    "specificity": 0.573734644501603,
     "injury_certainty": 0.19999999999999996,
-    "interval": 0.422012734096364
+    "interval": 0.34030986997703927
+   }
+  },
+  {
+   "sport": "basketball",
+   "league": "NCAAM",
+   "match_id": "espn-401913418",
+   "start_time": "2026-12-04T01:30:00+00:00",
+   "home": "Southern Utah Thunderbirds",
+   "away": "Idaho State Bengals",
+   "market": "SPREAD:home_+0.5",
+   "description": "Point spread: Southern Utah Thunderbirds +0.5",
+   "probability": 0.6797728065319415,
+   "category": "preferred (65-75%)",
+   "interval": [
+    0.6388747417273707,
+    0.7254443741383162
+   ],
+   "reliability_score": 62.7,
+   "data_quality": 0.66,
+   "family_sd": 0.01585687731842135,
+   "n_families": 3,
+   "n_eff": 1.1306078147612155,
+   "model_probs": {
+    "elo": 0.6899113053720729,
+    "efficiency": 0.6980987620698514,
+    "logistic": 0.6821960950713072,
+    "random_forest": 0.6541335212427337,
+    "xgboost": 0.6632501163866905
+   },
+   "odds": null,
+   "implied_probability": null,
+   "edge": null,
+   "value": false,
+   "backtest_support": "supported",
+   "backtest_detail": "SPREAD 0.65-0.75: backtest hit rate 74.9% (90% CI 70.9%-78.5%, n=350)",
+   "base_rate": 0.5778006772984265,
+   "warnings": [
+    "bookmaker line used, but no price was available \u2013 edge cannot be measured"
+   ],
+   "components": {
+    "probability": 0.1994320163298538,
+    "history": 1.0,
+    "data_quality": 0.66,
+    "agreement": 0.8678593556798221,
+    "specificity": 0.6798141948900998,
+    "injury_certainty": 0.19999999999999996,
+    "interval": 0.7114345586301816
+   }
+  },
+  {
+   "sport": "basketball",
+   "league": "NCAAM",
+   "match_id": "espn-401913419",
+   "start_time": "2026-12-04T01:00:00+00:00",
+   "home": "Northern Arizona Lumberjacks",
+   "away": "Montana Grizzlies",
+   "market": "TOTAL:over_132.5",
+   "description": "Total points: over 132.5",
+   "probability": 0.7276736130090365,
+   "category": "preferred (65-75%)",
+   "interval": [
+    0.6314344134863664,
+    0.8088487283156852
+   ],
+   "reliability_score": 61.8,
+   "data_quality": 0.66,
+   "family_sd": 1.948772131810106e-05,
+   "n_families": 2,
+   "n_eff": 1.1278725504018046,
+   "model_probs": {
+    "efficiency": 0.7276996310955657,
+    "logistic": 0.7780019756193592,
+    "random_forest": 0.7389769213978833,
+    "xgboost": 0.7240538633997882
+   },
+   "odds": null,
+   "implied_probability": null,
+   "edge": null,
+   "value": false,
+   "backtest_support": "supported",
+   "backtest_detail": "TOTAL 0.65-0.75: backtest hit rate 69.8% (90% CI 67.3%-72.2%, n=956)",
+   "base_rate": 0.6625960533661732,
+   "warnings": [
+    "bookmaker line used, but no price was available \u2013 edge cannot be measured"
+   ],
+   "components": {
+    "probability": 0.3191840325225914,
+    "history": 1.0,
+    "data_quality": 0.66,
+    "agreement": 0.9998376023223492,
+    "specificity": 0.43385039761908883,
+    "injury_certainty": 0.19999999999999996,
+    "interval": 0.40861895056893727
+   }
+  },
+  {
+   "sport": "basketball",
+   "league": "NCAAM",
+   "match_id": "espn-401913417",
+   "start_time": "2026-12-04T01:00:00+00:00",
+   "home": "Northern Colorado Bears",
+   "away": "Idaho Vandals",
+   "market": "TOTAL:over_143.5",
+   "description": "Total points: over 143.5",
+   "probability": 0.6822442058076966,
+   "category": "preferred (65-75%)",
+   "interval": [
+    0.5464118183989923,
+    0.7976050525574283
+   ],
+   "reliability_score": 61.6,
+   "data_quality": 0.66,
+   "family_sd": 0.0013656167730128899,
+   "n_families": 2,
+   "n_eff": 1.1278725504018046,
+   "model_probs": {
+    "efficiency": 0.6840674428494135,
+    "logistic": 0.6557346777130493,
+    "random_forest": 0.7174309823110432,
+    "xgboost": 0.6701924572547114
+   },
+   "odds": null,
+   "implied_probability": null,
+   "edge": null,
+   "value": false,
+   "backtest_support": "supported",
+   "backtest_detail": "TOTAL 0.65-0.75: backtest hit rate 69.8% (90% CI 67.3%-72.2%, n=956)",
+   "base_rate": 0.5830800469081562,
+   "warnings": [
+    "90% interval reaches 55% \u2013 below the minimum threshold",
+    "bookmaker line used, but no price was available \u2013 edge cannot be measured"
+   ],
+   "components": {
+    "probability": 0.20561051451924162,
+    "history": 1.0,
+    "data_quality": 0.66,
+    "agreement": 0.9886198602248926,
+    "specificity": 0.661094392663603,
+    "injury_certainty": 0.19999999999999996,
+    "interval": 0.1626892194718801
+   }
+  },
+  {
+   "sport": "basketball",
+   "league": "NCAAM",
+   "match_id": "espn-401913418",
+   "start_time": "2026-12-04T01:30:00+00:00",
+   "home": "Southern Utah Thunderbirds",
+   "away": "Idaho State Bengals",
+   "market": "TOTAL:over_146.5",
+   "description": "Total points: over 146.5",
+   "probability": 0.7485935497573993,
+   "category": "preferred (65-75%)",
+   "interval": [
+    0.6735663224754789,
+    0.8138678356645428
+   ],
+   "reliability_score": 61.3,
+   "data_quality": 0.66,
+   "family_sd": 0.033984582630567695,
+   "n_families": 2,
+   "n_eff": 1.1278725504018046,
+   "model_probs": {
+    "efficiency": 0.7032206815239253,
+    "logistic": 0.7414031416153406,
+    "random_forest": 0.7789626464582556,
+    "xgboost": 0.7688371209199111
+   },
+   "odds": null,
+   "implied_probability": null,
+   "edge": null,
+   "value": false,
+   "backtest_support": "supported",
+   "backtest_detail": "TOTAL 0.65-0.75: backtest hit rate 69.8% (90% CI 67.3%-72.2%, n=956)",
+   "base_rate": 0.6625960533661732,
+   "warnings": [
+    "bookmaker line used, but no price was available \u2013 edge cannot be measured"
+   ],
+   "components": {
+    "probability": 0.3714838743934984,
+    "history": 1.0,
+    "data_quality": 0.66,
+    "agreement": 0.7167951447452692,
+    "specificity": 0.5733166426081742,
+    "injury_certainty": 0.19999999999999996,
+    "interval": 0.5323282893697869
+   }
+  },
+  {
+   "sport": "basketball",
+   "league": "NCAAM",
+   "match_id": "espn-401917375",
+   "start_time": "2026-12-04T03:00:00+00:00",
+   "home": "Long Beach State Beach",
+   "away": "Utah Valley Wolverines",
+   "market": "TOTAL:over_141.5",
+   "description": "Total points: over 141.5",
+   "probability": 0.695500904549858,
+   "category": "preferred (65-75%)",
+   "interval": [
+    0.5452291989745823,
+    0.8185908226577638
+   ],
+   "reliability_score": 60.7,
+   "data_quality": 0.66,
+   "family_sd": 0.021106761249526484,
+   "n_families": 2,
+   "n_eff": 1.1278725504018046,
+   "model_probs": {
+    "efficiency": 0.7236805737669452,
+    "logistic": 0.7178332541712249,
+    "random_forest": 0.6618070879292999,
+    "xgboost": 0.6874933582735049
+   },
+   "odds": null,
+   "implied_probability": null,
+   "edge": null,
+   "value": false,
+   "backtest_support": "supported",
+   "backtest_detail": "TOTAL 0.65-0.75: backtest hit rate 69.8% (90% CI 67.3%-72.2%, n=956)",
+   "base_rate": 0.5830800469081562,
+   "warnings": [
+    "90% interval reaches 55% \u2013 below the minimum threshold",
+    "bookmaker line used, but no price was available \u2013 edge cannot be measured"
+   ],
+   "components": {
+    "probability": 0.23875226137464511,
+    "history": 1.0,
+    "data_quality": 0.66,
+    "agreement": 0.8241103229206126,
+    "specificity": 0.7494723842780123,
+    "injury_certainty": 0.19999999999999996,
+    "interval": 0.0887945877227283
+   }
+  },
+  {
+   "sport": "basketball",
+   "league": "NCAAM",
+   "match_id": "espn-401917377",
+   "start_time": "2026-12-04T03:30:00+00:00",
+   "home": "UC San Diego Tritons",
+   "away": "California Baptist Lancers",
+   "market": "TOTAL:over_143.5",
+   "description": "Total points: over 143.5",
+   "probability": 0.6957555629271293,
+   "category": "preferred (65-75%)",
+   "interval": [
+    0.6422239767012543,
+    0.7456948209104282
+   ],
+   "reliability_score": 60.7,
+   "data_quality": 0.66,
+   "family_sd": 0.043870829052911786,
+   "n_families": 2,
+   "n_eff": 1.1278725504018046,
+   "model_probs": {
+    "efficiency": 0.6371835519788289,
+    "logistic": 0.6923287073958392,
+    "random_forest": 0.6936519208214817,
+    "xgboost": 0.7346864990751524
+   },
+   "odds": null,
+   "implied_probability": null,
+   "edge": null,
+   "value": false,
+   "backtest_support": "supported",
+   "backtest_detail": "TOTAL 0.65-0.75: backtest hit rate 69.8% (90% CI 67.3%-72.2%, n=956)",
+   "base_rate": 0.5830800469081562,
+   "warnings": [
+    "bookmaker line used, but no price was available \u2013 edge cannot be measured"
+   ],
+   "components": {
+    "probability": 0.2393889073178232,
+    "history": 1.0,
+    "data_quality": 0.66,
+    "agreement": 0.6344097578924017,
+    "specificity": 0.7511701067931539,
+    "injury_certainty": 0.19999999999999996,
+    "interval": 0.6550971859694205
+   }
+  },
+  {
+   "sport": "basketball",
+   "league": "NCAAM",
+   "match_id": "espn-401919207",
+   "start_time": "2026-12-04T01:00:00+00:00",
+   "home": "Milwaukee Panthers",
+   "away": "Wright State Raiders",
+   "market": "TOTAL:over_140.5",
+   "description": "Total points: over 140.5",
+   "probability": 0.7451384510235888,
+   "category": "preferred (65-75%)",
+   "interval": [
+    0.6204655147070566,
+    0.8459721468812564
+   ],
+   "reliability_score": 60.6,
+   "data_quality": 0.66,
+   "family_sd": 0.024819665956647752,
+   "n_families": 2,
+   "n_eff": 1.1278725504018046,
+   "model_probs": {
+    "efficiency": 0.7120016770548862,
+    "logistic": 0.7103005445478613,
+    "random_forest": 0.7720360822669667,
+    "xgboost": 0.7585168388173369
+   },
+   "odds": null,
+   "implied_probability": null,
+   "edge": null,
+   "value": false,
+   "backtest_support": "supported",
+   "backtest_detail": "TOTAL 0.65-0.75: backtest hit rate 69.8% (90% CI 67.3%-72.2%, n=956)",
+   "base_rate": 0.6625960533661732,
+   "warnings": [
+    "bookmaker line used, but no price was available \u2013 edge cannot be measured"
+   ],
+   "components": {
+    "probability": 0.362846127558972,
+    "history": 1.0,
+    "data_quality": 0.66,
+    "agreement": 0.7931694503612687,
+    "specificity": 0.5502826510494371,
+    "injury_certainty": 0.19999999999999996,
+    "interval": 0.24831122608600043
    }
   },
   {
@@ -1078,23 +1795,23 @@
    "away": "Idaho State Bengals",
    "market": "ML:home",
    "description": "Match winner: Southern Utah Thunderbirds",
-   "probability": 0.7122203752399199,
+   "probability": 0.712206533602653,
    "category": "preferred (65-75%)",
    "interval": [
-    0.6648156227068243,
-    0.763947154448777
+    0.6681327750569627,
+    0.7604754695816018
    ],
-   "reliability_score": 60.0,
+   "reliability_score": 60.1,
    "data_quality": 0.66,
-   "family_sd": 0.0038901743935458445,
+   "family_sd": 0.003989261598696518,
    "n_families": 3,
    "n_eff": 1.1306078147612155,
    "model_probs": {
-    "elo": 0.6814218263300538,
-    "efficiency": 0.6893417672877566,
-    "logistic": 0.6157741840828522,
-    "random_forest": 0.7047183965935544,
-    "xgboost": 0.6734995245933533
+    "elo": 0.6814483913688135,
+    "efficiency": 0.68949039260414,
+    "logistic": 0.6160207173010721,
+    "random_forest": 0.7070239829295092,
+    "xgboost": 0.6726124286651611
    },
    "odds": null,
    "implied_probability": null,
@@ -1105,13 +1822,103 @@
    "base_rate": 0.6661832946635731,
    "warnings": [],
    "components": {
-    "probability": 0.28055093809979975,
+    "probability": 0.28051633400663245,
     "history": 1.0,
     "data_quality": 0.66,
-    "agreement": 0.9675818800537846,
-    "specificity": 0.3069138705089788,
+    "agreement": 0.9667561533441957,
+    "specificity": 0.3068215929271993,
     "injury_certainty": 0.19999999999999996,
-    "interval": 0.6695615608601574
+    "interval": 0.6921910182512028
+   }
+  },
+  {
+   "sport": "basketball",
+   "league": "NCAAM",
+   "match_id": "espn-401928626",
+   "start_time": "2026-12-04T01:00:00+00:00",
+   "home": "Arkansas State Red Wolves",
+   "away": "Missouri State Bears",
+   "market": "ML:home",
+   "description": "Match winner: Arkansas State Red Wolves",
+   "probability": 0.7979020191140522,
+   "category": "high-probability (75-85%)",
+   "interval": [
+    0.7089771798863297,
+    0.882325527909691
+   ],
+   "reliability_score": 59.7,
+   "data_quality": 0.66,
+   "family_sd": 0.09873336350301908,
+   "n_families": 3,
+   "n_eff": 1.1306078147612155,
+   "model_probs": {
+    "elo": 0.8486369204933958,
+    "efficiency": 0.6102978988009864,
+    "logistic": 0.8536932357040988,
+    "random_forest": 0.71140036233368,
+    "xgboost": 0.7814604043960571
+   },
+   "odds": null,
+   "implied_probability": null,
+   "edge": null,
+   "value": false,
+   "backtest_support": "supported",
+   "backtest_detail": "ML 0.75-0.85: backtest hit rate 85.9% (90% CI 83.7%-87.8%, n=751)",
+   "base_rate": 0.6661832946635731,
+   "warnings": [],
+   "components": {
+    "probability": 0.49475504778513063,
+    "history": 1.0,
+    "data_quality": 0.66,
+    "agreement": 0.17722197080817437,
+    "specificity": 0.8781248296698612,
+    "injury_certainty": 0.19999999999999996,
+    "interval": 0.4221721732554623
+   }
+  },
+  {
+   "sport": "basketball",
+   "league": "NCAAM",
+   "match_id": "espn-401917379",
+   "start_time": "2026-12-04T03:00:00+00:00",
+   "home": "Cal State Northridge Matadors",
+   "away": "Cal Poly Mustangs",
+   "market": "ML:home",
+   "description": "Match winner: Cal State Northridge Matadors",
+   "probability": 0.7530402042261148,
+   "category": "high-probability (75-85%)",
+   "interval": [
+    0.704073439548587,
+    0.8053144065000867
+   ],
+   "reliability_score": 59.3,
+   "data_quality": 0.66,
+   "family_sd": 0.058285648937680436,
+   "n_families": 3,
+   "n_eff": 1.1306078147612155,
+   "model_probs": {
+    "elo": 0.7471559282711022,
+    "efficiency": 0.6233455534391409,
+    "logistic": 0.7678627018545767,
+    "random_forest": 0.7494991282134216,
+    "xgboost": 0.7459478378295898
+   },
+   "odds": null,
+   "implied_probability": null,
+   "edge": null,
+   "value": false,
+   "backtest_support": "supported",
+   "backtest_detail": "ML 0.75-0.85: backtest hit rate 85.9% (90% CI 83.7%-87.8%, n=751)",
+   "base_rate": 0.6661832946635731,
+   "warnings": [],
+   "components": {
+    "probability": 0.38260051056528716,
+    "history": 1.0,
+    "data_quality": 0.66,
+    "agreement": 0.514286258852663,
+    "specificity": 0.5790460637502786,
+    "injury_certainty": 0.19999999999999996,
+    "interval": 0.6625301101616679
    }
   },
   {
@@ -1123,22 +1930,22 @@
    "away": "Wright State Raiders",
    "market": "1H_ML:away",
    "description": "First-half winner: Wright State Raiders",
-   "probability": 0.6501284028163087,
+   "probability": 0.6571132520657722,
    "category": "preferred (65-75%)",
    "interval": [
-    0.578673221423519,
-    0.7068764095109997
+    0.5811595177416067,
+    0.7172327304819497
    ],
-   "reliability_score": 59.4,
+   "reliability_score": 59.1,
    "data_quality": 0.66,
-   "family_sd": 0.0625754204980396,
+   "family_sd": 0.06670242673791715,
    "n_families": 2,
    "n_eff": 1.1278725504018046,
    "model_probs": {
-    "efficiency": 0.5012604411623485,
-    "logistic": 0.5820926685734912,
-    "random_forest": 0.6001446910615476,
-    "xgboost": 0.6346426502938587
+    "efficiency": 0.5011755206281008,
+    "logistic": 0.5813532592224778,
+    "random_forest": 0.6001563992128341,
+    "xgboost": 0.645358681617398
    },
    "odds": null,
    "implied_probability": null,
@@ -1151,13 +1958,59 @@
     "90% interval reaches 58% \u2013 below the minimum threshold"
    ],
    "components": {
-    "probability": 0.12532100704077176,
+    "probability": 0.14278313016443056,
     "history": 1.0,
     "data_quality": 0.66,
-    "agreement": 0.47853816251633663,
+    "agreement": 0.44414644385069035,
     "specificity": 1.0,
     "injury_certainty": 0.19999999999999996,
-    "interval": 0.5726560397083974
+    "interval": 0.5464226241988566
+   }
+  },
+  {
+   "sport": "basketball",
+   "league": "NCAAM",
+   "match_id": "espn-401920955",
+   "start_time": "2026-12-04T01:00:00+00:00",
+   "home": "Southern Illinois Salukis",
+   "away": "Washington State Cougars",
+   "market": "TOTAL:over_141.5",
+   "description": "Total points: over 141.5",
+   "probability": 0.7147265480596191,
+   "category": "preferred (65-75%)",
+   "interval": [
+    0.6559912417711202,
+    0.7684430651460017
+   ],
+   "reliability_score": 59.0,
+   "data_quality": 0.66,
+   "family_sd": 0.01578340668803252,
+   "n_families": 2,
+   "n_eff": 1.1278725504018046,
+   "model_probs": {
+    "efficiency": 0.7357989984620936,
+    "logistic": 0.6892917034213948,
+    "random_forest": 0.7340785272396585,
+    "xgboost": 0.6950054825019258
+   },
+   "odds": null,
+   "implied_probability": null,
+   "edge": null,
+   "value": false,
+   "backtest_support": "supported",
+   "backtest_detail": "TOTAL 0.65-0.75: backtest hit rate 69.8% (90% CI 67.3%-72.2%, n=956)",
+   "base_rate": 0.6625960533661732,
+   "warnings": [
+    "bookmaker line used, but no price was available \u2013 edge cannot be measured"
+   ],
+   "components": {
+    "probability": 0.2868163701490478,
+    "history": 1.0,
+    "data_quality": 0.66,
+    "agreement": 0.8684716109330624,
+    "specificity": 0.34753663128963924,
+    "injury_certainty": 0.19999999999999996,
+    "interval": 0.625160588750395
    }
   },
   {
@@ -1167,69 +2020,70 @@
    "start_time": "2026-12-04T03:00:00+00:00",
    "home": "Cal State Northridge Matadors",
    "away": "Cal Poly Mustangs",
-   "market": "ML:home",
-   "description": "Match winner: Cal State Northridge Matadors",
-   "probability": 0.7500665311364911,
-   "category": "high-probability (75-85%)",
+   "market": "TOTAL:under_179.5",
+   "description": "Total points: under 179.5",
+   "probability": 0.7368064196197776,
+   "category": "preferred (65-75%)",
    "interval": [
-    0.7037560444435458,
-    0.7997239491744851
+    0.6482399452915041,
+    0.8127389658075678
    ],
-   "reliability_score": 59.1,
+   "reliability_score": 57.6,
    "data_quality": 0.66,
-   "family_sd": 0.05680919683362915,
-   "n_families": 3,
-   "n_eff": 1.1306078147612155,
+   "family_sd": 0.046347163808843905,
+   "n_families": 2,
+   "n_eff": 1.1278725504018046,
    "model_probs": {
-    "elo": 0.7471223724123293,
-    "efficiency": 0.6231840396061039,
-    "logistic": 0.7663352722745786,
-    "random_forest": 0.7512420933720712,
-    "xgboost": 0.7363918423652649
+    "efficiency": 0.7986845888871098,
+    "logistic": 0.7604993843754695,
+    "random_forest": 0.7124142023769566,
+    "xgboost": 0.7038925537549691
    },
    "odds": null,
    "implied_probability": null,
    "edge": null,
    "value": false,
    "backtest_support": "supported",
-   "backtest_detail": "ML 0.75-0.85: backtest hit rate 85.9% (90% CI 83.7%-87.8%, n=751)",
-   "base_rate": 0.6661832946635731,
-   "warnings": [],
+   "backtest_detail": "TOTAL 0.65-0.75: backtest hit rate 69.8% (90% CI 67.3%-72.2%, n=956)",
+   "base_rate": 0.6625960533661732,
+   "warnings": [
+    "bookmaker line used, but no price was available \u2013 edge cannot be measured"
+   ],
    "components": {
-    "probability": 0.3751663278412279,
+    "probability": 0.34201604904944394,
     "history": 1.0,
     "data_quality": 0.66,
-    "agreement": 0.5265900263864237,
-    "specificity": 0.5592215764861205,
+    "agreement": 0.6137736349263008,
+    "specificity": 0.4947357750240289,
     "injury_certainty": 0.19999999999999996,
-    "interval": 0.6801069842302023
+    "interval": 0.45166993161312097
    }
   },
   {
    "sport": "basketball",
    "league": "NCAAM",
-   "match_id": "espn-401928391",
-   "start_time": "2026-12-04T01:00:00+00:00",
-   "home": "Howard Bison",
-   "away": "Grambling Tigers",
+   "match_id": "espn-401917377",
+   "start_time": "2026-12-04T03:30:00+00:00",
+   "home": "UC San Diego Tritons",
+   "away": "California Baptist Lancers",
    "market": "1H_ML:home",
-   "description": "First-half winner: Howard Bison",
-   "probability": 0.668250363852704,
+   "description": "First-half winner: UC San Diego Tritons",
+   "probability": 0.6846354913004927,
    "category": "preferred (65-75%)",
    "interval": [
-    0.6007530735891564,
-    0.7426441934762436
+    0.6598223276603187,
+    0.7158531220006049
    ],
-   "reliability_score": 57.7,
+   "reliability_score": 57.3,
    "data_quality": 0.66,
-   "family_sd": 0.0030938234092249828,
+   "family_sd": 0.037407404491715035,
    "n_families": 2,
    "n_eff": 1.1278725504018046,
    "model_probs": {
-    "efficiency": 0.6409920105650126,
-    "logistic": 0.6030408837128525,
-    "random_forest": 0.6159590727553502,
-    "xgboost": 0.6407099959224763
+    "efficiency": 0.5994365939402152,
+    "logistic": 0.6853983208315564,
+    "random_forest": 0.667882676746187,
+    "xgboost": 0.6762048160432231
    },
    "odds": null,
    "implied_probability": null,
@@ -1240,13 +2094,58 @@
    "base_rate": 0.617169373549884,
    "warnings": [],
    "components": {
-    "probability": 0.17062590963176,
+    "probability": 0.21158872825123187,
     "history": 1.0,
     "data_quality": 0.66,
-    "agreement": 0.9742181382564585,
-    "specificity": 0.3405399353521332,
+    "agreement": 0.6882716292357081,
+    "specificity": 0.44977411833739156,
     "injury_certainty": 0.19999999999999996,
-    "interval": 0.5270296003763761
+    "interval": 0.8132306855323792
+   }
+  },
+  {
+   "sport": "basketball",
+   "league": "NCAAM",
+   "match_id": "espn-401920955",
+   "start_time": "2026-12-04T01:00:00+00:00",
+   "home": "Southern Illinois Salukis",
+   "away": "Washington State Cougars",
+   "market": "ML:home",
+   "description": "Match winner: Southern Illinois Salukis",
+   "probability": 0.7126307700613974,
+   "category": "preferred (65-75%)",
+   "interval": [
+    0.6790190441439609,
+    0.7502016868632296
+   ],
+   "reliability_score": 56.9,
+   "data_quality": 0.66,
+   "family_sd": 0.03237286454501795,
+   "n_families": 3,
+   "n_eff": 1.1306078147612155,
+   "model_probs": {
+    "elo": 0.6851874165230749,
+    "efficiency": 0.6304625023598199,
+    "logistic": 0.6802220315439798,
+    "random_forest": 0.7000808394549227,
+    "xgboost": 0.7098838090896606
+   },
+   "odds": null,
+   "implied_probability": null,
+   "edge": null,
+   "value": false,
+   "backtest_support": "supported",
+   "backtest_detail": "ML 0.65-0.75: backtest hit rate 71.4% (90% CI 68.9%-73.7%, n=957)",
+   "base_rate": 0.6661832946635731,
+   "warnings": [],
+   "components": {
+    "probability": 0.2815769251534936,
+    "history": 1.0,
+    "data_quality": 0.66,
+    "agreement": 0.730226128791517,
+    "specificity": 0.30964983598549567,
+    "injury_certainty": 0.19999999999999996,
+    "interval": 0.7627245242691041
    }
   },
   {
@@ -1258,23 +2157,23 @@
    "away": "Wright State Raiders",
    "market": "ML:away",
    "description": "Match winner: Wright State Raiders",
-   "probability": 0.6563335620341497,
+   "probability": 0.6615322235326068,
    "category": "preferred (65-75%)",
    "interval": [
-    0.5738357849651786,
-    0.7232837179065641
+    0.5734593842824699,
+    0.7326158245923594
    ],
-   "reliability_score": 57.3,
+   "reliability_score": 56.8,
    "data_quality": 0.66,
-   "family_sd": 0.07973765978250401,
+   "family_sd": 0.08394318327402003,
    "n_families": 3,
    "n_eff": 1.1306078147612155,
    "model_probs": {
-    "elo": 0.6502867845480531,
-    "efficiency": 0.5224330302157991,
-    "logistic": 0.679270387016982,
-    "random_forest": 0.7262602355649814,
-    "xgboost": 0.710570752620697
+    "elo": 0.650312652339881,
+    "efficiency": 0.5223195457040548,
+    "logistic": 0.677227709364977,
+    "random_forest": 0.7255386443180498,
+    "xgboost": 0.7258180975914001
    },
    "odds": null,
    "implied_probability": null,
@@ -1287,102 +2186,13 @@
     "90% interval reaches 57% \u2013 below the minimum threshold"
    ],
    "components": {
-    "probability": 0.14083390508537436,
+    "probability": 0.15383055883151697,
     "history": 1.0,
     "data_quality": 0.66,
-    "agreement": 0.3355195018124666,
+    "agreement": 0.3004734727164997,
     "specificity": 1.0,
     "injury_certainty": 0.19999999999999996,
-    "interval": 0.501840223528715
-   }
-  },
-  {
-   "sport": "basketball",
-   "league": "NCAAM",
-   "match_id": "espn-401917377",
-   "start_time": "2026-12-04T03:30:00+00:00",
-   "home": "UC San Diego Tritons",
-   "away": "California Baptist Lancers",
-   "market": "1H_ML:home",
-   "description": "First-half winner: UC San Diego Tritons",
-   "probability": 0.683972173679846,
-   "category": "preferred (65-75%)",
-   "interval": [
-    0.6591811247344569,
-    0.7151374806042899
-   ],
-   "reliability_score": 57.2,
-   "data_quality": 0.66,
-   "family_sd": 0.03708650260369756,
-   "n_families": 2,
-   "n_eff": 1.1278725504018046,
-   "model_probs": {
-    "efficiency": 0.599355864706039,
-    "logistic": 0.6847179991525296,
-    "random_forest": 0.6634939364001384,
-    "xgboost": 0.6766191278724782
-   },
-   "odds": null,
-   "implied_probability": null,
-   "edge": null,
-   "value": false,
-   "backtest_support": "supported",
-   "backtest_detail": "1H_ML 0.65-0.75: backtest hit rate 73.5% (90% CI 70.8%-76.0%, n=791)",
-   "base_rate": 0.617169373549884,
-   "warnings": [],
-   "components": {
-    "probability": 0.209930434199615,
-    "history": 1.0,
-    "data_quality": 0.66,
-    "agreement": 0.6909458116358537,
-    "specificity": 0.44535200086641324,
-    "injury_certainty": 0.19999999999999996,
-    "interval": 0.8134788137672231
-   }
-  },
-  {
-   "sport": "basketball",
-   "league": "NCAAM",
-   "match_id": "espn-401920955",
-   "start_time": "2026-12-04T01:00:00+00:00",
-   "home": "Southern Illinois Salukis",
-   "away": "Washington State Cougars",
-   "market": "ML:home",
-   "description": "Match winner: Southern Illinois Salukis",
-   "probability": 0.7103216628567591,
-   "category": "preferred (65-75%)",
-   "interval": [
-    0.6785234768667218,
-    0.7459470728963603
-   ],
-   "reliability_score": 56.9,
-   "data_quality": 0.66,
-   "family_sd": 0.030722320542761094,
-   "n_families": 3,
-   "n_eff": 1.1306078147612155,
-   "model_probs": {
-    "elo": 0.6851603818661931,
-    "efficiency": 0.6302884504176882,
-    "logistic": 0.6794942580748325,
-    "random_forest": 0.6970787020455343,
-    "xgboost": 0.7039956450462341
-   },
-   "odds": null,
-   "implied_probability": null,
-   "edge": null,
-   "value": false,
-   "backtest_support": "supported",
-   "backtest_detail": "ML 0.65-0.75: backtest hit rate 71.4% (90% CI 68.9%-73.7%, n=957)",
-   "base_rate": 0.6661832946635731,
-   "warnings": [],
-   "components": {
-    "probability": 0.2758041571418979,
-    "history": 1.0,
-    "data_quality": 0.66,
-    "agreement": 0.7439806621436575,
-    "specificity": 0.29425578795457374,
-    "injury_certainty": 0.19999999999999996,
-    "interval": 0.7752546799012048
+    "interval": 0.4694785323003683
    }
   },
   {
@@ -1394,23 +2204,23 @@
    "away": "UC Santa Barbara Gauchos",
    "market": "ML:away",
    "description": "Match winner: UC Santa Barbara Gauchos",
-   "probability": 0.7089875907394919,
+   "probability": 0.7048679294084872,
    "category": "preferred (65-75%)",
    "interval": [
-    0.6306551083303124,
-    0.772610294966671
+    0.6260290794291764,
+    0.7688559833934896
    ],
-   "reliability_score": 56.6,
+   "reliability_score": 56.7,
    "data_quality": 0.66,
-   "family_sd": 0.10674919949238802,
+   "family_sd": 0.10426172831664599,
    "n_families": 3,
    "n_eff": 1.1306078147612155,
    "model_probs": {
-    "elo": 0.7259751216222596,
-    "efficiency": 0.5191152662377357,
-    "logistic": 0.7239494645470286,
-    "random_forest": 0.7407022259274156,
-    "xgboost": 0.7674434185028076
+    "elo": 0.7260097932499929,
+    "efficiency": 0.5189521989835334,
+    "logistic": 0.7233819380161626,
+    "random_forest": 0.7375895512614477,
+    "xgboost": 0.7564608156681061
    },
    "odds": null,
    "implied_probability": null,
@@ -1421,13 +2231,13 @@
    "base_rate": 0.33381670533642693,
    "warnings": [],
    "components": {
-    "probability": 0.27246897684872984,
+    "probability": 0.26216982352121804,
     "history": 1.0,
     "data_quality": 0.66,
-    "agreement": 0.11042333756343314,
+    "agreement": 0.1311522640279501,
     "specificity": 1.0,
     "injury_certainty": 0.19999999999999996,
-    "interval": 0.5268160445454712
+    "interval": 0.523910320118956
    }
   },
   {
@@ -1439,23 +2249,23 @@
    "away": "Northern Illinois Huskies",
    "market": "ML:home",
    "description": "Match winner: Green Bay Phoenix",
-   "probability": 0.7133577809096009,
+   "probability": 0.7138188349691401,
    "category": "preferred (65-75%)",
    "interval": [
-    0.6646900194597912,
-    0.7666289396111319
+    0.6650042041571735,
+    0.76723796498009
    ],
-   "reliability_score": 56.4,
+   "reliability_score": 56.5,
    "data_quality": 0.66,
-   "family_sd": 0.03329335765938467,
+   "family_sd": 0.0331766328627621,
    "n_families": 3,
    "n_eff": 1.1306078147612155,
    "model_probs": {
-    "elo": 0.7233342970517207,
-    "efficiency": 0.6442711291009003,
-    "logistic": 0.6290647389521329,
-    "random_forest": 0.6411580716488317,
-    "xgboost": 0.6744164228439331
+    "elo": 0.723365656469973,
+    "efficiency": 0.6443231548618622,
+    "logistic": 0.6295834789828604,
+    "random_forest": 0.6394956106461221,
+    "xgboost": 0.6762509346008301
    },
    "odds": null,
    "implied_probability": null,
@@ -1466,13 +2276,13 @@
    "base_rate": 0.6661832946635731,
    "warnings": [],
    "components": {
-    "probability": 0.2833944522740023,
+    "probability": 0.28454708742285034,
     "history": 1.0,
     "data_quality": 0.66,
-    "agreement": 0.7225553528384612,
-    "specificity": 0.31449657497351885,
+    "agreement": 0.7235280594769824,
+    "specificity": 0.31757026870378036,
     "injury_certainty": 0.19999999999999996,
-    "interval": 0.6602035994955311
+    "interval": 0.659220797256945
    }
   },
   {
@@ -1484,22 +2294,22 @@
    "away": "Weber State Wildcats",
    "market": "1H_ML:home",
    "description": "First-half winner: Utah Tech Trailblazers",
-   "probability": 0.6849957241555755,
+   "probability": 0.6865352049349335,
    "category": "preferred (65-75%)",
    "interval": [
-    0.6142747275674174,
-    0.762350205856789
+    0.6160488776538554,
+    0.763680602734259
    ],
-   "reliability_score": 56.1,
+   "reliability_score": 56.4,
    "data_quality": 0.66,
-   "family_sd": 0.035148680226324336,
+   "family_sd": 0.03431864373749349,
    "n_families": 2,
    "n_eff": 1.1278725504018046,
    "model_probs": {
-    "efficiency": 0.6965149313863095,
-    "logistic": 0.6710042094109425,
-    "random_forest": 0.6187928546667094,
-    "xgboost": 0.6284332987976469
+    "efficiency": 0.6965882734405466,
+    "logistic": 0.6717263013085804,
+    "random_forest": 0.6168281750033893,
+    "xgboost": 0.631315487881075
    },
    "odds": null,
    "implied_probability": null,
@@ -1510,13 +2320,153 @@
    "base_rate": 0.617169373549884,
    "warnings": [],
    "components": {
-    "probability": 0.21248931038893887,
+    "probability": 0.21633801233733374,
     "history": 1.0,
     "data_quality": 0.66,
-    "agreement": 0.7070943314472972,
-    "specificity": 0.45217567070461023,
+    "agreement": 0.7140113021875543,
+    "specificity": 0.4624388759003299,
     "injury_certainty": 0.19999999999999996,
-    "interval": 0.5064150723687613
+    "interval": 0.507894249731988
+   }
+  },
+  {
+   "sport": "basketball",
+   "league": "NCAAM",
+   "match_id": "espn-401928391",
+   "start_time": "2026-12-04T01:00:00+00:00",
+   "home": "Howard Bison",
+   "away": "Grambling Tigers",
+   "market": "1H_ML:home",
+   "description": "First-half winner: Howard Bison",
+   "probability": 0.663145492066825,
+   "category": "preferred (65-75%)",
+   "interval": [
+    0.5944104257430258,
+    0.738704088973049
+   ],
+   "reliability_score": 56.4,
+   "data_quality": 0.66,
+   "family_sd": 0.0064026302077119235,
+   "n_families": 2,
+   "n_eff": 1.1278725504018046,
+   "model_probs": {
+    "efficiency": 0.6415584745076802,
+    "logistic": 0.6036885830088601,
+    "random_forest": 0.6160776226130931,
+    "xgboost": 0.632732587104683
+   },
+   "odds": null,
+   "implied_probability": null,
+   "edge": null,
+   "value": false,
+   "backtest_support": "supported",
+   "backtest_detail": "1H_ML 0.65-0.75: backtest hit rate 73.5% (90% CI 70.8%-76.0%, n=791)",
+   "base_rate": 0.617169373549884,
+   "warnings": [
+    "90% interval reaches 59% \u2013 below the minimum threshold"
+   ],
+   "components": {
+    "probability": 0.15786373016706268,
+    "history": 1.0,
+    "data_quality": 0.66,
+    "agreement": 0.9466447482690673,
+    "specificity": 0.30650745677960706,
+    "injury_certainty": 0.19999999999999996,
+    "interval": 0.5190211225665895
+   }
+  },
+  {
+   "sport": "basketball",
+   "league": "NCAAM",
+   "match_id": "espn-401917376",
+   "start_time": "2026-12-04T03:00:00+00:00",
+   "home": "UC Irvine Anteaters",
+   "away": "UC Riverside Highlanders",
+   "market": "TOTAL:over_135.5",
+   "description": "Total points: over 135.5",
+   "probability": 0.7472260446678759,
+   "category": "preferred (65-75%)",
+   "interval": [
+    0.5611785262994355,
+    0.8757407923119251
+   ],
+   "reliability_score": 55.9,
+   "data_quality": 0.66,
+   "family_sd": 0.0548699210873449,
+   "n_families": 2,
+   "n_eff": 1.1278725504018046,
+   "model_probs": {
+    "efficiency": 0.6739691291264763,
+    "logistic": 0.8142581058723438,
+    "random_forest": 0.815876665899625,
+    "xgboost": 0.7736742841314714
+   },
+   "odds": null,
+   "implied_probability": null,
+   "edge": null,
+   "value": false,
+   "backtest_support": "supported",
+   "backtest_detail": "TOTAL 0.65-0.75: backtest hit rate 69.8% (90% CI 67.3%-72.2%, n=956)",
+   "base_rate": 0.6625960533661732,
+   "warnings": [
+    "90% interval reaches 56% \u2013 below the minimum threshold",
+    "bookmaker line used, but no price was available \u2013 edge cannot be measured"
+   ],
+   "components": {
+    "probability": 0.3680651116696898,
+    "history": 1.0,
+    "data_quality": 0.66,
+    "agreement": 0.5427506576054592,
+    "specificity": 0.5641999420113513,
+    "injury_certainty": 0.19999999999999996,
+    "interval": 0.0
+   }
+  },
+  {
+   "sport": "basketball",
+   "league": "NCAAM",
+   "match_id": "espn-401917379",
+   "start_time": "2026-12-04T03:00:00+00:00",
+   "home": "Cal State Northridge Matadors",
+   "away": "Cal Poly Mustangs",
+   "market": "SPREAD:home_-1.5",
+   "description": "Point spread: Cal State Northridge Matadors -1.5",
+   "probability": 0.6586845621481041,
+   "category": "preferred (65-75%)",
+   "interval": [
+    0.6109499702975962,
+    0.7117362475099225
+   ],
+   "reliability_score": 55.8,
+   "data_quality": 0.66,
+   "family_sd": 0.04318423666595309,
+   "n_families": 3,
+   "n_eff": 1.1306078147612155,
+   "model_probs": {
+    "elo": 0.7008273893630343,
+    "efficiency": 0.5950976503437095,
+    "logistic": 0.7551822432368112,
+    "random_forest": 0.687414443402875,
+    "xgboost": 0.6392009465657161
+   },
+   "odds": null,
+   "implied_probability": null,
+   "edge": null,
+   "value": false,
+   "backtest_support": "supported",
+   "backtest_detail": "SPREAD 0.65-0.75: backtest hit rate 74.9% (90% CI 70.9%-78.5%, n=350)",
+   "base_rate": 0.5778006772984265,
+   "warnings": [
+    "bookmaker line used, but no price was available \u2013 edge cannot be measured"
+   ],
+   "components": {
+    "probability": 0.14671140537026034,
+    "history": 1.0,
+    "data_quality": 0.66,
+    "agreement": 0.6401313611170576,
+    "specificity": 0.5392258989978505,
+    "injury_certainty": 0.19999999999999996,
+    "interval": 0.6640457426255791
    }
   },
   {
@@ -1528,22 +2478,22 @@
    "away": "James Madison Dukes",
    "market": "1H_ML:away",
    "description": "First-half winner: James Madison Dukes",
-   "probability": 0.6670439203809159,
+   "probability": 0.6663230266780311,
    "category": "preferred (65-75%)",
    "interval": [
-    0.5495246547151946,
-    0.7566254155650364
+    0.5483490039907116,
+    0.7562270540035855
    ],
    "reliability_score": 55.7,
    "data_quality": 0.66,
-   "family_sd": 0.08857341852492184,
+   "family_sd": 0.08824396201568302,
    "n_families": 2,
    "n_eff": 1.1278725504018046,
    "model_probs": {
-    "efficiency": 0.4797848928897567,
-    "logistic": 0.609257289171617,
-    "random_forest": 0.6436801321917724,
-    "xgboost": 0.6611335219143862
+    "efficiency": 0.4796585255196569,
+    "logistic": 0.6086542778155728,
+    "random_forest": 0.646878786927089,
+    "xgboost": 0.6591124314002623
    },
    "odds": null,
    "implied_probability": null,
@@ -1556,13 +2506,13 @@
     "90% interval reaches 55% \u2013 below the minimum threshold"
    ],
    "components": {
-    "probability": 0.16760980095228972,
+    "probability": 0.16580756669507785,
     "history": 1.0,
     "data_quality": 0.66,
-    "agreement": 0.26188817895898464,
+    "agreement": 0.26463364986930815,
     "specificity": 1.0,
     "injury_certainty": 0.19999999999999996,
-    "interval": 0.30966413050052743
+    "interval": 0.30707316662375383
    }
   },
   {
@@ -1574,22 +2524,22 @@
    "away": "Fulham",
    "market": "OU:over_1.5",
    "description": "Total goals: over 1.5",
-   "probability": 0.7250965577309796,
+   "probability": 0.7241545416654096,
    "category": "preferred (65-75%)",
    "interval": [
-    0.6690148342123876,
-    0.7747821015469456
+    0.6673068712471912,
+    0.774471353299292
    ],
-   "reliability_score": 55.1,
+   "reliability_score": 55.0,
    "data_quality": 0.864,
-   "family_sd": 0.02808946522661988,
+   "family_sd": 0.029250480900723973,
    "n_families": 3,
    "n_eff": 1.0247214038683234,
    "model_probs": {
-    "poisson": 0.7160784832375522,
-    "dixon_coles": 0.7208347333211454,
-    "xg": 0.6989949836842608,
-    "elo": 0.7659250618838427
+    "poisson": 0.7161246181185948,
+    "dixon_coles": 0.7208989108967163,
+    "xg": 0.6956485835548106,
+    "elo": 0.7659250633443243
    },
    "odds": null,
    "implied_probability": null,
@@ -1600,13 +2550,13 @@
    "base_rate": 0.7865384615384615,
    "warnings": [],
    "components": {
-    "probability": 0.312741394327449,
+    "probability": 0.31038635416352406,
     "history": 0.5510317560720619,
     "data_quality": 0.864,
-    "agreement": 0.765921123111501,
-    "specificity": 0.4096126920498796,
+    "agreement": 0.7562459924939668,
+    "specificity": 0.4158927991536795,
     "injury_certainty": 0.4,
-    "interval": 0.64744244221814
+    "interval": 0.6427850598263309
    }
   },
   {
@@ -1618,22 +2568,22 @@
    "away": "Fulham",
    "market": "TEAM_OU:away_over_0.5",
    "description": "Team goals: Fulham over 0.5",
-   "probability": 0.6695832969091154,
+   "probability": 0.6685919059049631,
    "category": "preferred (65-75%)",
    "interval": [
-    0.6213505678032151,
-    0.7337494063217381
+    0.6197580291238687,
+    0.7335671650381161
    ],
-   "reliability_score": 54.2,
+   "reliability_score": 54.0,
    "data_quality": 0.864,
-   "family_sd": 0.03479736513321279,
+   "family_sd": 0.03667148899462368,
    "n_families": 3,
    "n_eff": 1.0247214038683234,
    "model_probs": {
-    "poisson": 0.6788307207178188,
-    "dixon_coles": 0.6784899934940845,
-    "xg": 0.6226966589635574,
-    "elo": 0.7063587060753335
+    "poisson": 0.6788772169648588,
+    "dixon_coles": 0.6784897883937859,
+    "xg": 0.6188492187324008,
+    "elo": 0.7067919753480006
    },
    "odds": null,
    "implied_probability": null,
@@ -1644,13 +2594,155 @@
    "base_rate": 0.7096153846153846,
    "warnings": [],
    "components": {
-    "probability": 0.17395824227278867,
+    "probability": 0.17147976476240778,
     "history": 0.799316219468253,
     "data_quality": 0.864,
-    "agreement": 0.7100219572232267,
-    "specificity": 0.2668805847084614,
+    "agreement": 0.694404258378136,
+    "specificity": 0.27348985806947707,
     "injury_certainty": 0.4,
-    "interval": 0.6253372049382564
+    "interval": 0.6206362136191751
+   }
+  },
+  {
+   "sport": "basketball",
+   "league": "NCAAM",
+   "match_id": "espn-401921143",
+   "start_time": "2026-12-04T00:00:00+00:00",
+   "home": "Elon Phoenix",
+   "away": "James Madison Dukes",
+   "market": "TOTAL:over_140.5",
+   "description": "Total points: over 140.5",
+   "probability": 0.7371928420459402,
+   "category": "preferred (65-75%)",
+   "interval": [
+    0.5386195229406099,
+    0.8802253883554874
+   ],
+   "reliability_score": 53.9,
+   "data_quality": 0.66,
+   "family_sd": 0.058382024650129094,
+   "n_families": 2,
+   "n_eff": 1.1278725504018046,
+   "model_probs": {
+    "efficiency": 0.6592469116677602,
+    "logistic": 0.74529054546158,
+    "random_forest": 0.772338587208461,
+    "xgboost": 0.7772093033888758
+   },
+   "odds": null,
+   "implied_probability": null,
+   "edge": null,
+   "value": false,
+   "backtest_support": "supported",
+   "backtest_detail": "TOTAL 0.65-0.75: backtest hit rate 69.8% (90% CI 67.3%-72.2%, n=956)",
+   "base_rate": 0.6625960533661732,
+   "warnings": [
+    "90% interval reaches 54% \u2013 below the minimum threshold",
+    "bookmaker line used, but no price was available \u2013 edge cannot be measured"
+   ],
+   "components": {
+    "probability": 0.34298210511485044,
+    "history": 1.0,
+    "data_quality": 0.66,
+    "agreement": 0.5134831279155909,
+    "specificity": 0.4973119245317796,
+    "injury_certainty": 0.19999999999999996,
+    "interval": 0.0
+   }
+  },
+  {
+   "sport": "basketball",
+   "league": "NCAAM",
+   "match_id": "espn-401913417",
+   "start_time": "2026-12-04T01:00:00+00:00",
+   "home": "Northern Colorado Bears",
+   "away": "Idaho Vandals",
+   "market": "SPREAD:home_+2.5",
+   "description": "Point spread: Northern Colorado Bears +2.5",
+   "probability": 0.6488154585184184,
+   "category": "minimum (60-65%)",
+   "interval": [
+    0.5795719263579378,
+    0.7253464288106077
+   ],
+   "reliability_score": 53.5,
+   "data_quality": 0.66,
+   "family_sd": 0.04398486290939779,
+   "n_families": 3,
+   "n_eff": 1.1306078147612155,
+   "model_probs": {
+    "elo": 0.6898681070218465,
+    "efficiency": 0.682907935052006,
+    "logistic": 0.5761309112302373,
+    "random_forest": 0.6225310067044292,
+    "xgboost": 0.5842381774427381
+   },
+   "odds": null,
+   "implied_probability": null,
+   "edge": null,
+   "value": false,
+   "backtest_support": "supported",
+   "backtest_detail": "SPREAD 0.60-0.65: backtest hit rate 69.1% (90% CI 64.1%-73.8%, n=243)",
+   "base_rate": 0.5778006772984265,
+   "warnings": [
+    "90% interval reaches 58% \u2013 below the minimum threshold",
+    "bookmaker line used, but no price was available \u2013 edge cannot be measured"
+   ],
+   "components": {
+    "probability": 0.122038646296046,
+    "history": 1.0,
+    "data_quality": 0.66,
+    "agreement": 0.6334594757550184,
+    "specificity": 0.47343187479994553,
+    "injury_certainty": 0.19999999999999996,
+    "interval": 0.5140849918244333
+   }
+  },
+  {
+   "sport": "basketball",
+   "league": "NCAAM",
+   "match_id": "espn-401913419",
+   "start_time": "2026-12-04T01:00:00+00:00",
+   "home": "Northern Arizona Lumberjacks",
+   "away": "Montana Grizzlies",
+   "market": "TOTAL:under_148.5",
+   "description": "Total points: under 148.5",
+   "probability": 0.6083196630948026,
+   "category": "minimum (60-65%)",
+   "interval": [
+    0.5003330317937249,
+    0.7103221722380919
+   ],
+   "reliability_score": 52.7,
+   "data_quality": 0.66,
+   "family_sd": 0.012062412578214998,
+   "n_families": 2,
+   "n_eff": 1.1278725504018046,
+   "model_probs": {
+    "efficiency": 0.5922151176178525,
+    "logistic": 0.5556523637637589,
+    "random_forest": 0.6044404140074314,
+    "xgboost": 0.620147650637425
+   },
+   "odds": null,
+   "implied_probability": null,
+   "edge": null,
+   "value": false,
+   "backtest_support": "supported",
+   "backtest_detail": "TOTAL 0.60-0.65: backtest hit rate 63.7% (90% CI 60.6%-66.7%, n=683)",
+   "base_rate": 0.6625960533661732,
+   "warnings": [
+    "90% interval reaches 50% \u2013 below the minimum threshold",
+    "bookmaker line used, but no price was available \u2013 edge cannot be measured"
+   ],
+   "components": {
+    "probability": 0.02079915773700647,
+    "history": 1.0,
+    "data_quality": 0.66,
+    "agreement": 0.8994798951815417,
+    "specificity": 0.36184260180913774,
+    "injury_certainty": 0.19999999999999996,
+    "interval": 0.3000361985187766
    }
   },
   {
@@ -1662,23 +2754,23 @@
    "away": "Al Diriyah",
    "market": "1X2:home",
    "description": "Match result: Al Hilal win",
-   "probability": 0.7771169996877714,
+   "probability": 0.7771194430512715,
    "category": "high-probability (75-85%)",
    "interval": [
-    0.6668620897463159,
-    0.8711355247593237
+    0.6669439346917677,
+    0.8710684418491396
    ],
    "reliability_score": 51.8,
    "data_quality": 0.608,
-   "family_sd": 0.11826337054171958,
+   "family_sd": 0.11824765823430726,
    "n_families": 4,
    "n_eff": 1.111072532203743,
    "model_probs": {
-    "poisson": 0.7543490672560155,
-    "dixon_coles": 0.7495623078187328,
-    "xg": 0.5165547147605347,
+    "poisson": 0.754287886684314,
+    "dixon_coles": 0.749553277333711,
+    "xg": 0.5165855433408227,
     "elo": 0.8243611435698723,
-    "logistic": 0.8125629884891992,
+    "logistic": 0.8125629884891558,
     "random_forest": 0.7991324150319883,
     "xgboost": 0.7148339152336121,
     "lightgbm": 0.6974061674551455
@@ -1694,13 +2786,109 @@
     "label not verified: only 34 backtest predictions in the 0.75-0.85 band for 1X2"
    ],
    "components": {
-    "probability": 0.4427924992194285,
+    "probability": 0.4427986076281787,
     "history": 0.65,
     "data_quality": 0.608,
-    "agreement": 0.014471912152336786,
+    "agreement": 0.014602848047439498,
     "specificity": 1.0,
     "injury_certainty": 0.4,
-    "interval": 0.3190885499566407
+    "interval": 0.3195849761420938
+   }
+  },
+  {
+   "sport": "basketball",
+   "league": "NCAAM",
+   "match_id": "espn-401911526",
+   "start_time": "2026-12-04T01:00:00+00:00",
+   "home": "North Dakota State Bison",
+   "away": "UC Davis Aggies",
+   "market": "SPREAD:home_-0.5",
+   "description": "Point spread: North Dakota State Bison -0.5",
+   "probability": 0.6522983046122167,
+   "category": "preferred (65-75%)",
+   "interval": [
+    0.5930659644292386,
+    0.718426849769666
+   ],
+   "reliability_score": 51.2,
+   "data_quality": 0.66,
+   "family_sd": 0.06903264911337771,
+   "n_families": 3,
+   "n_eff": 1.1306078147612155,
+   "model_probs": {
+    "elo": 0.7336279746843076,
+    "efficiency": 0.5691833398510857,
+    "logistic": 0.6166360365762522,
+    "random_forest": 0.621084105390814,
+    "xgboost": 0.6161267287716334
+   },
+   "odds": null,
+   "implied_probability": null,
+   "edge": null,
+   "value": false,
+   "backtest_support": "supported",
+   "backtest_detail": "SPREAD 0.65-0.75: backtest hit rate 74.9% (90% CI 70.9%-78.5%, n=350)",
+   "base_rate": 0.5778006772984265,
+   "warnings": [
+    "90% interval reaches 59% \u2013 below the minimum threshold",
+    "bookmaker line used, but no price was available \u2013 edge cannot be measured"
+   ],
+   "components": {
+    "probability": 0.13074576153054185,
+    "history": 1.0,
+    "data_quality": 0.66,
+    "agreement": 0.42472792405518567,
+    "specificity": 0.49665084875860116,
+    "injury_certainty": 0.19999999999999996,
+    "interval": 0.5821303821985755
+   }
+  },
+  {
+   "sport": "basketball",
+   "league": "NCAAM",
+   "match_id": "espn-401917375",
+   "start_time": "2026-12-04T03:00:00+00:00",
+   "home": "Long Beach State Beach",
+   "away": "Utah Valley Wolverines",
+   "market": "SPREAD:home_+9.5",
+   "description": "Point spread: Long Beach State Beach +9.5",
+   "probability": 0.6447808790432735,
+   "category": "minimum (60-65%)",
+   "interval": [
+    0.5682577653130854,
+    0.7278389901253186
+   ],
+   "reliability_score": 51.1,
+   "data_quality": 0.66,
+   "family_sd": 0.05663789017186882,
+   "n_families": 3,
+   "n_eff": 1.1306078147612155,
+   "model_probs": {
+    "elo": 0.5893636582775335,
+    "efficiency": 0.7280440754744726,
+    "logistic": 0.6396323029583955,
+    "random_forest": 0.6831821798036527,
+    "xgboost": 0.6467718275010326
+   },
+   "odds": null,
+   "implied_probability": null,
+   "edge": null,
+   "value": false,
+   "backtest_support": "supported",
+   "backtest_detail": "SPREAD 0.60-0.65: backtest hit rate 69.1% (90% CI 64.1%-73.8%, n=243)",
+   "base_rate": 0.5778006772984265,
+   "warnings": [
+    "90% interval reaches 57% \u2013 below the minimum threshold",
+    "bookmaker line used, but no price was available \u2013 edge cannot be measured"
+   ],
+   "components": {
+    "probability": 0.11195219760818387,
+    "history": 1.0,
+    "data_quality": 0.66,
+    "agreement": 0.5280175819010932,
+    "specificity": 0.44653467829897986,
+    "injury_certainty": 0.19999999999999996,
+    "interval": 0.4680625839592225
    }
   },
   {
@@ -1712,22 +2900,22 @@
    "away": "Missouri State Bears",
    "market": "1H_ML:home",
    "description": "First-half winner: Arkansas State Red Wolves",
-   "probability": 0.6782928372611289,
+   "probability": 0.6740903702965166,
    "category": "preferred (65-75%)",
    "interval": [
-    0.5906673488570012,
-    0.7710771411630652
+    0.5866206039342076,
+    0.7667688451784471
    ],
-   "reliability_score": 51.4,
+   "reliability_score": 51.1,
    "data_quality": 0.66,
-   "family_sd": 0.06007121030197121,
+   "family_sd": 0.057628906981778805,
    "n_families": 2,
    "n_eff": 1.1278725504018046,
    "model_probs": {
-    "efficiency": 0.5644006390147221,
-    "logistic": 0.752470312910086,
-    "random_forest": 0.632061990627354,
-    "xgboost": 0.700686379322951
+    "efficiency": 0.5644568178494934,
+    "logistic": 0.7529802001615673,
+    "random_forest": 0.6335039146437338,
+    "xgboost": 0.6939031143626274
    },
    "odds": null,
    "implied_probability": null,
@@ -1740,58 +2928,60 @@
     "90% interval reaches 59% \u2013 below the minimum threshold"
    ],
    "components": {
-    "probability": 0.19573209315282225,
+    "probability": 0.18522592574129165,
     "history": 1.0,
     "data_quality": 0.66,
-    "agreement": 0.4994065808169066,
-    "specificity": 0.4074897580749659,
+    "agreement": 0.5197591084851766,
+    "specificity": 0.37947331164421766,
     "injury_certainty": 0.19999999999999996,
-    "interval": 0.3986340256464532
+    "interval": 0.3995058625192014
    }
   },
   {
    "sport": "basketball",
    "league": "NCAAM",
-   "match_id": "espn-401911526",
+   "match_id": "espn-401928626",
    "start_time": "2026-12-04T01:00:00+00:00",
-   "home": "North Dakota State Bison",
-   "away": "UC Davis Aggies",
-   "market": "ML:home",
-   "description": "Match winner: North Dakota State Bison",
-   "probability": 0.7104460107435416,
+   "home": "Arkansas State Red Wolves",
+   "away": "Missouri State Bears",
+   "market": "TOTAL:over_155.5",
+   "description": "Total points: over 155.5",
+   "probability": 0.6865880561675213,
    "category": "preferred (65-75%)",
    "interval": [
-    0.647136420300047,
-    0.7786537645668541
+    0.5022927018788566,
+    0.8376261744833258
    ],
-   "reliability_score": 50.4,
+   "reliability_score": 49.1,
    "data_quality": 0.66,
-   "family_sd": 0.07435651095771466,
-   "n_families": 3,
-   "n_eff": 1.1306078147612155,
+   "family_sd": 0.09975881218359811,
+   "n_families": 2,
+   "n_eff": 1.1278725504018046,
    "model_probs": {
-    "elo": 0.7602742384710419,
-    "efficiency": 0.5786384674745864,
-    "logistic": 0.6351961606081551,
-    "random_forest": 0.6016000776587492,
-    "xgboost": 0.6752453446388245
+    "efficiency": 0.55339991348711,
+    "logistic": 0.6192398778184149,
+    "random_forest": 0.7258423483145557,
+    "xgboost": 0.761572743210698
    },
    "odds": null,
    "implied_probability": null,
    "edge": null,
    "value": false,
    "backtest_support": "supported",
-   "backtest_detail": "ML 0.65-0.75: backtest hit rate 71.4% (90% CI 68.9%-73.7%, n=957)",
-   "base_rate": 0.6661832946635731,
-   "warnings": [],
+   "backtest_detail": "TOTAL 0.65-0.75: backtest hit rate 69.8% (90% CI 67.3%-72.2%, n=956)",
+   "base_rate": 0.5830800469081562,
+   "warnings": [
+    "90% interval reaches 50% \u2013 below the minimum threshold",
+    "bookmaker line used, but no price was available \u2013 edge cannot be measured"
+   ],
    "components": {
-    "probability": 0.27611502685885414,
+    "probability": 0.21647014041880325,
     "history": 1.0,
     "data_quality": 0.66,
-    "agreement": 0.38036240868571114,
-    "specificity": 0.29508477386645715,
+    "agreement": 0.1686765651366824,
+    "specificity": 0.690053395062434,
     "injury_certainty": 0.19999999999999996,
-    "interval": 0.5616088524439764
+    "interval": 0.0
    }
   },
   {
@@ -1803,21 +2993,21 @@
    "away": "Abha",
    "market": "2H_OU:over_0.5",
    "description": "Second-half goals: over 0.5",
-   "probability": 0.7461775283354662,
+   "probability": 0.7461989406559908,
    "category": "preferred (65-75%)",
    "interval": [
-    0.6861420937003841,
-    0.8008036016340465
+    0.6861740699349981,
+    0.8008188141489452
    ],
    "reliability_score": 47.4,
    "data_quality": 0.85,
-   "family_sd": 0.03924554047471411,
+   "family_sd": 0.039229244888878884,
    "n_families": 3,
    "n_eff": 1.0369410239792611,
    "model_probs": {
-    "poisson": 0.7226502487445796,
-    "dixon_coles": 0.7187817747823824,
-    "xg": 0.7133582962658072,
+    "poisson": 0.7226879568483278,
+    "dixon_coles": 0.7187986318248957,
+    "xg": 0.7133984297076803,
     "elo": 0.8000646123758306
    },
    "odds": null,
@@ -1832,13 +3022,13 @@
     "model did not beat the base rate for this market in backtest (Brier skill -0.004)"
    ],
    "components": {
-    "probability": 0.36544382083866567,
+    "probability": 0.36549735163997704,
     "history": 0.2,
     "data_quality": 0.85,
-    "agreement": 0.6729538293773825,
-    "specificity": 0.4077461413721214,
+    "agreement": 0.6730896259260093,
+    "specificity": 0.4076033925686244,
     "injury_certainty": 0.4,
-    "interval": 0.6177949735544588
+    "interval": 0.6178508526201762
    }
   },
   {
@@ -1850,19 +3040,19 @@
    "away": "Washington Wizards",
    "market": "1H_ML:home",
    "description": "First-half winner: Miami Heat",
-   "probability": 0.6498213617949966,
+   "probability": 0.6493940090351797,
    "category": "minimum (60-65%)",
    "interval": [
-    0.5797513199983941,
-    0.7027748352418126
+    0.5789619523792893,
+    0.7028165194739584
    ],
-   "reliability_score": 44.1,
+   "reliability_score": 44.0,
    "data_quality": 0.823,
-   "family_sd": 0.04109786138630278,
+   "family_sd": 0.041519246842582735,
    "n_families": 2,
    "n_eff": 1.0882873078492723,
    "model_probs": {
-    "efficiency": 0.5934057614715105,
+    "efficiency": 0.5925629905589506,
     "logistic": 0.711056324012941,
     "random_forest": 0.6774659807850769,
     "xgboost": 0.6711477092029097
@@ -1879,13 +3069,13 @@
     "WARNING \u2013 historical performance does not support this confidence label: 1H_ML 0.60-0.65: backtest hit rate only 65.5% (90% CI 59.2%-71.2%, n=168)"
    ],
    "components": {
-    "probability": 0.12455340448749158,
+    "probability": 0.12348502258794941,
     "history": 0.39917002418853764,
     "data_quality": 0.823,
-    "agreement": 0.6575178217808102,
+    "agreement": 0.6540062763118105,
     "specificity": 1.0,
     "injury_certainty": 0.85,
-    "interval": 0.5899216158552717
+    "interval": 0.5871514430177696
    }
   },
   {
@@ -1897,23 +3087,23 @@
    "away": "Abha",
    "market": "DC:1X",
    "description": "Double chance: Al Taawoun or draw",
-   "probability": 0.8320347255118805,
+   "probability": 0.8320398453945308,
    "category": "high-probability (75-85%)",
    "interval": [
-    0.7340458734134079,
-    0.8922425716409943
+    0.7340701714544627,
+    0.8922408257998613
    ],
    "reliability_score": 43.6,
    "data_quality": 0.85,
-   "family_sd": 0.09668501486184987,
+   "family_sd": 0.09669363605781282,
    "n_families": 4,
    "n_eff": 1.111072532203743,
    "model_probs": {
-    "poisson": 0.8402896844721189,
-    "dixon_coles": 0.8586310313031693,
-    "xg": 0.6235353447819362,
-    "elo": 0.831456522803693,
-    "logistic": 0.6079925234813521,
+    "poisson": 0.8403217182755607,
+    "dixon_coles": 0.8586395064341299,
+    "xg": 0.6235254322574526,
+    "elo": 0.8314565228036931,
+    "logistic": 0.607992523481633,
     "random_forest": 0.702246468534907,
     "xgboost": 0.6417691707611084,
     "lightgbm": 0.656961082317244
@@ -1929,13 +3119,13 @@
     "WARNING \u2013 historical performance does not support this confidence label: DC 0.75-0.85: backtest hit rate only 78.7% (90% CI 74.7%-82.2%, n=319)"
    ],
    "components": {
-    "probability": 0.5800868137797013,
+    "probability": 0.580099613486327,
     "history": 0.5,
     "data_quality": 0.85,
-    "agreement": 0.19429154281791772,
+    "agreement": 0.19421969951822649,
     "specificity": 1.0,
     "injury_certainty": 0.4,
-    "interval": 0.47267767257471194
+    "interval": 0.4727644855153381
    }
   },
   {
@@ -1947,23 +3137,23 @@
    "away": "Al Ettifaq",
    "market": "BTTS:yes",
    "description": "Both teams to score: yes",
-   "probability": 0.6082295167081221,
+   "probability": 0.608229585914484,
    "category": "minimum (60-65%)",
    "interval": [
-    0.5506338243048963,
-    0.6686306674282687
+    0.5506411087407417,
+    0.6686234296978071
    ],
    "reliability_score": 41.2,
    "data_quality": 0.85,
-   "family_sd": 0.03941161632106254,
+   "family_sd": 0.03940575570863871,
    "n_families": 4,
    "n_eff": 1.111072532203743,
    "model_probs": {
-    "poisson": 0.5923834226148222,
-    "dixon_coles": 0.602705710717853,
-    "xg": 0.6632635301983222,
-    "elo": 0.5988770675605274,
-    "logistic": 0.5154242491202264,
+    "poisson": 0.5924004615620775,
+    "dixon_coles": 0.6027089655051591,
+    "xg": 0.663249146993784,
+    "elo": 0.5988770675605273,
+    "logistic": 0.5154242491203163,
     "random_forest": 0.5735810715468319,
     "xgboost": 0.510909378528595,
     "lightgbm": 0.5271148551269439
@@ -1980,13 +3170,13 @@
     "label not verified: only 49 backtest predictions in the 0.60-0.65 band for BTTS"
    ],
    "components": {
-    "probability": 0.020573791770305272,
+    "probability": 0.02057396478620993,
     "history": 0.25759046800042196,
     "data_quality": 0.85,
-    "agreement": 0.6715698639911455,
-    "specificity": 0.3851386740786119,
+    "agreement": 0.6716187024280107,
+    "specificity": 0.38513913545435763,
     "injury_certainty": 0.4,
-    "interval": 0.6066771895887585
+    "interval": 0.606725596809782
    }
   },
   {
@@ -1998,23 +3188,23 @@
    "away": "Al Ettifaq",
    "market": "DC:1X",
    "description": "Double chance: Al Shabab or draw",
-   "probability": 0.7426876552448094,
+   "probability": 0.7426848739265571,
    "category": "preferred (65-75%)",
    "interval": [
-    0.6430809842697118,
-    0.8116475914357356
+    0.6430916067414649,
+    0.811637578294719
    ],
    "reliability_score": 41.1,
    "data_quality": 0.85,
-   "family_sd": 0.013079048147946738,
+   "family_sd": 0.01307286800445905,
    "n_families": 4,
    "n_eff": 1.111072532203743,
    "model_probs": {
-    "poisson": 0.6893009416179691,
-    "dixon_coles": 0.6990653204841809,
-    "xg": 0.7145204315535647,
-    "elo": 0.688582312500395,
-    "logistic": 0.7337241187911897,
+    "poisson": 0.6893149449279757,
+    "dixon_coles": 0.6990601202281728,
+    "xg": 0.714504673359134,
+    "elo": 0.6885823125003953,
+    "logistic": 0.7337241187912871,
     "random_forest": 0.7161203323845569,
     "xgboost": 0.6060112714767456,
     "lightgbm": 0.5692340838826844
@@ -2030,13 +3220,13 @@
     "WARNING \u2013 historical performance does not support this confidence label: DC 0.65-0.75: backtest hit rate only 68.6% (90% CI 62.8%-73.8%, n=194)"
    ],
    "components": {
-    "probability": 0.35671913811202355,
+    "probability": 0.3567121848163929,
     "history": 0.5,
     "data_quality": 0.85,
-    "agreement": 0.8910079321004438,
-    "specificity": 0.44564451101024805,
+    "agreement": 0.8910594332961745,
+    "specificity": 0.4456259688885663,
     "injury_certainty": 0.4,
-    "interval": 0.4381113094465874
+    "interval": 0.4381800948224862
    }
   },
   {
@@ -2048,19 +3238,19 @@
    "away": "Utah Jazz",
    "market": "Q1_ML:home",
    "description": "First-quarter winner: Portland Trail Blazers",
-   "probability": 0.6097134129512335,
+   "probability": 0.6096951922288381,
    "category": "minimum (60-65%)",
    "interval": [
-    0.5739819538444506,
-    0.6352277655363732
+    0.5739501021362161,
+    0.6352285443494734
    ],
    "reliability_score": 32.4,
    "data_quality": 0.722,
-   "family_sd": 0.02421024939796712,
+   "family_sd": 0.024228695157145097,
    "n_families": 2,
    "n_eff": 1.0882873078492723,
    "model_probs": {
-    "efficiency": 0.5757792031647287,
+    "efficiency": 0.5757423116463728,
     "logistic": 0.615955467163664,
     "random_forest": 0.6200519110663762,
     "xgboost": 0.6327810707858776
@@ -2077,13 +3267,13 @@
     "WARNING \u2013 historical performance does not support this confidence label: Q1_ML 0.60-0.65: backtest hit rate only 63.8% (90% CI 56.2%-70.7%, n=116)"
    ],
    "components": {
-    "probability": 0.024283532378083783,
+    "probability": 0.024237980572095197,
     "history": 0.18354799241002917,
     "data_quality": 0.722,
-    "agreement": 0.7982479216836074,
-    "specificity": 0.7970531502448382,
+    "agreement": 0.7980942070237909,
+    "specificity": 0.7969316787622021,
     "injury_certainty": 0.44999999999999996,
-    "interval": 0.7958472943602581
+    "interval": 0.795738525955809
    }
   },
   {
@@ -2095,23 +3285,23 @@
    "away": "Fulham",
    "market": "DNB:home",
    "description": "Draw no bet: Tottenham",
-   "probability": 0.6406267418739418,
+   "probability": 0.6410288515090677,
    "category": "minimum (60-65%)",
    "interval": [
-    0.5418806174182201,
-    0.727238634501388
+    0.5410899955809647,
+    0.7285519653543431
    ],
    "reliability_score": 30.5,
    "data_quality": 0.864,
-   "family_sd": 0.049547763425425245,
+   "family_sd": 0.04987775823415991,
    "n_families": 4,
    "n_eff": 1.08588686416234,
    "model_probs": {
-    "poisson": 0.5791597633649435,
-    "dixon_coles": 0.5802918044122447,
-    "xg": 0.657321791629267,
-    "elo": 0.6066183910390986,
-    "logistic": 0.8394807675379523,
+    "poisson": 0.5791352138849176,
+    "dixon_coles": 0.580327733290923,
+    "xg": 0.6594096528844567,
+    "elo": 0.6058595314766149,
+    "logistic": 0.8394807675376762,
     "random_forest": 0.6226410504097559,
     "xgboost": 0.6624207496643066,
     "lightgbm": 0.708534867799716
@@ -2128,13 +3318,13 @@
     "WARNING \u2013 historical performance does not support this confidence label: DNB 0.60-0.65: backtest hit rate only 66.7% (90% CI 56.4%-75.6%, n=63)"
    ],
    "components": {
-    "probability": 0.10156685468485444,
+    "probability": 0.10257212877266941,
     "history": 0.5,
     "data_quality": 0.864,
-    "agreement": 0.5871019714547896,
-    "specificity": 0.38633051013074055,
+    "agreement": 0.584352014715334,
+    "specificity": 0.38901124103158047,
     "injury_certainty": 0.4,
-    "interval": 0.382139943056107
+    "interval": 0.37512676742207207
    }
   },
   {
@@ -2146,23 +3336,23 @@
    "away": "James Madison Dukes",
    "market": "ML:away",
    "description": "Match winner: James Madison Dukes",
-   "probability": 0.6476251687242249,
+   "probability": 0.6478691789175671,
    "category": "minimum (60-65%)",
    "interval": [
-    0.5109729904332723,
-    0.7544349624268686
+    0.5107788233001312,
+    0.754971651941218
    ],
    "reliability_score": 26.2,
    "data_quality": 0.66,
-   "family_sd": 0.11212336393927581,
+   "family_sd": 0.11245039417803185,
    "n_families": 3,
    "n_eff": 1.1306078147612155,
    "model_probs": {
-    "elo": 0.593106704040769,
-    "efficiency": 0.49222496194843335,
-    "logistic": 0.7430361100242863,
-    "random_forest": 0.7891031623387603,
-    "xgboost": 0.756109893321991
+    "elo": 0.5931241059042458,
+    "efficiency": 0.4920531127154949,
+    "logistic": 0.7423674119149364,
+    "random_forest": 0.7906704808725148,
+    "xgboost": 0.7564174979925156
    },
    "odds": null,
    "implied_probability": null,
@@ -2176,13 +3366,13 @@
     "WARNING \u2013 historical performance does not support this confidence label: ML 0.60-0.65: backtest hit rate only 61.1% (90% CI 57.4%-64.8%, n=471)"
    ],
    "components": {
-    "probability": 0.11906292181056238,
+    "probability": 0.11967294729391786,
     "history": 0.5,
     "data_quality": 0.66,
-    "agreement": 0.06563863383936819,
+    "agreement": 0.0629133818497346,
     "specificity": 1.0,
     "injury_certainty": 0.19999999999999996,
-    "interval": 0.18846009335467895
+    "interval": 0.18602390452971096
    }
   },
   {
@@ -2194,23 +3384,23 @@
    "away": "Idaho Vandals",
    "market": "ML:home",
    "description": "Match winner: Northern Colorado Bears",
-   "probability": 0.6199387198985166,
+   "probability": 0.6211387182613808,
    "category": "minimum (60-65%)",
    "interval": [
-    0.5429083555606943,
-    0.7050811994131331
+    0.5433861046320096,
+    0.7070399418608073
    ],
-   "reliability_score": 25.2,
+   "reliability_score": 25.3,
    "data_quality": 0.66,
-   "family_sd": 0.03692795205867921,
+   "family_sd": 0.035758626030678725,
    "n_families": 3,
    "n_eff": 1.1306078147612155,
    "model_probs": {
-    "elo": 0.622784191516944,
-    "efficiency": 0.637911933362326,
-    "logistic": 0.5286450413288092,
-    "random_forest": 0.510129748845619,
-    "xgboost": 0.5664929747581482
+    "elo": 0.6228025363920272,
+    "efficiency": 0.6380221422046694,
+    "logistic": 0.5300936007687911,
+    "random_forest": 0.5134999198721695,
+    "xgboost": 0.5688503384590149
    },
    "odds": null,
    "implied_probability": null,
@@ -2224,35 +3414,17 @@
     "WARNING \u2013 historical performance does not support this confidence label: ML 0.60-0.65: backtest hit rate only 61.1% (90% CI 57.4%-64.8%, n=471)"
    ],
    "components": {
-    "probability": 0.04984679974629147,
+    "probability": 0.05284679565345202,
     "history": 0.5,
     "data_quality": 0.66,
-    "agreement": 0.6922670661776733,
-    "specificity": 0.3082971651003767,
+    "agreement": 0.7020114497443439,
+    "specificity": 0.30029717601461525,
     "injury_certainty": 0.19999999999999996,
-    "interval": 0.459423853825204
+    "interval": 0.4544872092373411
    }
   }
  ],
  "matches": [
-  {
-   "sport": "football",
-   "league": "EPL",
-   "match_id": "fd-EPL-20261203-Tottenham-Fulham",
-   "start_time": "2026-12-03T20:00:00+00:00",
-   "home": "Tottenham",
-   "away": "Fulham",
-   "expected": {
-    "goals_home": 1.4424851609011131,
-    "goals_away": 1.1138701740334649,
-    "total_goals": 2.556355334934578,
-    "most_likely_score": "1-1",
-    "most_likely_score_prob": 0.129804060372105,
-    "lambda_log_sd": 0.09617152809846653
-   },
-   "data_quality": 0.864,
-   "notes": []
-  },
   {
    "sport": "football",
    "league": "SAUDI",
@@ -2261,12 +3433,12 @@
    "home": "Al Shabab",
    "away": "Al Ettifaq",
    "expected": {
-    "goals_home": 1.7068058131617607,
-    "goals_away": 1.3789495629093884,
-    "total_goals": 3.085755376071149,
+    "goals_home": 1.7068061122300948,
+    "goals_away": 1.3789553944559754,
+    "total_goals": 3.08576150668607,
     "most_likely_score": "1-1",
-    "most_likely_score_prob": 0.11667195672312786,
-    "lambda_log_sd": 0.1006445533863917
+    "most_likely_score_prob": 0.11667141551039543,
+    "lambda_log_sd": 0.10063195055130894
    },
    "data_quality": 0.85,
    "notes": []
@@ -2279,12 +3451,12 @@
    "home": "Al Taawoun",
    "away": "Abha",
    "expected": {
-    "goals_home": 1.5332338773910124,
-    "goals_away": 0.8679888589783512,
-    "total_goals": 2.4012227363693635,
+    "goals_home": 1.5333626569762715,
+    "goals_away": 0.8680128675360407,
+    "total_goals": 2.401375524512312,
     "most_likely_score": "1-1",
-    "most_likely_score_prob": 0.13081111896096256,
-    "lambda_log_sd": 0.15179259275166485
+    "most_likely_score_prob": 0.1308053566306552,
+    "lambda_log_sd": 0.15177347255797846
    },
    "data_quality": 0.85,
    "notes": []
@@ -2297,12 +3469,12 @@
    "home": "Al Hilal",
    "away": "Al Diriyah",
    "expected": {
-    "goals_home": 1.954931077233583,
-    "goals_away": 0.5296741204646411,
-    "total_goals": 2.484605197698224,
+    "goals_home": 1.9550053685533637,
+    "goals_away": 0.5297602252863545,
+    "total_goals": 2.484765593839718,
     "most_likely_score": "2-0",
-    "most_likely_score_prob": 0.15928889635085422,
-    "lambda_log_sd": 0.1836805743390708
+    "most_likely_score_prob": 0.15927545433814044,
+    "lambda_log_sd": 0.1835336119036811
    },
    "data_quality": 0.608,
    "notes": []
@@ -2315,13 +3487,13 @@
    "home": "Miami Heat",
    "away": "Washington Wizards",
    "expected": {
-    "home_pts": 120.38983208832438,
-    "away_pts": 109.35753143744562,
-    "margin": 11.03230065087878,
-    "total": 229.74736352577,
-    "sd_margin": 15.002250161961316,
-    "sd_total": 19.673981603027897,
-    "model_spread_margin": 2.627163045494062,
+    "home_pts": 120.36928560834939,
+    "away_pts": 109.34644974932264,
+    "margin": 11.022835859026749,
+    "total": 229.71573535767203,
+    "sd_margin": 15.003028613931143,
+    "sd_total": 19.663727693160915,
+    "model_spread_margin": 2.644685124522412,
     "line_source": {
      "spread": "model",
      "total": "model"
@@ -2342,13 +3514,13 @@
    "home": "Chicago Bulls",
    "away": "Cleveland Cavaliers",
    "expected": {
-    "home_pts": 116.9819721551203,
-    "away_pts": 118.04845146901448,
-    "margin": -1.066479313894171,
-    "total": 235.03042362413478,
-    "sd_margin": 15.002250161961316,
-    "sd_total": 19.673981603027897,
-    "model_spread_margin": 0.6427326805940904,
+    "home_pts": 116.98328856960424,
+    "away_pts": 118.04975972362058,
+    "margin": -1.0664711540163316,
+    "total": 235.03304829322482,
+    "sd_margin": 15.003028613931143,
+    "sd_total": 19.663727693160915,
+    "model_spread_margin": 0.6427432826692194,
     "line_source": {
      "spread": "model",
      "total": "model"
@@ -2369,13 +3541,13 @@
    "home": "Portland Trail Blazers",
    "away": "Utah Jazz",
    "expected": {
-    "home_pts": 118.37782064647648,
-    "away_pts": 107.01791867824197,
-    "margin": 11.3599019682345,
-    "total": 225.39573932471845,
-    "sd_margin": 15.002250161961316,
-    "sd_total": 19.673981603027897,
-    "model_spread_margin": 1.7596889648513674,
+    "home_pts": 118.37780755182378,
+    "away_pts": 107.01843619858839,
+    "margin": 11.359371353235398,
+    "total": 225.39624375041217,
+    "sd_margin": 15.003028613931143,
+    "sd_total": 19.663727693160915,
+    "model_spread_margin": 1.7607034639710375,
     "line_source": {
      "spread": "model",
      "total": "model"
@@ -2391,189 +3563,27 @@
   {
    "sport": "basketball",
    "league": "NCAAM",
-   "match_id": "espn-401916292",
-   "start_time": "2026-12-03T23:00:00+00:00",
-   "home": "Indiana Hoosiers",
-   "away": "Western Illinois Leathernecks",
-   "expected": {
-    "home_pts": 82.88815076326212,
-    "away_pts": 62.68014800845383,
-    "margin": 20.208002754808298,
-    "total": 145.56829877171594,
-    "sd_margin": 20.385525802407237,
-    "sd_total": 19.065797674627543,
-    "model_spread_margin": 2.4137969964344386,
-    "line_source": {
-     "spread": "model",
-     "total": "model"
-    }
-   },
-   "data_quality": 0.66,
-   "notes": [
-    "turnovers/off. rebounds unavailable for most games: TOV-OREB approximated by 3.0 (league default)",
-    "period structure: estimated from 10394 regulation games",
-    "other lines centred on model projection (no market price)"
-   ]
-  },
-  {
-   "sport": "basketball",
-   "league": "NCAAM",
-   "match_id": "espn-401920696",
-   "start_time": "2026-12-03T23:00:00+00:00",
-   "home": "Vermont Catamounts",
-   "away": "Princeton Tigers",
-   "expected": {
-    "home_pts": 72.92537985930072,
-    "away_pts": 67.30557911154817,
-    "margin": 5.619800747752562,
-    "total": 140.2309589708489,
-    "sd_margin": 20.385525802407237,
-    "sd_total": 19.065797674627543,
-    "model_spread_margin": 2.0121035919613366,
-    "line_source": {
-     "spread": "model",
-     "total": "model"
-    }
-   },
-   "data_quality": 0.66,
-   "notes": [
-    "turnovers/off. rebounds unavailable for most games: TOV-OREB approximated by 3.0 (league default)",
-    "period structure: estimated from 10394 regulation games",
-    "other lines centred on model projection (no market price)"
-   ]
-  },
-  {
-   "sport": "basketball",
-   "league": "NCAAM",
-   "match_id": "espn-401925752",
+   "match_id": "espn-401911204",
    "start_time": "2026-12-04T00:00:00+00:00",
-   "home": "Central Connecticut Blue Devils",
-   "away": "Mitchell Mariners",
+   "home": "Fordham Rams",
+   "away": "St. Francis (IL) Fighting Saints",
    "expected": {
-    "home_pts": 80.99056672448847,
-    "away_pts": 67.859230830977,
-    "margin": 13.131335893511487,
-    "total": 148.84979755546547,
-    "sd_margin": 20.385525802407237,
-    "sd_total": 19.065797674627543,
-    "model_spread_margin": 8.759386395883867,
+    "home_pts": 86.52421706740009,
+    "away_pts": 64.01949425765898,
+    "margin": 22.50472280974112,
+    "total": 150.54371132505906,
+    "sd_margin": 20.38006267296151,
+    "sd_total": 19.0676554994009,
+    "model_spread_margin": 10.480362820803512,
     "line_source": {
      "spread": "model",
      "total": "model"
     }
    },
-   "data_quality": 0.372,
+   "data_quality": 0.384,
    "notes": [
     "turnovers/off. rebounds unavailable for most games: TOV-OREB approximated by 3.0 (league default)",
-    "period structure: estimated from 10394 regulation games",
-    "other lines centred on model projection (no market price)"
-   ]
-  },
-  {
-   "sport": "basketball",
-   "league": "NCAAM",
-   "match_id": "espn-401922225",
-   "start_time": "2026-12-04T00:00:00+00:00",
-   "home": "North Florida Ospreys",
-   "away": "South Dakota Coyotes",
-   "expected": {
-    "home_pts": 80.78304969590974,
-    "away_pts": 77.59824773304572,
-    "margin": 3.184801962864018,
-    "total": 158.38129742895546,
-    "sd_margin": 20.385525802407237,
-    "sd_total": 19.065797674627543,
-    "model_spread_margin": 2.992368067855539,
-    "line_source": {
-     "spread": "model",
-     "total": "model"
-    }
-   },
-   "data_quality": 0.66,
-   "notes": [
-    "turnovers/off. rebounds unavailable for most games: TOV-OREB approximated by 3.0 (league default)",
-    "period structure: estimated from 10394 regulation games",
-    "other lines centred on model projection (no market price)"
-   ]
-  },
-  {
-   "sport": "basketball",
-   "league": "NCAAM",
-   "match_id": "espn-401922056",
-   "start_time": "2026-12-04T00:00:00+00:00",
-   "home": "Radford Highlanders",
-   "away": "Virginia Lynchburg Dragons",
-   "expected": {
-    "home_pts": 106.7729182868582,
-    "away_pts": 61.708669635830105,
-    "margin": 45.06424865102809,
-    "total": 168.4815879226883,
-    "sd_margin": 20.385525802407237,
-    "sd_total": 19.065797674627543,
-    "model_spread_margin": 14.83652595033375,
-    "line_source": {
-     "spread": "model",
-     "total": "model"
-    }
-   },
-   "data_quality": 0.636,
-   "notes": [
-    "turnovers/off. rebounds unavailable for most games: TOV-OREB approximated by 3.0 (league default)",
-    "period structure: estimated from 10394 regulation games",
-    "other lines centred on model projection (no market price)"
-   ]
-  },
-  {
-   "sport": "basketball",
-   "league": "NCAAM",
-   "match_id": "espn-401921143",
-   "start_time": "2026-12-04T00:00:00+00:00",
-   "home": "Elon Phoenix",
-   "away": "James Madison Dukes",
-   "expected": {
-    "home_pts": 73.48664357149241,
-    "away_pts": 78.76473427659519,
-    "margin": -5.278090705102771,
-    "total": 152.2513778480876,
-    "sd_margin": 20.385525802407237,
-    "sd_total": 19.065797674627543,
-    "model_spread_margin": 4.069350237079406,
-    "line_source": {
-     "spread": "model",
-     "total": "model"
-    }
-   },
-   "data_quality": 0.66,
-   "notes": [
-    "turnovers/off. rebounds unavailable for most games: TOV-OREB approximated by 3.0 (league default)",
-    "period structure: estimated from 10394 regulation games",
-    "other lines centred on model projection (no market price)"
-   ]
-  },
-  {
-   "sport": "basketball",
-   "league": "NCAAM",
-   "match_id": "espn-401920203",
-   "start_time": "2026-12-04T00:00:00+00:00",
-   "home": "VCU Rams",
-   "away": "Coppin State Eagles",
-   "expected": {
-    "home_pts": 79.28828589079913,
-    "away_pts": 61.98062350562637,
-    "margin": 17.307662385172762,
-    "total": 141.2689093964255,
-    "sd_margin": 20.385525802407237,
-    "sd_total": 19.065797674627543,
-    "model_spread_margin": 4.904153457727312,
-    "line_source": {
-     "spread": "model",
-     "total": "model"
-    }
-   },
-   "data_quality": 0.66,
-   "notes": [
-    "turnovers/off. rebounds unavailable for most games: TOV-OREB approximated by 3.0 (league default)",
-    "period structure: estimated from 10394 regulation games",
+    "period structure: estimated from 10395 regulation games",
     "other lines centred on model projection (no market price)"
    ]
   },
@@ -2585,13 +3595,13 @@
    "home": "Le Moyne Dolphins",
    "away": "Binghamton Bearcats",
    "expected": {
-    "home_pts": 74.96003226474862,
-    "away_pts": 68.51787441752883,
-    "margin": 6.442157847219798,
-    "total": 143.47790668227745,
-    "sd_margin": 20.385525802407237,
-    "sd_total": 19.065797674627543,
-    "model_spread_margin": 1.954819395678444,
+    "home_pts": 74.91402840999092,
+    "away_pts": 68.4821127454905,
+    "margin": 6.4319156645004245,
+    "total": 143.39614115548142,
+    "sd_margin": 20.38006267296151,
+    "sd_total": 19.0676554994009,
+    "model_spread_margin": 1.9780043904706068,
     "line_source": {
      "spread": "model",
      "total": "model"
@@ -2600,34 +3610,655 @@
    "data_quality": 0.66,
    "notes": [
     "turnovers/off. rebounds unavailable for most games: TOV-OREB approximated by 3.0 (league default)",
-    "period structure: estimated from 10394 regulation games",
+    "period structure: estimated from 10395 regulation games",
     "other lines centred on model projection (no market price)"
    ]
   },
   {
    "sport": "basketball",
    "league": "NCAAM",
-   "match_id": "espn-401911204",
-   "start_time": "2026-12-04T00:00:00+00:00",
-   "home": "Fordham Rams",
-   "away": "St. Francis (IL) Fighting Saints",
+   "match_id": "espn-401911526",
+   "start_time": "2026-12-04T01:00:00+00:00",
+   "home": "North Dakota State Bison",
+   "away": "UC Davis Aggies",
    "expected": {
-    "home_pts": 86.43969445835059,
-    "away_pts": 64.21038296995009,
-    "margin": 22.22931148840049,
-    "total": 150.65007742830068,
-    "sd_margin": 20.385525802407237,
-    "sd_total": 19.065797674627543,
-    "model_spread_margin": 10.02927067664719,
+    "home_pts": 76.33184361680864,
+    "away_pts": 70.45328932193411,
+    "margin": 5.878554294874519,
+    "total": 146.78513293874275,
+    "sd_margin": 20.38006267296151,
+    "sd_total": 19.0676554994009,
+    "model_spread_margin": 2.3183881684306886,
+    "line_source": {
+     "spread": "bookmaker",
+     "total": "bookmaker"
+    }
+   },
+   "data_quality": 0.66,
+   "notes": [
+    "turnovers/off. rebounds unavailable for most games: TOV-OREB approximated by 3.0 (league default)",
+    "period structure: estimated from 10395 regulation games",
+    "spread from bookmaker line; total from bookmaker line"
+   ]
+  },
+  {
+   "sport": "basketball",
+   "league": "NCAAM",
+   "match_id": "espn-401913416",
+   "start_time": "2026-12-04T03:00:00+00:00",
+   "home": "Portland State Vikings",
+   "away": "Eastern Washington Eagles",
+   "expected": {
+    "home_pts": 84.6133037363034,
+    "away_pts": 71.11691322883986,
+    "margin": 13.49639050746353,
+    "total": 155.73021696514326,
+    "sd_margin": 20.38006267296151,
+    "sd_total": 19.0676554994009,
+    "model_spread_margin": 1.7968897809267006,
+    "line_source": {
+     "spread": "bookmaker",
+     "total": "bookmaker"
+    }
+   },
+   "data_quality": 0.66,
+   "notes": [
+    "turnovers/off. rebounds unavailable for most games: TOV-OREB approximated by 3.0 (league default)",
+    "period structure: estimated from 10395 regulation games",
+    "spread from bookmaker line; total from bookmaker line"
+   ]
+  },
+  {
+   "sport": "basketball",
+   "league": "NCAAM",
+   "match_id": "espn-401913417",
+   "start_time": "2026-12-04T01:00:00+00:00",
+   "home": "Northern Colorado Bears",
+   "away": "Idaho Vandals",
+   "expected": {
+    "home_pts": 77.60843739824139,
+    "away_pts": 74.44439581880724,
+    "margin": 3.164041579434169,
+    "total": 152.05283321704863,
+    "sd_margin": 20.38006267296151,
+    "sd_total": 19.0676554994009,
+    "model_spread_margin": 2.7112493297030755,
+    "line_source": {
+     "spread": "bookmaker",
+     "total": "bookmaker"
+    }
+   },
+   "data_quality": 0.66,
+   "notes": [
+    "turnovers/off. rebounds unavailable for most games: TOV-OREB approximated by 3.0 (league default)",
+    "period structure: estimated from 10395 regulation games",
+    "spread from bookmaker line; total from bookmaker line"
+   ]
+  },
+  {
+   "sport": "basketball",
+   "league": "NCAAM",
+   "match_id": "espn-401913418",
+   "start_time": "2026-12-04T01:30:00+00:00",
+   "home": "Southern Utah Thunderbirds",
+   "away": "Idaho State Bengals",
+   "expected": {
+    "home_pts": 82.7980837806903,
+    "away_pts": 75.76852335935986,
+    "margin": 7.029560421330443,
+    "total": 158.56660714005017,
+    "sd_margin": 20.38006267296151,
+    "sd_total": 19.0676554994009,
+    "model_spread_margin": 1.6517744313416012,
+    "line_source": {
+     "spread": "bookmaker",
+     "total": "bookmaker"
+    }
+   },
+   "data_quality": 0.66,
+   "notes": [
+    "turnovers/off. rebounds unavailable for most games: TOV-OREB approximated by 3.0 (league default)",
+    "period structure: estimated from 10395 regulation games",
+    "spread from bookmaker line; total from bookmaker line"
+   ]
+  },
+  {
+   "sport": "basketball",
+   "league": "NCAAM",
+   "match_id": "espn-401913419",
+   "start_time": "2026-12-04T01:00:00+00:00",
+   "home": "Northern Arizona Lumberjacks",
+   "away": "Montana Grizzlies",
+   "expected": {
+    "home_pts": 72.39564852243713,
+    "away_pts": 71.8453933034658,
+    "margin": 0.5502552189713418,
+    "total": 144.24104182590293,
+    "sd_margin": 20.38006267296151,
+    "sd_total": 19.0676554994009,
+    "model_spread_margin": 2.0748626968114174,
+    "line_source": {
+     "spread": "bookmaker",
+     "total": "bookmaker"
+    }
+   },
+   "data_quality": 0.66,
+   "notes": [
+    "turnovers/off. rebounds unavailable for most games: TOV-OREB approximated by 3.0 (league default)",
+    "period structure: estimated from 10395 regulation games",
+    "spread from bookmaker line; total from bookmaker line"
+   ]
+  },
+  {
+   "sport": "basketball",
+   "league": "NCAAM",
+   "match_id": "espn-401913420",
+   "start_time": "2026-12-04T02:00:00+00:00",
+   "home": "Utah Tech Trailblazers",
+   "away": "Weber State Wildcats",
+   "expected": {
+    "home_pts": 86.86902431148536,
+    "away_pts": 76.52798587241591,
+    "margin": 10.341038439069443,
+    "total": 163.39701018390127,
+    "sd_margin": 20.38006267296151,
+    "sd_total": 19.0676554994009,
+    "model_spread_margin": 2.948740775255807,
+    "line_source": {
+     "spread": "bookmaker",
+     "total": "bookmaker"
+    }
+   },
+   "data_quality": 0.66,
+   "notes": [
+    "turnovers/off. rebounds unavailable for most games: TOV-OREB approximated by 3.0 (league default)",
+    "period structure: estimated from 10395 regulation games",
+    "spread from bookmaker line; total from bookmaker line"
+   ]
+  },
+  {
+   "sport": "basketball",
+   "league": "NCAAM",
+   "match_id": "espn-401916292",
+   "start_time": "2026-12-03T23:00:00+00:00",
+   "home": "Indiana Hoosiers",
+   "away": "Western Illinois Leathernecks",
+   "expected": {
+    "home_pts": 82.94749892498996,
+    "away_pts": 62.56363031074176,
+    "margin": 20.3838686142482,
+    "total": 145.51112923573172,
+    "sd_margin": 20.38006267296151,
+    "sd_total": 19.0676554994009,
+    "model_spread_margin": 2.4457398386793434,
+    "line_source": {
+     "spread": "bookmaker",
+     "total": "bookmaker"
+    }
+   },
+   "data_quality": 0.66,
+   "notes": [
+    "turnovers/off. rebounds unavailable for most games: TOV-OREB approximated by 3.0 (league default)",
+    "period structure: estimated from 10395 regulation games",
+    "spread from bookmaker line; total from bookmaker line"
+   ]
+  },
+  {
+   "sport": "basketball",
+   "league": "NCAAM",
+   "match_id": "espn-401917374",
+   "start_time": "2026-12-04T03:00:00+00:00",
+   "home": "Cal State Fullerton Titans",
+   "away": "Sacramento State Hornets",
+   "expected": {
+    "home_pts": 90.01697841957102,
+    "away_pts": 75.87144677450695,
+    "margin": 14.145531645064077,
+    "total": 165.88842519407797,
+    "sd_margin": 20.38006267296151,
+    "sd_total": 19.0676554994009,
+    "model_spread_margin": 1.700594870122563,
+    "line_source": {
+     "spread": "bookmaker",
+     "total": "bookmaker"
+    }
+   },
+   "data_quality": 0.66,
+   "notes": [
+    "turnovers/off. rebounds unavailable for most games: TOV-OREB approximated by 3.0 (league default)",
+    "period structure: estimated from 10395 regulation games",
+    "spread from bookmaker line; total from bookmaker line"
+   ]
+  },
+  {
+   "sport": "basketball",
+   "league": "NCAAM",
+   "match_id": "espn-401917375",
+   "start_time": "2026-12-04T03:00:00+00:00",
+   "home": "Long Beach State Beach",
+   "away": "Utah Valley Wolverines",
+   "expected": {
+    "home_pts": 74.09935200620903,
+    "away_pts": 76.79290731614579,
+    "margin": -2.693555309936756,
+    "total": 150.89225932235482,
+    "sd_margin": 20.38006267296151,
+    "sd_total": 19.0676554994009,
+    "model_spread_margin": 3.024936300348125,
+    "line_source": {
+     "spread": "bookmaker",
+     "total": "bookmaker"
+    }
+   },
+   "data_quality": 0.66,
+   "notes": [
+    "turnovers/off. rebounds unavailable for most games: TOV-OREB approximated by 3.0 (league default)",
+    "period structure: estimated from 10395 regulation games",
+    "spread from bookmaker line; total from bookmaker line"
+   ]
+  },
+  {
+   "sport": "basketball",
+   "league": "NCAAM",
+   "match_id": "espn-401917376",
+   "start_time": "2026-12-04T03:00:00+00:00",
+   "home": "UC Irvine Anteaters",
+   "away": "UC Riverside Highlanders",
+   "expected": {
+    "home_pts": 79.27772276125225,
+    "away_pts": 69.6313586733337,
+    "margin": 9.64636408791856,
+    "total": 148.90908143458594,
+    "sd_margin": 20.38006267296151,
+    "sd_total": 19.0676554994009,
+    "model_spread_margin": 3.9828709269611946,
+    "line_source": {
+     "spread": "bookmaker",
+     "total": "bookmaker"
+    }
+   },
+   "data_quality": 0.66,
+   "notes": [
+    "turnovers/off. rebounds unavailable for most games: TOV-OREB approximated by 3.0 (league default)",
+    "period structure: estimated from 10395 regulation games",
+    "spread from bookmaker line; total from bookmaker line"
+   ]
+  },
+  {
+   "sport": "basketball",
+   "league": "NCAAM",
+   "match_id": "espn-401917377",
+   "start_time": "2026-12-04T03:30:00+00:00",
+   "home": "UC San Diego Tritons",
+   "away": "California Baptist Lancers",
+   "expected": {
+    "home_pts": 81.38006719581671,
+    "away_pts": 71.03440717169704,
+    "margin": 10.34566002411967,
+    "total": 152.41447436751375,
+    "sd_margin": 20.38006267296151,
+    "sd_total": 19.0676554994009,
+    "model_spread_margin": 1.1074019952584992,
+    "line_source": {
+     "spread": "bookmaker",
+     "total": "bookmaker"
+    }
+   },
+   "data_quality": 0.66,
+   "notes": [
+    "turnovers/off. rebounds unavailable for most games: TOV-OREB approximated by 3.0 (league default)",
+    "period structure: estimated from 10395 regulation games",
+    "spread from bookmaker line; total from bookmaker line"
+   ]
+  },
+  {
+   "sport": "basketball",
+   "league": "NCAAM",
+   "match_id": "espn-401917378",
+   "start_time": "2026-12-04T02:30:00+00:00",
+   "home": "Cal State Bakersfield Roadrunners",
+   "away": "UC Santa Barbara Gauchos",
+   "expected": {
+    "home_pts": 73.3119716703676,
+    "away_pts": 77.53603972395041,
+    "margin": -4.224068053582818,
+    "total": 150.848011394318,
+    "sd_margin": 20.38006267296151,
+    "sd_total": 19.0676554994009,
+    "model_spread_margin": 2.3681886333401945,
+    "line_source": {
+     "spread": "bookmaker",
+     "total": "bookmaker"
+    }
+   },
+   "data_quality": 0.66,
+   "notes": [
+    "turnovers/off. rebounds unavailable for most games: TOV-OREB approximated by 3.0 (league default)",
+    "period structure: estimated from 10395 regulation games",
+    "spread from bookmaker line; total from bookmaker line"
+   ]
+  },
+  {
+   "sport": "basketball",
+   "league": "NCAAM",
+   "match_id": "espn-401917379",
+   "start_time": "2026-12-04T03:00:00+00:00",
+   "home": "Cal State Northridge Matadors",
+   "away": "Cal Poly Mustangs",
+   "expected": {
+    "home_pts": 88.12048634501312,
+    "away_pts": 79.40703055502794,
+    "margin": 8.713455789985186,
+    "total": 167.52751690004106,
+    "sd_margin": 20.38006267296151,
+    "sd_total": 19.0676554994009,
+    "model_spread_margin": 1.9139878960207308,
+    "line_source": {
+     "spread": "bookmaker",
+     "total": "bookmaker"
+    }
+   },
+   "data_quality": 0.66,
+   "notes": [
+    "turnovers/off. rebounds unavailable for most games: TOV-OREB approximated by 3.0 (league default)",
+    "period structure: estimated from 10395 regulation games",
+    "spread from bookmaker line; total from bookmaker line"
+   ]
+  },
+  {
+   "sport": "basketball",
+   "league": "NCAAM",
+   "match_id": "espn-401919206",
+   "start_time": "2026-12-04T00:30:00+00:00",
+   "home": "Green Bay Phoenix",
+   "away": "Northern Illinois Huskies",
+   "expected": {
+    "home_pts": 75.81498684026614,
+    "away_pts": 69.68746673238685,
+    "margin": 6.127520107879284,
+    "total": 145.502453572653,
+    "sd_margin": 20.38006267296151,
+    "sd_total": 19.0676554994009,
+    "model_spread_margin": 1.805480067379859,
+    "line_source": {
+     "spread": "bookmaker",
+     "total": "bookmaker"
+    }
+   },
+   "data_quality": 0.66,
+   "notes": [
+    "turnovers/off. rebounds unavailable for most games: TOV-OREB approximated by 3.0 (league default)",
+    "period structure: estimated from 10395 regulation games",
+    "spread from bookmaker line; total from bookmaker line"
+   ]
+  },
+  {
+   "sport": "basketball",
+   "league": "NCAAM",
+   "match_id": "espn-401919207",
+   "start_time": "2026-12-04T01:00:00+00:00",
+   "home": "Milwaukee Panthers",
+   "away": "Wright State Raiders",
+   "expected": {
+    "home_pts": 73.51396201789987,
+    "away_pts": 78.51088849992334,
+    "margin": -4.99692648202347,
+    "total": 152.0248505178232,
+    "sd_margin": 20.38006267296151,
+    "sd_total": 19.0676554994009,
+    "model_spread_margin": 2.63575838475264,
+    "line_source": {
+     "spread": "bookmaker",
+     "total": "bookmaker"
+    }
+   },
+   "data_quality": 0.66,
+   "notes": [
+    "turnovers/off. rebounds unavailable for most games: TOV-OREB approximated by 3.0 (league default)",
+    "period structure: estimated from 10395 regulation games",
+    "spread from bookmaker line; total from bookmaker line"
+   ]
+  },
+  {
+   "sport": "basketball",
+   "league": "NCAAM",
+   "match_id": "espn-401920203",
+   "start_time": "2026-12-04T00:00:00+00:00",
+   "home": "VCU Rams",
+   "away": "Coppin State Eagles",
+   "expected": {
+    "home_pts": 79.163649673438,
+    "away_pts": 62.032578322117736,
+    "margin": 17.13107135132027,
+    "total": 141.19622799555574,
+    "sd_margin": 20.38006267296151,
+    "sd_total": 19.0676554994009,
+    "model_spread_margin": 4.919253986164186,
     "line_source": {
      "spread": "model",
      "total": "model"
     }
    },
-   "data_quality": 0.384,
+   "data_quality": 0.66,
    "notes": [
     "turnovers/off. rebounds unavailable for most games: TOV-OREB approximated by 3.0 (league default)",
-    "period structure: estimated from 10394 regulation games",
+    "period structure: estimated from 10395 regulation games",
+    "other lines centred on model projection (no market price)"
+   ]
+  },
+  {
+   "sport": "basketball",
+   "league": "NCAAM",
+   "match_id": "espn-401920696",
+   "start_time": "2026-12-03T23:00:00+00:00",
+   "home": "Vermont Catamounts",
+   "away": "Princeton Tigers",
+   "expected": {
+    "home_pts": 72.91720966247313,
+    "away_pts": 67.3146015636862,
+    "margin": 5.602608098786944,
+    "total": 140.23181122615932,
+    "sd_margin": 20.38006267296151,
+    "sd_total": 19.0676554994009,
+    "model_spread_margin": 2.0581867943148024,
+    "line_source": {
+     "spread": "model",
+     "total": "model"
+    }
+   },
+   "data_quality": 0.66,
+   "notes": [
+    "turnovers/off. rebounds unavailable for most games: TOV-OREB approximated by 3.0 (league default)",
+    "period structure: estimated from 10395 regulation games",
+    "other lines centred on model projection (no market price)"
+   ]
+  },
+  {
+   "sport": "basketball",
+   "league": "NCAAM",
+   "match_id": "espn-401920850",
+   "start_time": "2026-12-04T01:00:00+00:00",
+   "home": "St. Thomas Tommies",
+   "away": "North Central (MN) Rams",
+   "expected": {
+    "home_pts": 89.94871204220827,
+    "away_pts": 68.6501626067842,
+    "margin": 21.298549435424068,
+    "total": 158.59887464899248,
+    "sd_margin": 20.38006267296151,
+    "sd_total": 19.0676554994009,
+    "model_spread_margin": 10.367331616665334,
+    "line_source": {
+     "spread": "model",
+     "total": "model"
+    }
+   },
+   "data_quality": 0.372,
+   "notes": [
+    "turnovers/off. rebounds unavailable for most games: TOV-OREB approximated by 3.0 (league default)",
+    "period structure: estimated from 10395 regulation games",
+    "other lines centred on model projection (no market price)"
+   ]
+  },
+  {
+   "sport": "basketball",
+   "league": "NCAAM",
+   "match_id": "espn-401920955",
+   "start_time": "2026-12-04T01:00:00+00:00",
+   "home": "Southern Illinois Salukis",
+   "away": "Washington State Cougars",
+   "expected": {
+    "home_pts": 78.74612000153525,
+    "away_pts": 72.96908943209243,
+    "margin": 5.777030569442819,
+    "total": 151.71520943362768,
+    "sd_margin": 20.38006267296151,
+    "sd_total": 19.0676554994009,
+    "model_spread_margin": 1.2468240277956797,
+    "line_source": {
+     "spread": "bookmaker",
+     "total": "bookmaker"
+    }
+   },
+   "data_quality": 0.66,
+   "notes": [
+    "turnovers/off. rebounds unavailable for most games: TOV-OREB approximated by 3.0 (league default)",
+    "period structure: estimated from 10395 regulation games",
+    "spread from bookmaker line; total from bookmaker line"
+   ]
+  },
+  {
+   "sport": "basketball",
+   "league": "NCAAM",
+   "match_id": "espn-401921143",
+   "start_time": "2026-12-04T00:00:00+00:00",
+   "home": "Elon Phoenix",
+   "away": "James Madison Dukes",
+   "expected": {
+    "home_pts": 73.38617357013351,
+    "away_pts": 78.67166001052581,
+    "margin": -5.285486440392303,
+    "total": 152.05783358065932,
+    "sd_margin": 20.38006267296151,
+    "sd_total": 19.0676554994009,
+    "model_spread_margin": 4.081433106530542,
+    "line_source": {
+     "spread": "bookmaker",
+     "total": "bookmaker"
+    }
+   },
+   "data_quality": 0.66,
+   "notes": [
+    "turnovers/off. rebounds unavailable for most games: TOV-OREB approximated by 3.0 (league default)",
+    "period structure: estimated from 10395 regulation games",
+    "spread from bookmaker line; total from bookmaker line"
+   ]
+  },
+  {
+   "sport": "basketball",
+   "league": "NCAAM",
+   "match_id": "espn-401922056",
+   "start_time": "2026-12-04T00:00:00+00:00",
+   "home": "Radford Highlanders",
+   "away": "Virginia Lynchburg Dragons",
+   "expected": {
+    "home_pts": 106.60128986532456,
+    "away_pts": 61.74632787377255,
+    "margin": 44.854961991552,
+    "total": 168.3476177390971,
+    "sd_margin": 20.38006267296151,
+    "sd_total": 19.0676554994009,
+    "model_spread_margin": 14.57893075721169,
+    "line_source": {
+     "spread": "model",
+     "total": "model"
+    }
+   },
+   "data_quality": 0.636,
+   "notes": [
+    "turnovers/off. rebounds unavailable for most games: TOV-OREB approximated by 3.0 (league default)",
+    "period structure: estimated from 10395 regulation games",
+    "other lines centred on model projection (no market price)"
+   ]
+  },
+  {
+   "sport": "basketball",
+   "league": "NCAAM",
+   "match_id": "espn-401922225",
+   "start_time": "2026-12-04T00:00:00+00:00",
+   "home": "North Florida Ospreys",
+   "away": "South Dakota Coyotes",
+   "expected": {
+    "home_pts": 80.80592823896136,
+    "away_pts": 77.64684754070858,
+    "margin": 3.159080698252766,
+    "total": 158.45277577966993,
+    "sd_margin": 20.38006267296151,
+    "sd_total": 19.0676554994009,
+    "model_spread_margin": 2.997229287980374,
+    "line_source": {
+     "spread": "model",
+     "total": "model"
+    }
+   },
+   "data_quality": 0.66,
+   "notes": [
+    "turnovers/off. rebounds unavailable for most games: TOV-OREB approximated by 3.0 (league default)",
+    "period structure: estimated from 10395 regulation games",
+    "other lines centred on model projection (no market price)"
+   ]
+  },
+  {
+   "sport": "basketball",
+   "league": "NCAAM",
+   "match_id": "espn-401925068",
+   "start_time": "2026-12-04T01:00:00+00:00",
+   "home": "Nicholls Colonels",
+   "away": "UT Rio Grande Valley Vaqueros",
+   "expected": {
+    "home_pts": 69.94604295680038,
+    "away_pts": 72.20017185622739,
+    "margin": -2.2541288994270157,
+    "total": 142.14621481302777,
+    "sd_margin": 20.38006267296151,
+    "sd_total": 19.0676554994009,
+    "model_spread_margin": 3.292377128659402,
+    "line_source": {
+     "spread": "model",
+     "total": "model"
+    }
+   },
+   "data_quality": 0.66,
+   "notes": [
+    "turnovers/off. rebounds unavailable for most games: TOV-OREB approximated by 3.0 (league default)",
+    "period structure: estimated from 10395 regulation games",
+    "other lines centred on model projection (no market price)"
+   ]
+  },
+  {
+   "sport": "basketball",
+   "league": "NCAAM",
+   "match_id": "espn-401925752",
+   "start_time": "2026-12-04T00:00:00+00:00",
+   "home": "Central Connecticut Blue Devils",
+   "away": "Mitchell Mariners",
+   "expected": {
+    "home_pts": 81.32674042386375,
+    "away_pts": 67.59690179769566,
+    "margin": 13.729838626168078,
+    "total": 148.92364222155942,
+    "sd_margin": 20.38006267296151,
+    "sd_total": 19.0676554994009,
+    "model_spread_margin": 9.93813120724455,
+    "line_source": {
+     "spread": "model",
+     "total": "model"
+    }
+   },
+   "data_quality": 0.372,
+   "notes": [
+    "turnovers/off. rebounds unavailable for most games: TOV-OREB approximated by 3.0 (league default)",
+    "period structure: estimated from 10395 regulation games",
     "other lines centred on model projection (no market price)"
    ]
   },
@@ -2642,7 +4273,7 @@
    "data_quality": 0.11,
    "notes": [
     "turnovers/off. rebounds unavailable for most games: TOV-OREB approximated by 3.0 (league default)",
-    "period structure: estimated from 10394 regulation games",
+    "period structure: estimated from 10395 regulation games",
     "elo: no Elo rating for Mission Patriots",
     "efficiency: no efficiency data for Mission Patriots",
     "logistic: missing features or not trained",
@@ -2653,18 +4284,18 @@
   {
    "sport": "basketball",
    "league": "NCAAM",
-   "match_id": "espn-401919206",
-   "start_time": "2026-12-04T00:30:00+00:00",
-   "home": "Green Bay Phoenix",
-   "away": "Northern Illinois Huskies",
+   "match_id": "espn-401928391",
+   "start_time": "2026-12-04T01:00:00+00:00",
+   "home": "Howard Bison",
+   "away": "Grambling Tigers",
    "expected": {
-    "home_pts": 75.82717719150077,
-    "away_pts": 69.69574804592065,
-    "margin": 6.131429145580123,
-    "total": 145.52292523742142,
-    "sd_margin": 20.385525802407237,
-    "sd_total": 19.065797674627543,
-    "model_spread_margin": 1.8003576625172448,
+    "home_pts": 80.67186586514542,
+    "away_pts": 71.20477114697427,
+    "margin": 9.467094718171143,
+    "total": 151.8766370121197,
+    "sd_margin": 20.38006267296151,
+    "sd_total": 19.0676554994009,
+    "model_spread_margin": 2.8047511865133234,
     "line_source": {
      "spread": "model",
      "total": "model"
@@ -2673,7 +4304,7 @@
    "data_quality": 0.66,
    "notes": [
     "turnovers/off. rebounds unavailable for most games: TOV-OREB approximated by 3.0 (league default)",
-    "period structure: estimated from 10394 regulation games",
+    "period structure: estimated from 10395 regulation games",
     "other lines centred on model projection (no market price)"
    ]
   },
@@ -2685,483 +4316,42 @@
    "home": "Arkansas State Red Wolves",
    "away": "Missouri State Bears",
    "expected": {
-    "home_pts": 87.24896363435349,
-    "away_pts": 76.08681011012177,
-    "margin": 11.162153524231702,
-    "total": 163.33577374447526,
-    "sd_margin": 20.385525802407237,
-    "sd_total": 19.065797674627543,
-    "model_spread_margin": 3.632533953789257,
+    "home_pts": 87.19980892480692,
+    "away_pts": 76.0928314786542,
+    "margin": 11.106977446152703,
+    "total": 163.29264040346112,
+    "sd_margin": 20.38006267296151,
+    "sd_total": 19.0676554994009,
+    "model_spread_margin": 3.612282757660091,
     "line_source": {
-     "spread": "model",
-     "total": "model"
+     "spread": "bookmaker",
+     "total": "bookmaker"
     }
    },
    "data_quality": 0.66,
    "notes": [
     "turnovers/off. rebounds unavailable for most games: TOV-OREB approximated by 3.0 (league default)",
-    "period structure: estimated from 10394 regulation games",
-    "other lines centred on model projection (no market price)"
+    "period structure: estimated from 10395 regulation games",
+    "spread from bookmaker line; total from bookmaker line"
    ]
   },
   {
-   "sport": "basketball",
-   "league": "NCAAM",
-   "match_id": "espn-401928391",
-   "start_time": "2026-12-04T01:00:00+00:00",
-   "home": "Howard Bison",
-   "away": "Grambling Tigers",
+   "sport": "football",
+   "league": "EPL",
+   "match_id": "fd-EPL-20261203-Tottenham-Fulham",
+   "start_time": "2026-12-03T20:00:00+00:00",
+   "home": "Tottenham",
+   "away": "Fulham",
    "expected": {
-    "home_pts": 80.74037017121923,
-    "away_pts": 71.20277333354086,
-    "margin": 9.537596837678374,
-    "total": 151.9431435047601,
-    "sd_margin": 20.385525802407237,
-    "sd_total": 19.065797674627543,
-    "model_spread_margin": 2.769664137784867,
-    "line_source": {
-     "spread": "model",
-     "total": "model"
-    }
+    "goals_home": 1.4408341696842926,
+    "goals_away": 1.1113300452189427,
+    "total_goals": 2.552164214903235,
+    "most_likely_score": "1-1",
+    "most_likely_score_prob": 0.12994995161232667,
+    "lambda_log_sd": 0.0973618974507647
    },
-   "data_quality": 0.66,
-   "notes": [
-    "turnovers/off. rebounds unavailable for most games: TOV-OREB approximated by 3.0 (league default)",
-    "period structure: estimated from 10394 regulation games",
-    "other lines centred on model projection (no market price)"
-   ]
-  },
-  {
-   "sport": "basketball",
-   "league": "NCAAM",
-   "match_id": "espn-401925068",
-   "start_time": "2026-12-04T01:00:00+00:00",
-   "home": "Nicholls Colonels",
-   "away": "UT Rio Grande Valley Vaqueros",
-   "expected": {
-    "home_pts": 70.00520917248737,
-    "away_pts": 72.17560464675994,
-    "margin": -2.170395474272573,
-    "total": 142.1808138192473,
-    "sd_margin": 20.385525802407237,
-    "sd_total": 19.065797674627543,
-    "model_spread_margin": 3.2305815678152188,
-    "line_source": {
-     "spread": "model",
-     "total": "model"
-    }
-   },
-   "data_quality": 0.66,
-   "notes": [
-    "turnovers/off. rebounds unavailable for most games: TOV-OREB approximated by 3.0 (league default)",
-    "period structure: estimated from 10394 regulation games",
-    "other lines centred on model projection (no market price)"
-   ]
-  },
-  {
-   "sport": "basketball",
-   "league": "NCAAM",
-   "match_id": "espn-401920955",
-   "start_time": "2026-12-04T01:00:00+00:00",
-   "home": "Southern Illinois Salukis",
-   "away": "Washington State Cougars",
-   "expected": {
-    "home_pts": 78.79388755868207,
-    "away_pts": 72.97467787161203,
-    "margin": 5.81920968707005,
-    "total": 151.7685654302941,
-    "sd_margin": 20.385525802407237,
-    "sd_total": 19.065797674627543,
-    "model_spread_margin": 1.1803358438669844,
-    "line_source": {
-     "spread": "model",
-     "total": "model"
-    }
-   },
-   "data_quality": 0.66,
-   "notes": [
-    "turnovers/off. rebounds unavailable for most games: TOV-OREB approximated by 3.0 (league default)",
-    "period structure: estimated from 10394 regulation games",
-    "other lines centred on model projection (no market price)"
-   ]
-  },
-  {
-   "sport": "basketball",
-   "league": "NCAAM",
-   "match_id": "espn-401920850",
-   "start_time": "2026-12-04T01:00:00+00:00",
-   "home": "St. Thomas Tommies",
-   "away": "North Central (MN) Rams",
-   "expected": {
-    "home_pts": 89.85989960519781,
-    "away_pts": 68.74099551834242,
-    "margin": 21.1189040868554,
-    "total": 158.60089512354023,
-    "sd_margin": 20.385525802407237,
-    "sd_total": 19.065797674627543,
-    "model_spread_margin": 9.697043847248603,
-    "line_source": {
-     "spread": "model",
-     "total": "model"
-    }
-   },
-   "data_quality": 0.372,
-   "notes": [
-    "turnovers/off. rebounds unavailable for most games: TOV-OREB approximated by 3.0 (league default)",
-    "period structure: estimated from 10394 regulation games",
-    "other lines centred on model projection (no market price)"
-   ]
-  },
-  {
-   "sport": "basketball",
-   "league": "NCAAM",
-   "match_id": "espn-401919207",
-   "start_time": "2026-12-04T01:00:00+00:00",
-   "home": "Milwaukee Panthers",
-   "away": "Wright State Raiders",
-   "expected": {
-    "home_pts": 73.54183481147459,
-    "away_pts": 78.42764975965173,
-    "margin": -4.885814948177133,
-    "total": 151.96948457112632,
-    "sd_margin": 20.385525802407237,
-    "sd_total": 19.065797674627543,
-    "model_spread_margin": 2.468348789449628,
-    "line_source": {
-     "spread": "model",
-     "total": "model"
-    }
-   },
-   "data_quality": 0.66,
-   "notes": [
-    "turnovers/off. rebounds unavailable for most games: TOV-OREB approximated by 3.0 (league default)",
-    "period structure: estimated from 10394 regulation games",
-    "other lines centred on model projection (no market price)"
-   ]
-  },
-  {
-   "sport": "basketball",
-   "league": "NCAAM",
-   "match_id": "espn-401913419",
-   "start_time": "2026-12-04T01:00:00+00:00",
-   "home": "Northern Arizona Lumberjacks",
-   "away": "Montana Grizzlies",
-   "expected": {
-    "home_pts": 72.4256952420135,
-    "away_pts": 71.85109899848239,
-    "margin": 0.5745962435311135,
-    "total": 144.2767942404959,
-    "sd_margin": 20.385525802407237,
-    "sd_total": 19.065797674627543,
-    "model_spread_margin": 2.0420218762576963,
-    "line_source": {
-     "spread": "model",
-     "total": "model"
-    }
-   },
-   "data_quality": 0.66,
-   "notes": [
-    "turnovers/off. rebounds unavailable for most games: TOV-OREB approximated by 3.0 (league default)",
-    "period structure: estimated from 10394 regulation games",
-    "other lines centred on model projection (no market price)"
-   ]
-  },
-  {
-   "sport": "basketball",
-   "league": "NCAAM",
-   "match_id": "espn-401913417",
-   "start_time": "2026-12-04T01:00:00+00:00",
-   "home": "Northern Colorado Bears",
-   "away": "Idaho Vandals",
-   "expected": {
-    "home_pts": 77.68687781899136,
-    "away_pts": 74.49695452251298,
-    "margin": 3.1899232964783915,
-    "total": 152.18383234150434,
-    "sd_margin": 20.385525802407237,
-    "sd_total": 19.065797674627543,
-    "model_spread_margin": 2.6865638356482693,
-    "line_source": {
-     "spread": "model",
-     "total": "model"
-    }
-   },
-   "data_quality": 0.66,
-   "notes": [
-    "turnovers/off. rebounds unavailable for most games: TOV-OREB approximated by 3.0 (league default)",
-    "period structure: estimated from 10394 regulation games",
-    "other lines centred on model projection (no market price)"
-   ]
-  },
-  {
-   "sport": "basketball",
-   "league": "NCAAM",
-   "match_id": "espn-401911526",
-   "start_time": "2026-12-04T01:00:00+00:00",
-   "home": "North Dakota State Bison",
-   "away": "UC Davis Aggies",
-   "expected": {
-    "home_pts": 76.30427045973137,
-    "away_pts": 70.43065469223991,
-    "margin": 5.87361576749147,
-    "total": 146.73492515197128,
-    "sd_margin": 20.385525802407237,
-    "sd_total": 19.065797674627543,
-    "model_spread_margin": 2.3174835177188498,
-    "line_source": {
-     "spread": "model",
-     "total": "model"
-    }
-   },
-   "data_quality": 0.66,
-   "notes": [
-    "turnovers/off. rebounds unavailable for most games: TOV-OREB approximated by 3.0 (league default)",
-    "period structure: estimated from 10394 regulation games",
-    "other lines centred on model projection (no market price)"
-   ]
-  },
-  {
-   "sport": "basketball",
-   "league": "NCAAM",
-   "match_id": "espn-401913418",
-   "start_time": "2026-12-04T01:30:00+00:00",
-   "home": "Southern Utah Thunderbirds",
-   "away": "Idaho State Bengals",
-   "expected": {
-    "home_pts": 82.73898235424538,
-    "away_pts": 75.85285298228455,
-    "margin": 6.886129371960846,
-    "total": 158.59183533652993,
-    "sd_margin": 20.385525802407237,
-    "sd_total": 19.065797674627543,
-    "model_spread_margin": 1.7703984579796614,
-    "line_source": {
-     "spread": "model",
-     "total": "model"
-    }
-   },
-   "data_quality": 0.66,
-   "notes": [
-    "turnovers/off. rebounds unavailable for most games: TOV-OREB approximated by 3.0 (league default)",
-    "period structure: estimated from 10394 regulation games",
-    "other lines centred on model projection (no market price)"
-   ]
-  },
-  {
-   "sport": "basketball",
-   "league": "NCAAM",
-   "match_id": "espn-401913420",
-   "start_time": "2026-12-04T02:00:00+00:00",
-   "home": "Utah Tech Trailblazers",
-   "away": "Weber State Wildcats",
-   "expected": {
-    "home_pts": 86.87422054227325,
-    "away_pts": 76.55221728252725,
-    "margin": 10.322003259745994,
-    "total": 163.4264378248005,
-    "sd_margin": 20.385525802407237,
-    "sd_total": 19.065797674627543,
-    "model_spread_margin": 2.9541964735238637,
-    "line_source": {
-     "spread": "model",
-     "total": "model"
-    }
-   },
-   "data_quality": 0.66,
-   "notes": [
-    "turnovers/off. rebounds unavailable for most games: TOV-OREB approximated by 3.0 (league default)",
-    "period structure: estimated from 10394 regulation games",
-    "other lines centred on model projection (no market price)"
-   ]
-  },
-  {
-   "sport": "basketball",
-   "league": "NCAAM",
-   "match_id": "espn-401917378",
-   "start_time": "2026-12-04T02:30:00+00:00",
-   "home": "Cal State Bakersfield Roadrunners",
-   "away": "UC Santa Barbara Gauchos",
-   "expected": {
-    "home_pts": 73.37208802221403,
-    "away_pts": 77.46373925867539,
-    "margin": -4.091651236461361,
-    "total": 150.83582728088942,
-    "sd_margin": 20.385525802407237,
-    "sd_total": 19.065797674627543,
-    "model_spread_margin": 2.3541154339074293,
-    "line_source": {
-     "spread": "model",
-     "total": "model"
-    }
-   },
-   "data_quality": 0.66,
-   "notes": [
-    "turnovers/off. rebounds unavailable for most games: TOV-OREB approximated by 3.0 (league default)",
-    "period structure: estimated from 10394 regulation games",
-    "other lines centred on model projection (no market price)"
-   ]
-  },
-  {
-   "sport": "basketball",
-   "league": "NCAAM",
-   "match_id": "espn-401917379",
-   "start_time": "2026-12-04T03:00:00+00:00",
-   "home": "Cal State Northridge Matadors",
-   "away": "Cal Poly Mustangs",
-   "expected": {
-    "home_pts": 88.14789294152506,
-    "away_pts": 79.32795141145253,
-    "margin": 8.819941530072537,
-    "total": 167.4758443529776,
-    "sd_margin": 20.385525802407237,
-    "sd_total": 19.065797674627543,
-    "model_spread_margin": 1.8146232932673159,
-    "line_source": {
-     "spread": "model",
-     "total": "model"
-    }
-   },
-   "data_quality": 0.66,
-   "notes": [
-    "turnovers/off. rebounds unavailable for most games: TOV-OREB approximated by 3.0 (league default)",
-    "period structure: estimated from 10394 regulation games",
-    "other lines centred on model projection (no market price)"
-   ]
-  },
-  {
-   "sport": "basketball",
-   "league": "NCAAM",
-   "match_id": "espn-401917376",
-   "start_time": "2026-12-04T03:00:00+00:00",
-   "home": "UC Irvine Anteaters",
-   "away": "UC Riverside Highlanders",
-   "expected": {
-    "home_pts": 79.23651460378223,
-    "away_pts": 69.48393015926273,
-    "margin": 9.752584444519503,
-    "total": 148.72044476304495,
-    "sd_margin": 20.385525802407237,
-    "sd_total": 19.065797674627543,
-    "model_spread_margin": 3.9142191086450184,
-    "line_source": {
-     "spread": "model",
-     "total": "model"
-    }
-   },
-   "data_quality": 0.66,
-   "notes": [
-    "turnovers/off. rebounds unavailable for most games: TOV-OREB approximated by 3.0 (league default)",
-    "period structure: estimated from 10394 regulation games",
-    "other lines centred on model projection (no market price)"
-   ]
-  },
-  {
-   "sport": "basketball",
-   "league": "NCAAM",
-   "match_id": "espn-401917375",
-   "start_time": "2026-12-04T03:00:00+00:00",
-   "home": "Long Beach State Beach",
-   "away": "Utah Valley Wolverines",
-   "expected": {
-    "home_pts": 74.02203704379238,
-    "away_pts": 76.759222716052,
-    "margin": -2.7371856722596264,
-    "total": 150.78125975984437,
-    "sd_margin": 20.385525802407237,
-    "sd_total": 19.065797674627543,
-    "model_spread_margin": 3.0391410402868657,
-    "line_source": {
-     "spread": "model",
-     "total": "model"
-    }
-   },
-   "data_quality": 0.66,
-   "notes": [
-    "turnovers/off. rebounds unavailable for most games: TOV-OREB approximated by 3.0 (league default)",
-    "period structure: estimated from 10394 regulation games",
-    "other lines centred on model projection (no market price)"
-   ]
-  },
-  {
-   "sport": "basketball",
-   "league": "NCAAM",
-   "match_id": "espn-401917374",
-   "start_time": "2026-12-04T03:00:00+00:00",
-   "home": "Cal State Fullerton Titans",
-   "away": "Sacramento State Hornets",
-   "expected": {
-    "home_pts": 89.87146167300754,
-    "away_pts": 75.73027001370967,
-    "margin": 14.141191659297863,
-    "total": 165.60173168671722,
-    "sd_margin": 20.385525802407237,
-    "sd_total": 19.065797674627543,
-    "model_spread_margin": 1.6996437132155324,
-    "line_source": {
-     "spread": "model",
-     "total": "model"
-    }
-   },
-   "data_quality": 0.66,
-   "notes": [
-    "turnovers/off. rebounds unavailable for most games: TOV-OREB approximated by 3.0 (league default)",
-    "period structure: estimated from 10394 regulation games",
-    "other lines centred on model projection (no market price)"
-   ]
-  },
-  {
-   "sport": "basketball",
-   "league": "NCAAM",
-   "match_id": "espn-401913416",
-   "start_time": "2026-12-04T03:00:00+00:00",
-   "home": "Portland State Vikings",
-   "away": "Eastern Washington Eagles",
-   "expected": {
-    "home_pts": 84.629199037344,
-    "away_pts": 71.12138622093718,
-    "margin": 13.507812816406826,
-    "total": 155.75058525828118,
-    "sd_margin": 20.385525802407237,
-    "sd_total": 19.065797674627543,
-    "model_spread_margin": 1.7465492420092936,
-    "line_source": {
-     "spread": "model",
-     "total": "model"
-    }
-   },
-   "data_quality": 0.66,
-   "notes": [
-    "turnovers/off. rebounds unavailable for most games: TOV-OREB approximated by 3.0 (league default)",
-    "period structure: estimated from 10394 regulation games",
-    "other lines centred on model projection (no market price)"
-   ]
-  },
-  {
-   "sport": "basketball",
-   "league": "NCAAM",
-   "match_id": "espn-401917377",
-   "start_time": "2026-12-04T03:30:00+00:00",
-   "home": "UC San Diego Tritons",
-   "away": "California Baptist Lancers",
-   "expected": {
-    "home_pts": 81.41704396215923,
-    "away_pts": 71.12900124785111,
-    "margin": 10.28804271430812,
-    "total": 152.54604521001033,
-    "sd_margin": 20.385525802407237,
-    "sd_total": 19.065797674627543,
-    "model_spread_margin": 1.1049081663190714,
-    "line_source": {
-     "spread": "model",
-     "total": "model"
-    }
-   },
-   "data_quality": 0.66,
-   "notes": [
-    "turnovers/off. rebounds unavailable for most games: TOV-OREB approximated by 3.0 (league default)",
-    "period structure: estimated from 10394 regulation games",
-    "other lines centred on model projection (no market price)"
-   ]
+   "data_quality": 0.864,
+   "notes": []
   }
  ]
 }

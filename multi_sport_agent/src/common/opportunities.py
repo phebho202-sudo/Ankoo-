@@ -211,7 +211,7 @@ def find_opportunities(preds: list[MatchPrediction], th: config.OpportunityThres
                 if implied - prob > 0.08:
                     warns.append(f"bookmakers price this at {implied:.0%} vs model {prob:.0%}: the market may know something the model does not")
             if p.sport == "basketball" and not odds and mk.split(":")[0] in ("SPREAD", "TOTAL", "TEAM_TOTAL"):
-                warns.append("line is model-derived; no bookmaker price available")
+                warns.append("bookmaker line used, but no price was available – edge cannot be measured")
             agree = 1 - np.clip((fsd or th.max_model_disagreement) / th.max_model_disagreement, 0, 1)
             tight = 1 - np.clip(((iv[1] - iv[0]) if iv and iv[0] is not None else 0.25) / 0.3, 0, 1)
             comps = {
