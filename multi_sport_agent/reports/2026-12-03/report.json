@@ -1,0 +1,528 @@
+{
+ "target_date": "2026-12-03",
+ "started_at": "2026-12-02T16:28:06.031321+00:00",
+ "finished_at": "2026-12-02T16:28:43.851645+00:00",
+ "disclaimer": "Probabilities are model estimates, not guarantees. Categories (60/65/75/85%) are filters. Backtests show these models roughly match \u2013 and on some markets trail \u2013 closing bookmaker prices; no long-run profit is implied. Bet responsibly and only with money you can afford to lose.",
+ "steps": [
+  {
+   "time": "2026-12-02T16:28:06.031378+00:00",
+   "step": "1-fixtures",
+   "detail": "NBA: looking for games on 2026-12-03"
+  },
+  {
+   "time": "2026-12-02T16:28:06.051116+00:00",
+   "step": "1-fixtures",
+   "detail": "NBA: 3 games"
+  },
+  {
+   "time": "2026-12-02T16:28:06.051161+00:00",
+   "step": "2/3-history",
+   "detail": "NBA: loading game history"
+  },
+  {
+   "time": "2026-12-02T16:28:09.566842+00:00",
+   "step": "4-injuries",
+   "detail": "NBA: injury report with 101 entries (retrieved 2026-12-02T16:28 UTC)"
+  },
+  {
+   "time": "2026-12-02T16:28:09.566898+00:00",
+   "step": "5/6-form+strength",
+   "detail": "NBA: fitting Elo, efficiency/pace"
+  },
+  {
+   "time": "2026-12-02T16:28:11.146123+00:00",
+   "step": "7/8/9-models",
+   "detail": "NBA: 3 games priced in 2s"
+  },
+  {
+   "time": "2026-12-02T16:28:43.850567+00:00",
+   "step": "10-rank",
+   "detail": "ranking opportunities"
+  },
+  {
+   "time": "2026-12-02T16:28:43.851632+00:00",
+   "step": "10-rank",
+   "detail": "9 opportunities passed the filters (min probability 60%, min data quality 60%)"
+  }
+ ],
+ "limitations": [],
+ "opportunities": [
+  {
+   "sport": "basketball",
+   "league": "NBA",
+   "match_id": "espn-401910087",
+   "start_time": "2026-12-04T01:00:00+00:00",
+   "home": "Chicago Bulls",
+   "away": "Cleveland Cavaliers",
+   "market": "SPREAD:away_+7.5",
+   "description": "Point spread: Cleveland Cavaliers +7.5",
+   "probability": 0.7076270666994963,
+   "category": "preferred (65-75%)",
+   "interval": [
+    0.6505752683074918,
+    0.7498363772535667
+   ],
+   "reliability_score": 48.1,
+   "data_quality": 0.772,
+   "family_sd": 0.03343679636822905,
+   "n_families": 2,
+   "n_eff": 1.0887316276537833,
+   "model_probs": {
+    "elo": 0.7356244980001252,
+    "efficiency": 0.6687509052636671
+   },
+   "odds": null,
+   "implied_probability": null,
+   "edge": null,
+   "value": false,
+   "backtest_support": "unverified",
+   "backtest_detail": "no backtest has been run for this league",
+   "base_rate": null,
+   "warnings": [
+    "no backtest for this league \u2013 confidence label is unverified (run `python main.py backtest`)",
+    "line is model-derived; no bookmaker price available"
+   ],
+   "components": {
+    "probability": 0.2690676667487407,
+    "history": 0.3,
+    "data_quality": 0.772,
+    "agreement": 0.7213600302647579,
+    "specificity": 0.3,
+    "injury_certainty": 0.65,
+    "interval": 0.669129636846417
+   }
+  },
+  {
+   "sport": "basketball",
+   "league": "NBA",
+   "match_id": "espn-401910086",
+   "start_time": "2026-12-04T00:30:00+00:00",
+   "home": "Miami Heat",
+   "away": "Washington Wizards",
+   "market": "SPREAD:home_+0.5",
+   "description": "Point spread: Miami Heat +0.5",
+   "probability": 0.753767822502979,
+   "category": "high-probability (75-85%)",
+   "interval": [
+    0.6153838163780819,
+    0.8601022526481168
+   ],
+   "reliability_score": 44.3,
+   "data_quality": 0.823,
+   "family_sd": 0.08540344476264339,
+   "n_families": 2,
+   "n_eff": 1.0887316276537833,
+   "model_probs": {
+    "elo": 0.8252781744890656,
+    "efficiency": 0.6544712849637788
+   },
+   "odds": null,
+   "implied_probability": null,
+   "edge": null,
+   "value": false,
+   "backtest_support": "unverified",
+   "backtest_detail": "no backtest has been run for this league",
+   "base_rate": null,
+   "warnings": [
+    "no backtest for this league \u2013 confidence label is unverified (run `python main.py backtest`)",
+    "line is model-derived; no bookmaker price available"
+   ],
+   "components": {
+    "probability": 0.3844195562574476,
+    "history": 0.3,
+    "data_quality": 0.823,
+    "agreement": 0.28830462697797177,
+    "specificity": 0.3,
+    "injury_certainty": 0.85,
+    "interval": 0.18427187909988374
+   }
+  },
+  {
+   "sport": "basketball",
+   "league": "NBA",
+   "match_id": "espn-401910089",
+   "start_time": "2026-12-04T03:00:00+00:00",
+   "home": "Portland Trail Blazers",
+   "away": "Utah Jazz",
+   "market": "ML:home",
+   "description": "Match winner: Portland Trail Blazers",
+   "probability": 0.7710196084351368,
+   "category": "high-probability (75-85%)",
+   "interval": [
+    0.6727196138739626,
+    0.8290993489834374
+   ],
+   "reliability_score": 43.7,
+   "data_quality": 0.722,
+   "family_sd": 0.06422519973386032,
+   "n_families": 2,
+   "n_eff": 1.0887316276537833,
+   "model_probs": {
+    "elo": 0.824796908075795,
+    "efficiency": 0.6963465086080742
+   },
+   "odds": null,
+   "implied_probability": null,
+   "edge": null,
+   "value": false,
+   "backtest_support": "unverified",
+   "backtest_detail": "no backtest has been run for this league",
+   "base_rate": null,
+   "warnings": [
+    "no backtest for this league \u2013 confidence label is unverified (run `python main.py backtest`)"
+   ],
+   "components": {
+    "probability": 0.42754902108784215,
+    "history": 0.3,
+    "data_quality": 0.722,
+    "agreement": 0.4647900022178306,
+    "specificity": 0.3,
+    "injury_certainty": 0.44999999999999996,
+    "interval": 0.4787342163017507
+   }
+  },
+  {
+   "sport": "basketball",
+   "league": "NBA",
+   "match_id": "espn-401910086",
+   "start_time": "2026-12-04T00:30:00+00:00",
+   "home": "Miami Heat",
+   "away": "Washington Wizards",
+   "market": "ML:home",
+   "description": "Match winner: Miami Heat",
+   "probability": 0.754956292141739,
+   "category": "high-probability (75-85%)",
+   "interval": [
+    0.6021470986657368,
+    0.8522905898992812
+   ],
+   "reliability_score": 42.7,
+   "data_quality": 0.823,
+   "family_sd": 0.0974283185202055,
+   "n_families": 2,
+   "n_eff": 1.0887316276537833,
+   "model_probs": {
+    "elo": 0.8365353592409149,
+    "efficiency": 0.641678722200504
+   },
+   "odds": null,
+   "implied_probability": null,
+   "edge": null,
+   "value": false,
+   "backtest_support": "unverified",
+   "backtest_detail": "no backtest has been run for this league",
+   "base_rate": null,
+   "warnings": [
+    "no backtest for this league \u2013 confidence label is unverified (run `python main.py backtest`)"
+   ],
+   "components": {
+    "probability": 0.3873907303543475,
+    "history": 0.3,
+    "data_quality": 0.823,
+    "agreement": 0.18809734566495406,
+    "specificity": 0.3,
+    "injury_certainty": 0.85,
+    "interval": 0.16618836255485192
+   }
+  },
+  {
+   "sport": "basketball",
+   "league": "NBA",
+   "match_id": "espn-401910087",
+   "start_time": "2026-12-04T01:00:00+00:00",
+   "home": "Chicago Bulls",
+   "away": "Cleveland Cavaliers",
+   "market": "SPREAD:home_+4.5",
+   "description": "Point spread: Chicago Bulls +4.5",
+   "probability": 0.6073220144223115,
+   "category": "minimum (60-65%)",
+   "interval": [
+    0.5609291881201188,
+    0.6701860559205948
+   ],
+   "reliability_score": 42.3,
+   "data_quality": 0.772,
+   "family_sd": 0.03846150501290235,
+   "n_families": 2,
+   "n_eff": 1.0887316276537833,
+   "model_probs": {
+    "elo": 0.5751172740979453,
+    "efficiency": 0.65204028412375
+   },
+   "odds": null,
+   "implied_probability": null,
+   "edge": null,
+   "value": false,
+   "backtest_support": "unverified",
+   "backtest_detail": "no backtest has been run for this league",
+   "base_rate": null,
+   "warnings": [
+    "90% interval reaches 56% \u2013 below the minimum threshold",
+    "no backtest for this league \u2013 confidence label is unverified (run `python main.py backtest`)",
+    "line is model-derived; no bookmaker price available"
+   ],
+   "components": {
+    "probability": 0.018305036055778767,
+    "history": 0.3,
+    "data_quality": 0.772,
+    "agreement": 0.6794874582258137,
+    "specificity": 0.3,
+    "injury_certainty": 0.65,
+    "interval": 0.6358104406650802
+   }
+  },
+  {
+   "sport": "basketball",
+   "league": "NBA",
+   "match_id": "espn-401910089",
+   "start_time": "2026-12-04T03:00:00+00:00",
+   "home": "Portland Trail Blazers",
+   "away": "Utah Jazz",
+   "market": "SPREAD:home_-1.5",
+   "description": "Point spread: Portland Trail Blazers -1.5",
+   "probability": 0.7261255403462272,
+   "category": "preferred (65-75%)",
+   "interval": [
+    0.6345855143608802,
+    0.801558061810113
+   ],
+   "reliability_score": 42.2,
+   "data_quality": 0.722,
+   "family_sd": 0.05748975499247416,
+   "n_families": 2,
+   "n_eff": 1.0887316276537833,
+   "model_probs": {
+    "elo": 0.7742630906116934,
+    "efficiency": 0.6592835806267451
+   },
+   "odds": null,
+   "implied_probability": null,
+   "edge": null,
+   "value": false,
+   "backtest_support": "unverified",
+   "backtest_detail": "no backtest has been run for this league",
+   "base_rate": null,
+   "warnings": [
+    "no backtest for this league \u2013 confidence label is unverified (run `python main.py backtest`)",
+    "line is model-derived; no bookmaker price available"
+   ],
+   "components": {
+    "probability": 0.3153138508655681,
+    "history": 0.3,
+    "data_quality": 0.722,
+    "agreement": 0.5209187083960487,
+    "specificity": 0.3,
+    "injury_certainty": 0.44999999999999996,
+    "interval": 0.4434248418358905
+   }
+  },
+  {
+   "sport": "basketball",
+   "league": "NBA",
+   "match_id": "espn-401910086",
+   "start_time": "2026-12-04T00:30:00+00:00",
+   "home": "Miami Heat",
+   "away": "Washington Wizards",
+   "market": "TOTAL:under_245.5",
+   "description": "Total points: under 245.5",
+   "probability": 0.710311999795942,
+   "category": "preferred (65-75%)",
+   "interval": [
+    0.5023487524409621,
+    0.8565048106342202
+   ],
+   "reliability_score": 36.9,
+   "data_quality": 0.823,
+   "family_sd": null,
+   "n_families": 1,
+   "n_eff": 1.0,
+   "model_probs": {
+    "efficiency": 0.710311999795942
+   },
+   "odds": null,
+   "implied_probability": null,
+   "edge": null,
+   "value": false,
+   "backtest_support": "unverified",
+   "backtest_detail": "no backtest has been run for this league",
+   "base_rate": null,
+   "warnings": [
+    "only one model family priced this market \u2013 no independent confirmation",
+    "90% interval reaches 50% \u2013 below the minimum threshold",
+    "no backtest for this league \u2013 confidence label is unverified (run `python main.py backtest`)",
+    "line is model-derived; no bookmaker price available"
+   ],
+   "components": {
+    "probability": 0.27577999948985493,
+    "history": 0.3,
+    "data_quality": 0.823,
+    "agreement": 0.0,
+    "specificity": 0.3,
+    "injury_certainty": 0.85,
+    "interval": 0.0
+   }
+  },
+  {
+   "sport": "basketball",
+   "league": "NBA",
+   "match_id": "espn-401910087",
+   "start_time": "2026-12-04T01:00:00+00:00",
+   "home": "Chicago Bulls",
+   "away": "Cleveland Cavaliers",
+   "market": "TOTAL:under_249.5",
+   "description": "Total points: under 249.5",
+   "probability": 0.7062618800458801,
+   "category": "preferred (65-75%)",
+   "interval": [
+    0.6340263484181574,
+    0.7668863597306284
+   ],
+   "reliability_score": 36.7,
+   "data_quality": 0.772,
+   "family_sd": null,
+   "n_families": 1,
+   "n_eff": 1.0,
+   "model_probs": {
+    "efficiency": 0.7062618800458801
+   },
+   "odds": null,
+   "implied_probability": null,
+   "edge": null,
+   "value": false,
+   "backtest_support": "unverified",
+   "backtest_detail": "no backtest has been run for this league",
+   "base_rate": null,
+   "warnings": [
+    "only one model family priced this market \u2013 no independent confirmation",
+    "no backtest for this league \u2013 confidence label is unverified (run `python main.py backtest`)",
+    "line is model-derived; no bookmaker price available"
+   ],
+   "components": {
+    "probability": 0.26565470011470027,
+    "history": 0.3,
+    "data_quality": 0.772,
+    "agreement": 0.0,
+    "specificity": 0.3,
+    "injury_certainty": 0.65,
+    "interval": 0.5571332956250968
+   }
+  },
+  {
+   "sport": "basketball",
+   "league": "NBA",
+   "match_id": "espn-401910089",
+   "start_time": "2026-12-04T03:00:00+00:00",
+   "home": "Portland Trail Blazers",
+   "away": "Utah Jazz",
+   "market": "TOTAL:over_214.5",
+   "description": "Total points: over 214.5",
+   "probability": 0.7055593967587506,
+   "category": "preferred (65-75%)",
+   "interval": [
+    0.5848142892975401,
+    0.8135114023853259
+   ],
+   "reliability_score": 32.3,
+   "data_quality": 0.722,
+   "family_sd": null,
+   "n_families": 1,
+   "n_eff": 1.0,
+   "model_probs": {
+    "efficiency": 0.7055593967587506
+   },
+   "odds": null,
+   "implied_probability": null,
+   "edge": null,
+   "value": false,
+   "backtest_support": "unverified",
+   "backtest_detail": "no backtest has been run for this league",
+   "base_rate": null,
+   "warnings": [
+    "only one model family priced this market \u2013 no independent confirmation",
+    "90% interval reaches 58% \u2013 below the minimum threshold",
+    "no backtest for this league \u2013 confidence label is unverified (run `python main.py backtest`)",
+    "line is model-derived; no bookmaker price available"
+   ],
+   "components": {
+    "probability": 0.2638984918968765,
+    "history": 0.3,
+    "data_quality": 0.722,
+    "agreement": 0.0,
+    "specificity": 0.3,
+    "injury_certainty": 0.44999999999999996,
+    "interval": 0.23767628970738053
+   }
+  }
+ ],
+ "matches": [
+  {
+   "sport": "basketball",
+   "league": "NBA",
+   "match_id": "espn-401910086",
+   "start_time": "2026-12-04T00:30:00+00:00",
+   "home": "Miami Heat",
+   "away": "Washington Wizards",
+   "expected": {
+    "home_pts": 122.16457166965368,
+    "away_pts": 112.93033662898843,
+    "margin": 9.234235040665258,
+    "total": 235.0949082986421,
+    "sd_margin": 14.504992797288592,
+    "sd_total": 18.77171011366542,
+    "model_spread_margin": 3.9696541260970717
+   },
+   "data_quality": 0.823,
+   "notes": [
+    "turnovers/off. rebounds unavailable for most games: TOV-OREB approximated by 3.5 (league default)",
+    "period structure: estimated from 2805 regulation games",
+    "other lines centred on model projection (no market price)"
+   ]
+  },
+  {
+   "sport": "basketball",
+   "league": "NBA",
+   "match_id": "espn-401910087",
+   "start_time": "2026-12-04T01:00:00+00:00",
+   "home": "Chicago Bulls",
+   "away": "Cleveland Cavaliers",
+   "expected": {
+    "home_pts": 119.51902331694362,
+    "away_pts": 119.797382069739,
+    "margin": -0.2783587527953776,
+    "total": 239.31640538668262,
+    "sd_margin": 14.504992797288592,
+    "sd_total": 18.77171011366542,
+    "model_spread_margin": 1.4474131102082102
+   },
+   "data_quality": 0.772,
+   "notes": [
+    "turnovers/off. rebounds unavailable for most games: TOV-OREB approximated by 3.5 (league default)",
+    "period structure: estimated from 2805 regulation games",
+    "other lines centred on model projection (no market price)"
+   ]
+  },
+  {
+   "sport": "basketball",
+   "league": "NBA",
+   "match_id": "espn-401910089",
+   "start_time": "2026-12-04T03:00:00+00:00",
+   "home": "Portland Trail Blazers",
+   "away": "Utah Jazz",
+   "expected": {
+    "home_pts": 117.3182471920453,
+    "away_pts": 107.32707403181871,
+    "margin": 9.991173160226596,
+    "total": 224.64532122386402,
+    "sd_margin": 14.504992797288592,
+    "sd_total": 18.77171011366542,
+    "model_spread_margin": 2.536747738696265
+   },
+   "data_quality": 0.722,
+   "notes": [
+    "turnovers/off. rebounds unavailable for most games: TOV-OREB approximated by 3.5 (league default)",
+    "period structure: estimated from 2805 regulation games",
+    "other lines centred on model projection (no market price)"
+   ]
+  }
+ ]
+}

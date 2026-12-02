@@ -1,0 +1,13 @@
+# local data, caches and secrets (the repository root ignores "data/")
+.env
+data/cache/
+data/models/
+data/analyses/
+data/*.db
+data/*.db-*
+data/football/*.csv
+data/basketball/*.csv
+__pycache__/
+*.pyc
+.pytest_cache/
+reports/backtests/*_predictions.csv.gz
