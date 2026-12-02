@@ -155,7 +155,7 @@ def football_quality(dossier: dict, outputs: list, prices: dict, xg_expected: di
 # basketball
 # ----------------------------------------------------------------------------
 def basketball_dossier(history: pd.DataFrame, fixture: pd.Series, league: str, injuries: pd.DataFrame | None,
-                       injury_prov: dict | None) -> dict:
+                       injury_prov: dict | None, ratings: dict | None = None) -> dict:
     tip = pd.Timestamp(fixture["date"])
     hist = history[history["date"] < tip]
     long = BF.team_long(hist)
@@ -194,6 +194,17 @@ def basketball_dossier(history: pd.DataFrame, fixture: pd.Series, league: str, i
             if league == "NBA":
                 km = BF.haversine_km(BF.NBA_COORDS.get(last["venue_team"]), BF.NBA_COORDS.get(fixture["home"]))
                 t["travel_km_since_last_game"] = _stat(km, {"source": "computed from schedule + city coordinates"})
+        opp = fixture["away" if side == "home" else "home"]
+        if ratings and opp in ratings and not tl.empty:
+            # recent results against opponents rated similarly to tonight's opponent
+            ref = ratings[opp]
+            recent = tl[tl["date"] >= tip - pd.Timedelta(days=365)]
+            sim = recent[recent["opp"].map(lambda o: o in ratings and abs(ratings[o] - ref) <= 3.0)]
+            t["vs_similar_opponents"] = {
+                "definition": f"last 365 days vs teams with adjusted net rating within ±3 of {opp} ({ref:+.1f})",
+                "games": _stat(int(len(sim)), prov), "record": _stat(f"{int(sim['win'].sum())}-{int(len(sim) - sim['win'].sum())}", prov),
+                "avg_margin": _stat(sim["margin"].mean() if len(sim) else np.nan, prov),
+            }
         doss["teams"][side] = t
         if injuries is not None and injury_prov:
             ti = injuries[injuries["team"] == team]

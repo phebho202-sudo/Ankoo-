@@ -13,7 +13,7 @@ import pandas as pd
 import config
 
 DISCLAIMER = ("Probabilities are model estimates, not guarantees. Categories (60/65/75/85%) are filters. "
-              "Backtests show these models roughly match – and on some markets trail – closing bookmaker prices; "
+              "Backtests show these models roughly match – and on some markets trail – bookmaker prices; "
               "no long-run profit is implied. Bet responsibly and only with money you can afford to lose.")
 
 

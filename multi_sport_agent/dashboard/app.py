@@ -28,7 +28,7 @@ PAGES = ["Overview", "Football predictions", "Basketball predictions", "Best opp
          "Player statistics", "Model comparison", "Backtesting", "Historical predictions", "Performance tracking",
          "Settings"]
 DISCLAIMER = ("Probabilities are model estimates, not guarantees. Backtests show the models roughly match — and on some "
-              "markets trail — bookmaker closing prices. Bet responsibly.")
+              "markets trail — bookmaker prices. Bet responsibly.")
 
 
 # ----------------------------------------------------------------------------

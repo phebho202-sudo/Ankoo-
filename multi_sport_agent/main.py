@@ -28,6 +28,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 warnings.filterwarnings("ignore", category=UserWarning)
 warnings.filterwarnings("ignore", category=FutureWarning)
 
+import numpy as np  # noqa: E402
 import pandas as pd  # noqa: E402
 
 import config  # noqa: E402
@@ -195,6 +196,46 @@ def cmd_sources(a):
         print(f"{'KEY ' if api.enabled else 'n/a '}  {name}: {'key configured' if api.enabled else 'no key (optional)'}")
 
 
+def cmd_validation_summary(a):
+    """Compile every saved backtest into reports/VALIDATION.md."""
+    import json
+    base = config.REPORTS_DIR / "backtests"
+    runs = sorted(p.name.replace("_info.json", "") for p in base.glob("*_info.json"))
+    if not runs:
+        sys.exit("no backtests found – run `python main.py backtest ...` first")
+    L = ["# Validation summary (walk-forward backtests on real data)", "",
+         "All numbers are from the TEST part of each walk-forward backtest (weights and calibration were learned on the",
+         "earlier VALIDATION part). Brier score: lower is better. `bookmaker` = opening prices with margin removed.", "",
+         "## Overview", "",
+         "| Run | Test period | Matches | Ensemble Brier* | Base-rate Brier* | Bookmaker Brier (1X2/ML home)** | Bands supported |",
+         "|---|---|---|---|---|---|---|"]
+    details = []
+    for r in runs:
+        info = json.loads((base / f"{r}_info.json").read_text())["info"]
+        summ = pd.read_csv(base / f"{r}_summary.csv")
+        bg = pd.read_csv(base / f"{r}_by_group.csv") if (base / f"{r}_by_group.csv").stat().st_size > 5 else pd.DataFrame()
+        bk = pd.read_csv(base / f"{r}_buckets.csv") if (base / f"{r}_buckets.csv").stat().st_size > 5 else pd.DataFrame()
+        shared = [m for m, g in summ.groupby("market") if {"ensemble_calibrated", "base_rate"} <= set(g["model"])]
+        def pooled(model):
+            g = summ[(summ["model"] == model) & summ["market"].isin(shared)]
+            return float(np.average(g["brier"], weights=g["n"])) if len(g) else float("nan")
+        home_key = "1X2:home" if r.startswith("football") else "ML:home"
+        bm = bg[bg["market"] == home_key]["bookmaker"].iloc[0] if not bg.empty and "bookmaker" in bg and (bg["market"] == home_key).any() else None
+        ens_home = bg[bg["market"] == home_key]["ensemble_calibrated"].iloc[0] if not bg.empty and (bg["market"] == home_key).any() else None
+        sup = f"{int(bk['supported'].fillna(False).astype(bool).sum())}/{int((bk['n'] > 0).sum())}" if not bk.empty and "supported" in bk else "–"
+        bm_txt = f"{bm:.4f} (ensemble {ens_home:.4f})" if bm is not None and pd.notna(bm) else "n/a"
+        L.append(f"| {r} | {info.get('test_start')} → {info.get('test_end')} | {info.get('n_matches')} | {pooled('ensemble_calibrated'):.4f} | "
+                 f"{pooled('base_rate'):.4f} | {bm_txt} | {sup} |")
+        md = (base / f"{r}_report.md")
+        if md.exists():
+            details.append(md.read_text().replace("# Backtest", "## Backtest", 1).replace("\n## ", "\n### "))
+    L += ["", "\\* pooled over markets with both ensemble and base-rate predictions. "
+          "\\*\\* bookmaker baseline exists only where historical prices are available (football-data.co.uk leagues).", ""]
+    out = config.REPORTS_DIR / "VALIDATION.md"
+    out.write_text("\n".join(L + details))
+    print(f"wrote {out}")
+
+
 def cmd_dashboard(a):
     app = Path(__file__).resolve().parent / "dashboard" / "app.py"
     subprocess.call([sys.executable, "-m", "streamlit", "run", str(app)])
@@ -249,6 +290,7 @@ def main(argv=None):
     s.set_defaults(func=cmd_update)
     sub.add_parser("sources", help="check data source availability").set_defaults(func=cmd_sources)
     sub.add_parser("dashboard", help="launch the Streamlit dashboard").set_defaults(func=cmd_dashboard)
+    sub.add_parser("validation-summary", help="compile all backtests into reports/VALIDATION.md").set_defaults(func=cmd_validation_summary)
 
     a = p.parse_args(argv)
     logging.basicConfig(level=logging.WARNING, format="%(levelname)s %(name)s: %(message)s")

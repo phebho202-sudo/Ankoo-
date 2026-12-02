@@ -8,7 +8,7 @@ and tracks its own live performance.
 
 > **Read this first.** Probabilities are estimates, not guarantees. In walk-forward
 > tests the ensemble clearly beats naive base rates, but it only roughly *matches*
-> bookmaker closing prices (and trails them on some markets, e.g. the draw). No
+> bookmaker prices (opening prices, margin removed) and trails them on some markets, e.g. EPL home wins. No
 > long-run betting profit is demonstrated – the ROI confidence intervals include
 > zero. The software tells you when evidence is thin instead of hiding it.
 

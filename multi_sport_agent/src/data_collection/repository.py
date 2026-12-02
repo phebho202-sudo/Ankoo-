@@ -145,7 +145,8 @@ def get_football_fixtures(day: date, league_codes: list[str], histories: dict[st
             fx, prov = football_data_uk.fetch_fixtures(client)
             sources.append(prov)
             fx["league"] = fx["league"].map(_FD_DIV_TO_LEAGUE)
-            fx = fx[fx["league"].isin(fd_leagues) & (fx["date"].dt.date == day)]
+            fx = fx[fx["league"].isin(fd_leagues) & (fx["date"].dt.date == day)].copy()
+            fx["match_id"] = football_data_uk.make_match_ids(fx)  # same id the results file will produce
             fd_found = set(fx["league"])
             frames.append(fx)
         except SourceUnavailable as exc:
@@ -174,6 +175,7 @@ def get_football_fixtures(day: date, league_codes: list[str], histories: dict[st
                             res = [match_team_name(n, known) for n in df[col]]
                             lim += [r[1] for r in res if r[1]]
                             df[col] = [r[0] if r[0] else n for r, n in zip(res, df[col])]
+                    df["match_id"] = football_data_uk.make_match_ids(df)  # settle against the football-data results file
                     lim.append(f"{code}: fixtures for {day} taken from ESPN (not in football-data fixtures list)")
                 frames.append(df)
         except SourceUnavailable as exc:

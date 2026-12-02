@@ -104,11 +104,14 @@ def parse_csv(text: str, league_code: str, season: str, url: str, retrieved_at: 
         "retrieved_at": retrieved_at,
     })
     df["status"] = np.where(df["fthg"].notna() & df["ftag"].notna(), "final", "scheduled")
-    df["match_id"] = (
-        "fd-" + league_code + "-" + df["date"].dt.strftime("%Y%m%d") + "-"
-        + df["home"].str.replace(r"\W+", "", regex=True) + "-" + df["away"].str.replace(r"\W+", "", regex=True)
-    )
+    df["match_id"] = make_match_ids(df)
     return conform(df, FOOTBALL_COLUMNS)
+
+
+def make_match_ids(df: pd.DataFrame) -> pd.Series:
+    """Stable id shared by fixtures and results: fd-<league>-<yyyymmdd>-<home>-<away>."""
+    return ("fd-" + df["league"].astype(str) + "-" + df["date"].dt.strftime("%Y%m%d") + "-"
+            + df["home"].str.replace(r"\W+", "", regex=True) + "-" + df["away"].str.replace(r"\W+", "", regex=True))
 
 
 def fetch_season(league_code: str, fd_code: str, season: str, client: HttpClient | None = None,

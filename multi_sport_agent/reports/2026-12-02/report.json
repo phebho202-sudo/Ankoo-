@@ -1,115 +1,73 @@
 {
  "target_date": "2026-12-02",
- "started_at": "2026-12-02T16:19:53.916141+00:00",
- "finished_at": "2026-12-02T16:19:57.107709+00:00",
- "disclaimer": "Probabilities are model estimates, not guarantees. Categories (60/65/75/85%) are filters. Backtests show these models roughly match \u2013 and on some markets trail \u2013 closing bookmaker prices; no long-run profit is implied. Bet responsibly and only with money you can afford to lose.",
+ "started_at": "2026-12-02T16:40:12.044710+00:00",
+ "finished_at": "2026-12-02T16:41:19.649520+00:00",
+ "disclaimer": "Probabilities are model estimates, not guarantees. Categories (60/65/75/85%) are filters. Backtests show these models roughly match \u2013 and on some markets trail \u2013 bookmaker prices; no long-run profit is implied. Bet responsibly and only with money you can afford to lose.",
  "steps": [
   {
-   "time": "2026-12-02T16:19:53.916279+00:00",
+   "time": "2026-12-02T16:40:12.044766+00:00",
    "step": "1-fixtures",
    "detail": "football: looking for fixtures on 2026-12-02 in EPL"
   },
   {
-   "time": "2026-12-02T16:19:54.116571+00:00",
+   "time": "2026-12-02T16:40:12.182974+00:00",
    "step": "1-fixtures",
    "detail": "football: 8 fixtures in 1 competitions"
   },
   {
-   "time": "2026-12-02T16:19:54.117576+00:00",
+   "time": "2026-12-02T16:40:12.183692+00:00",
    "step": "2/3-history",
    "detail": "EPL: loading results/statistics history"
   },
   {
-   "time": "2026-12-02T16:19:54.626468+00:00",
+   "time": "2026-12-02T16:40:12.529838+00:00",
    "step": "5/6-form+strength",
    "detail": "EPL: fitting Poisson, Dixon-Coles, xG, Elo"
   },
   {
-   "time": "2026-12-02T16:19:56.440514+00:00",
+   "time": "2026-12-02T16:40:15.443321+00:00",
    "step": "7/8/9-models",
-   "detail": "EPL: 8 matches priced in 2s"
+   "detail": "EPL: 8 matches priced in 3s"
   },
   {
-   "time": "2026-12-02T16:19:57.102852+00:00",
+   "time": "2026-12-02T16:41:19.645271+00:00",
    "step": "10-rank",
    "detail": "ranking opportunities"
   },
   {
-   "time": "2026-12-02T16:19:57.107658+00:00",
+   "time": "2026-12-02T16:41:19.649489+00:00",
    "step": "10-rank",
    "detail": "20 opportunities passed the filters (min probability 60%, min data quality 60%)"
   }
  ],
- "limitations": [],
+ "limitations": [
+  "EPL: EPL history: 1 rows with shots on target > shots: shot data blanked"
+ ],
  "opportunities": [
   {
    "sport": "football",
    "league": "EPL",
-   "match_id": "fd-E0-20261202-Liverpool-Sunderland",
-   "start_time": "2026-12-02T19:30:00+00:00",
-   "home": "Liverpool",
-   "away": "Sunderland",
-   "market": "DC:1X",
-   "description": "Double chance: Liverpool or draw",
-   "probability": 0.876290872426589,
-   "category": "very-high-probability (85%+)",
-   "interval": [
-    0.8105552879486878,
-    0.8897234421361604
-   ],
-   "reliability_score": 78.2,
-   "data_quality": 0.864,
-   "family_sd": 0.03544862980917401,
-   "n_families": 3,
-   "n_eff": 1.0243277848911652,
-   "model_probs": {
-    "poisson": 0.8726714350678944,
-    "dixon_coles": 0.881565054939749,
-    "xg": 0.7928691963329471,
-    "elo": 0.8521016548627868
-   },
-   "odds": null,
-   "implied_probability": null,
-   "edge": null,
-   "value": false,
-   "backtest_support": "supported",
-   "backtest_detail": "DC 0.85-1.00: backtest hit rate 93.4% (90% CI 86.2%-97.0%, n=61)",
-   "base_rate": 0.6942307692307692,
-   "warnings": [],
-   "components": {
-    "probability": 0.6907271810664725,
-    "history": 0.9096929108357267,
-    "data_quality": 0.864,
-    "agreement": 0.7045947515902167,
-    "specificity": 1.0,
-    "injury_certainty": 0.4,
-    "interval": 0.7361061527084247
-   }
-  },
-  {
-   "sport": "football",
-   "league": "EPL",
-   "match_id": "fd-E0-20261202-Brentford-Arsenal",
+   "match_id": "fd-EPL-20261202-Brentford-Arsenal",
    "start_time": "2026-12-02T20:15:00+00:00",
    "home": "Brentford",
    "away": "Arsenal",
    "market": "AH:away_+1.5",
    "description": "Asian handicap: Arsenal +1.5",
-   "probability": 0.9011384039027294,
+   "probability": 0.8988647832854144,
    "category": "very-high-probability (85%+)",
    "interval": [
-    0.871146955693649,
-    0.9225738314886167
+    0.8711496127759516,
+    0.9225753929042754
    ],
-   "reliability_score": 77.9,
+   "reliability_score": 80.1,
    "data_quality": 0.864,
-   "family_sd": 0.00853821322635553,
+   "family_sd": 0.008540136522811489,
    "n_families": 3,
    "n_eff": 1.0243277848911652,
    "model_probs": {
-    "poisson": 0.9074157492801074,
-    "dixon_coles": 0.9098697122113779,
-    "xg": 0.890813671446372,
+    "poisson": 0.9074344804479728,
+    "dixon_coles": 0.9098598377921376,
+    "xg": 0.8908120518944095,
     "elo": 0.890447185446965
    },
    "odds": null,
@@ -117,43 +75,43 @@
    "edge": null,
    "value": false,
    "backtest_support": "supported",
-   "backtest_detail": "AH 0.85-1.00: backtest hit rate 90.7% (90% CI 88.4%-92.7%, n=496)",
+   "backtest_detail": "AH 0.85-1.00: backtest hit rate 92.1% (90% CI 89.6%-94.0%, n=416)",
    "base_rate": 0.7519230769230769,
    "warnings": [],
    "components": {
-    "probability": 0.7528460097568235,
-    "history": 0.6455811537158991,
+    "probability": 0.747161958213536,
+    "history": 0.7724599662656463,
     "data_quality": 0.864,
-    "agreement": 0.928848223113704,
-    "specificity": 0.9947688465310164,
+    "agreement": 0.9288321956432376,
+    "specificity": 0.9796113757489167,
     "injury_certainty": 0.4,
-    "interval": 0.8285770806834408
+    "interval": 0.8285807329055874
    }
   },
   {
    "sport": "football",
    "league": "EPL",
-   "match_id": "fd-E0-20261202-Liverpool-Sunderland",
+   "match_id": "fd-EPL-20261202-Liverpool-Sunderland",
    "start_time": "2026-12-02T19:30:00+00:00",
    "home": "Liverpool",
    "away": "Sunderland",
    "market": "AH:home_+1.5",
    "description": "Asian handicap: Liverpool +1.5",
-   "probability": 0.9678152465706721,
+   "probability": 0.9678161042657877,
    "category": "very-high-probability (85%+)",
    "interval": [
-    0.9323474232100488,
-    0.9693314583278168
+    0.9518482050211136,
+    0.9818318725648985
    ],
-   "reliability_score": 74.1,
+   "reliability_score": 76.0,
    "data_quality": 0.864,
-   "family_sd": 0.01725287936569265,
+   "family_sd": 0.017251486033510424,
    "n_families": 3,
    "n_eff": 1.0243277848911652,
    "model_probs": {
-    "poisson": 0.9656617607335267,
-    "dixon_coles": 0.9676285791042203,
-    "xg": 0.9252260517897887,
+    "poisson": 0.965657519600136,
+    "dixon_coles": 0.9676231767958263,
+    "xg": 0.9252252868170779,
     "elo": 0.9529010377774058
    },
    "odds": null,
@@ -161,311 +119,221 @@
    "edge": null,
    "value": false,
    "backtest_support": "supported",
-   "backtest_detail": "AH 0.85-1.00: backtest hit rate 90.7% (90% CI 88.4%-92.7%, n=496)",
+   "backtest_detail": "AH 0.85-1.00: backtest hit rate 92.1% (90% CI 89.6%-94.0%, n=416)",
    "base_rate": 0.8826923076923077,
    "warnings": [],
    "components": {
-    "probability": 0.9195381164266803,
-    "history": 0.6491648012228924,
+    "probability": 0.9195402606644693,
+    "history": 0.7379910442279148,
     "data_quality": 0.864,
-    "agreement": 0.8562260052858945,
-    "specificity": 0.5674862591890961,
+    "agreement": 0.8562376163874131,
+    "specificity": 0.5674919771565334,
     "injury_certainty": 0.4,
-    "interval": 0.8767198829407735
+    "interval": 0.900054441520717
    }
   },
   {
    "sport": "football",
    "league": "EPL",
-   "match_id": "fd-E0-20261202-ManCity-Leeds",
+   "match_id": "fd-EPL-20261202-ManCity-Leeds",
    "start_time": "2026-12-02T19:30:00+00:00",
    "home": "Man City",
    "away": "Leeds",
    "market": "AH:home_+1.5",
    "description": "Asian handicap: Man City +1.5",
-   "probability": 0.9429971382689201,
+   "probability": 0.9429953612856058,
    "category": "very-high-probability (85%+)",
    "interval": [
-    0.8974812008590889,
-    0.9432442980932004
+    0.9193872089101888,
+    0.9612397105832963
    ],
-   "reliability_score": 70.5,
+   "reliability_score": 72.4,
    "data_quality": 0.864,
-   "family_sd": 0.014683079705124717,
+   "family_sd": 0.01468067336067858,
    "n_families": 3,
    "n_eff": 1.0243277848911652,
    "model_probs": {
-    "poisson": 0.929943556155562,
-    "dixon_coles": 0.9327047451440182,
-    "xg": 0.9003391877596573,
-    "elo": 0.9315396138346984
+    "poisson": 0.9299225888413944,
+    "dixon_coles": 0.9327019365943054,
+    "xg": 0.9003387381180207,
+    "elo": 0.9315396138346985
    },
    "odds": null,
    "implied_probability": null,
    "edge": null,
    "value": false,
    "backtest_support": "supported",
-   "backtest_detail": "AH 0.85-1.00: backtest hit rate 90.7% (90% CI 88.4%-92.7%, n=496)",
+   "backtest_detail": "AH 0.85-1.00: backtest hit rate 92.1% (90% CI 89.6%-94.0%, n=416)",
    "base_rate": 0.8826923076923077,
    "warnings": [],
    "components": {
-    "probability": 0.8574928456723002,
-    "history": 0.6491648012228924,
+    "probability": 0.8574884032140145,
+    "history": 0.7379910442279148,
     "data_quality": 0.864,
-    "agreement": 0.877641002457294,
-    "specificity": 0.40203220384408267,
+    "agreement": 0.8776610553276785,
+    "specificity": 0.4020203572886542,
     "injury_certainty": 0.4,
-    "interval": 0.8474563425529615
+    "interval": 0.8604916610896416
    }
   },
   {
    "sport": "football",
    "league": "EPL",
-   "match_id": "fd-E0-20261202-Liverpool-Sunderland",
-   "start_time": "2026-12-02T19:30:00+00:00",
-   "home": "Liverpool",
-   "away": "Sunderland",
-   "market": "DNB:home",
-   "description": "Draw no bet: Liverpool",
-   "probability": 0.8415500456165934,
-   "category": "high-probability (75-85%)",
-   "interval": [
-    0.7486908859982457,
-    0.8637709921915091
-   ],
-   "reliability_score": 69.3,
-   "data_quality": 0.864,
-   "family_sd": 0.046829942993151324,
-   "n_families": 3,
-   "n_eff": 1.0243277848911652,
-   "model_probs": {
-    "poisson": 0.8396748160314079,
-    "dixon_coles": 0.8499217745552227,
-    "xg": 0.733158432797689,
-    "elo": 0.8104653131309394
-   },
-   "odds": null,
-   "implied_probability": null,
-   "edge": null,
-   "value": false,
-   "backtest_support": "insufficient",
-   "backtest_detail": "only 43 backtest predictions in the 0.75-0.85 band for DNB",
-   "base_rate": 0.5826771653543307,
-   "warnings": [
-    "label not verified: only 43 backtest predictions in the 0.75-0.85 band for DNB"
-   ],
-   "components": {
-    "probability": 0.6038751140414835,
-    "history": 0.65,
-    "data_quality": 0.864,
-    "agreement": 0.6097504750570724,
-    "specificity": 1.0,
-    "injury_certainty": 0.4,
-    "interval": 0.6163996460224554
-   }
-  },
-  {
-   "sport": "football",
-   "league": "EPL",
-   "match_id": "fd-E0-20261202-Chelsea-CrystalPalace",
+   "match_id": "fd-EPL-20261202-Chelsea-CrystalPalace",
    "start_time": "2026-12-02T19:30:00+00:00",
    "home": "Chelsea",
    "away": "Crystal Palace",
    "market": "AH:home_+1.5",
    "description": "Asian handicap: Chelsea +1.5",
-   "probability": 0.9312642359477454,
+   "probability": 0.931270440677249,
    "category": "very-high-probability (85%+)",
    "interval": [
-    0.8707297333926894,
-    0.9380071049668343
+    0.8925204093741254,
+    0.9567755416549086
    ],
-   "reliability_score": 68.2,
+   "reliability_score": 70.0,
    "data_quality": 0.864,
-   "family_sd": 0.016228461799645922,
+   "family_sd": 0.01623014057350338,
    "n_families": 3,
    "n_eff": 1.0243277848911652,
    "model_probs": {
-    "poisson": 0.9182490221712467,
-    "dixon_coles": 0.9189604946468269,
-    "xg": 0.8857015875724802,
-    "elo": 0.9214488066670116
+    "poisson": 0.9182708642282573,
+    "dixon_coles": 0.9189559706602843,
+    "xg": 0.8857013570978104,
+    "elo": 0.9214488066670117
    },
    "odds": null,
    "implied_probability": null,
    "edge": null,
    "value": false,
    "backtest_support": "supported",
-   "backtest_detail": "AH 0.85-1.00: backtest hit rate 90.7% (90% CI 88.4%-92.7%, n=496)",
+   "backtest_detail": "AH 0.85-1.00: backtest hit rate 92.1% (90% CI 89.6%-94.0%, n=416)",
    "base_rate": 0.8826923076923077,
    "warnings": [],
    "components": {
-    "probability": 0.8281605898693636,
-    "history": 0.6491648012228924,
+    "probability": 0.8281761016931224,
+    "history": 0.7379910442279148,
     "data_quality": 0.864,
-    "agreement": 0.864762818336284,
-    "specificity": 0.3238128550362518,
+    "agreement": 0.8647488285541385,
+    "specificity": 0.3238542198996086,
     "injury_certainty": 0.4,
-    "interval": 0.7757420947528506
+    "interval": 0.7858162257307224
    }
   },
   {
    "sport": "football",
    "league": "EPL",
-   "match_id": "fd-E0-20261202-ManCity-Leeds",
+   "match_id": "fd-EPL-20261202-Liverpool-Sunderland",
    "start_time": "2026-12-02T19:30:00+00:00",
-   "home": "Man City",
-   "away": "Leeds",
+   "home": "Liverpool",
+   "away": "Sunderland",
    "market": "DNB:home",
-   "description": "Draw no bet: Man City",
-   "probability": 0.7510953116270107,
+   "description": "Draw no bet: Liverpool",
+   "probability": 0.8416426710279388,
    "category": "high-probability (75-85%)",
    "interval": [
-    0.662682868676653,
-    0.7789119972047855
+    0.7815458459796905,
+    0.901257674737377
    ],
-   "reliability_score": 65.8,
+   "reliability_score": 69.2,
    "data_quality": 0.864,
-   "family_sd": 0.03795904220207619,
+   "family_sd": 0.04682720891555371,
    "n_families": 3,
    "n_eff": 1.0243277848911652,
    "model_probs": {
-    "poisson": 0.7356459802795543,
-    "dixon_coles": 0.7455973069066864,
-    "xg": 0.666223027446842,
-    "elo": 0.7514579933058806
+    "poisson": 0.8396774210475175,
+    "dixon_coles": 0.8498997015023003,
+    "xg": 0.7331562152725994,
+    "elo": 0.8104653131309395
    },
    "odds": null,
    "implied_probability": null,
    "edge": null,
    "value": false,
    "backtest_support": "insufficient",
-   "backtest_detail": "only 43 backtest predictions in the 0.75-0.85 band for DNB",
+   "backtest_detail": "only 44 backtest predictions in the 0.75-0.85 band for DNB",
    "base_rate": 0.5826771653543307,
    "warnings": [
-    "label not verified: only 43 backtest predictions in the 0.75-0.85 band for DNB"
+    "label not verified: only 44 backtest predictions in the 0.75-0.85 band for DNB"
    ],
    "components": {
-    "probability": 0.3777382790675268,
+    "probability": 0.6041066775698469,
     "history": 0.65,
     "data_quality": 0.864,
-    "agreement": 0.6836746483160318,
+    "agreement": 0.6097732590370524,
     "specificity": 1.0,
     "injury_certainty": 0.4,
-    "interval": 0.6125695715728916
+    "interval": 0.6009605708077117
    }
   },
   {
    "sport": "football",
    "league": "EPL",
-   "match_id": "fd-E0-20261202-Brentford-Arsenal",
+   "match_id": "fd-EPL-20261202-Brentford-Arsenal",
    "start_time": "2026-12-02T20:15:00+00:00",
    "home": "Brentford",
    "away": "Arsenal",
-   "market": "TEAM_OU:away_over_0.5",
-   "description": "Team goals: Arsenal over 0.5",
-   "probability": 0.7934762269651404,
+   "market": "AH:home_+1.5",
+   "description": "Asian handicap: Brentford +1.5",
+   "probability": 0.768531262746944,
    "category": "high-probability (75-85%)",
    "interval": [
-    0.734648952967405,
-    0.8317416579829058
+    0.6869494727290791,
+    0.8216666812171606
    ],
-   "reliability_score": 65.5,
+   "reliability_score": 67.4,
    "data_quality": 0.864,
-   "family_sd": 0.017792012234501497,
+   "family_sd": 0.015563013009133424,
    "n_families": 3,
    "n_eff": 1.0243277848911652,
    "model_probs": {
-    "poisson": 0.781030057223546,
-    "dixon_coles": 0.7814682559053804,
-    "xg": 0.7581863916917763,
-    "elo": 0.8017417868826529
+    "poisson": 0.7516466828077456,
+    "dixon_coles": 0.7491052838052807,
+    "xg": 0.7831734310186553,
+    "elo": 0.7500444824859211
    },
    "odds": null,
    "implied_probability": null,
    "edge": null,
    "value": false,
    "backtest_support": "supported",
-   "backtest_detail": "TEAM_OU 0.75-0.85: backtest hit rate 78.7% (90% CI 75.3%-81.7%, n=446)",
-   "base_rate": 0.7096153846153846,
+   "backtest_detail": "AH 0.75-0.85: backtest hit rate 80.5% (90% CI 77.1%-83.5%, n=415)",
+   "base_rate": 0.8826923076923077,
    "warnings": [],
    "components": {
-    "probability": 0.4836905674128511,
-    "history": 0.7151956360862045,
+    "probability": 0.4213281568673602,
+    "history": 0.7379910442279148,
     "data_quality": 0.864,
-    "agreement": 0.8517332313791541,
-    "specificity": 0.5590722823317051,
+    "agreement": 0.8703082249238882,
+    "specificity": 0.7610736329690908,
     "injury_certainty": 0.4,
-    "interval": 0.6763576499483306
+    "interval": 0.5509426383730618
    }
   },
   {
    "sport": "football",
    "league": "EPL",
-   "match_id": "fd-E0-20261202-Chelsea-CrystalPalace",
-   "start_time": "2026-12-02T19:30:00+00:00",
-   "home": "Chelsea",
-   "away": "Crystal Palace",
-   "market": "TEAM_OU:home_over_0.5",
-   "description": "Team goals: Chelsea over 0.5",
-   "probability": 0.8491486434424103,
-   "category": "high-probability (75-85%)",
-   "interval": [
-    0.8084349874828204,
-    0.889327628655919
-   ],
-   "reliability_score": 65.1,
-   "data_quality": 0.864,
-   "family_sd": 0.024653669027609494,
-   "n_families": 3,
-   "n_eff": 1.0243277848911652,
-   "model_probs": {
-    "poisson": 0.8784436911828406,
-    "dixon_coles": 0.8799587300798347,
-    "xg": 0.8260024313699524,
-    "elo": 0.8279794184606079
-   },
-   "odds": null,
-   "implied_probability": null,
-   "edge": null,
-   "value": false,
-   "backtest_support": "supported",
-   "backtest_detail": "TEAM_OU 0.75-0.85: backtest hit rate 78.7% (90% CI 75.3%-81.7%, n=446)",
-   "base_rate": 0.7673076923076924,
-   "warnings": [],
-   "components": {
-    "probability": 0.6228716086060256,
-    "history": 0.5958039599305321,
-    "data_quality": 0.864,
-    "agreement": 0.7945527581032542,
-    "specificity": 0.5456063408981193,
-    "injury_certainty": 0.4,
-    "interval": 0.7303578627563381
-   }
-  },
-  {
-   "sport": "football",
-   "league": "EPL",
-   "match_id": "fd-E0-20261202-ManCity-Leeds",
+   "match_id": "fd-EPL-20261202-ManCity-Leeds",
    "start_time": "2026-12-02T19:30:00+00:00",
    "home": "Man City",
    "away": "Leeds",
    "market": "TEAM_OU:home_over_0.5",
    "description": "Team goals: Man City over 0.5",
-   "probability": 0.8242017146083782,
+   "probability": 0.8303896559214331,
    "category": "high-probability (75-85%)",
    "interval": [
-    0.7921129369170635,
-    0.8618057552132407
+    0.792112292470415,
+    0.8618017582590151
    ],
-   "reliability_score": 63.8,
+   "reliability_score": 66.7,
    "data_quality": 0.864,
-   "family_sd": 0.006697625079921496,
+   "family_sd": 0.006697484221595917,
    "n_families": 3,
    "n_eff": 1.0243277848911652,
    "model_probs": {
-    "poisson": 0.8319519057302707,
-    "dixon_coles": 0.833200936909827,
-    "xg": 0.8210711698036335,
+    "poisson": 0.8319221479931986,
+    "dixon_coles": 0.833220660676076,
+    "xg": 0.8210706718648951,
     "elo": 0.8369345651426564
    },
    "odds": null,
@@ -473,43 +341,177 @@
    "edge": null,
    "value": false,
    "backtest_support": "supported",
-   "backtest_detail": "TEAM_OU 0.75-0.85: backtest hit rate 78.7% (90% CI 75.3%-81.7%, n=446)",
+   "backtest_detail": "TEAM_OU 0.75-0.85: backtest hit rate 80.3% (90% CI 77.1%-83.2%, n=458)",
    "base_rate": 0.7673076923076924,
    "warnings": [],
    "components": {
-    "probability": 0.5605042865209455,
-    "history": 0.5958039599305321,
+    "probability": 0.5759741398035828,
+    "history": 0.6974187239864894,
     "data_quality": 0.864,
-    "agreement": 0.9441864576673209,
-    "specificity": 0.37929348200457236,
+    "agreement": 0.9441876314867007,
+    "specificity": 0.420546424091605,
     "injury_certainty": 0.4,
-    "interval": 0.7676906056794095
+    "interval": 0.7677017807046665
    }
   },
   {
    "sport": "football",
    "league": "EPL",
-   "match_id": "fd-E0-20261202-Newcastle-ManUnited",
+   "match_id": "fd-EPL-20261202-ManCity-Leeds",
+   "start_time": "2026-12-02T19:30:00+00:00",
+   "home": "Man City",
+   "away": "Leeds",
+   "market": "DNB:home",
+   "description": "Draw no bet: Man City",
+   "probability": 0.7511667233639434,
+   "category": "high-probability (75-85%)",
+   "interval": [
+    0.6809650531772081,
+    0.8149532058171619
+   ],
+   "reliability_score": 65.5,
+   "data_quality": 0.864,
+   "family_sd": 0.037954367064688514,
+   "n_families": 3,
+   "n_eff": 1.0243277848911652,
+   "model_probs": {
+    "poisson": 0.7355819902588644,
+    "dixon_coles": 0.7456004405302058,
+    "xg": 0.6662218453774634,
+    "elo": 0.7514579933058805
+   },
+   "odds": null,
+   "implied_probability": null,
+   "edge": null,
+   "value": false,
+   "backtest_support": "insufficient",
+   "backtest_detail": "only 44 backtest predictions in the 0.75-0.85 band for DNB",
+   "base_rate": 0.5826771653543307,
+   "warnings": [
+    "label not verified: only 44 backtest predictions in the 0.75-0.85 band for DNB"
+   ],
+   "components": {
+    "probability": 0.3779168084098586,
+    "history": 0.65,
+    "data_quality": 0.864,
+    "agreement": 0.6837136077942624,
+    "specificity": 1.0,
+    "injury_certainty": 0.4,
+    "interval": 0.5533728245334874
+   }
+  },
+  {
+   "sport": "football",
+   "league": "EPL",
+   "match_id": "fd-EPL-20261202-Hull-NottmForest",
+   "start_time": "2026-12-02T19:30:00+00:00",
+   "home": "Hull",
+   "away": "Nott'm Forest",
+   "market": "AH:away_+1.5",
+   "description": "Asian handicap: Nott'm Forest +1.5",
+   "probability": 0.8463542898420556,
+   "category": "high-probability (75-85%)",
+   "interval": [
+    0.8172910196313593,
+    0.8873136949200032
+   ],
+   "reliability_score": 65.3,
+   "data_quality": 0.863,
+   "family_sd": 0.06130530512722453,
+   "n_families": 3,
+   "n_eff": 1.0243277848911652,
+   "model_probs": {
+    "poisson": 0.8911083716925241,
+    "dixon_coles": 0.8989126030009035,
+    "xg": 0.8550244477031873,
+    "elo": 0.7498933156621371
+   },
+   "odds": null,
+   "implied_probability": null,
+   "edge": null,
+   "value": false,
+   "backtest_support": "supported",
+   "backtest_detail": "AH 0.75-0.85: backtest hit rate 80.5% (90% CI 77.1%-83.5%, n=415)",
+   "base_rate": 0.7519230769230769,
+   "warnings": [],
+   "components": {
+    "probability": 0.6158857246051391,
+    "history": 0.7724599662656463,
+    "data_quality": 0.863,
+    "agreement": 0.489122457273129,
+    "specificity": 0.6295414194598581,
+    "injury_certainty": 0.4,
+    "interval": 0.7665910823711869
+   }
+  },
+  {
+   "sport": "football",
+   "league": "EPL",
+   "match_id": "fd-EPL-20261202-Brentford-Arsenal",
+   "start_time": "2026-12-02T20:15:00+00:00",
+   "home": "Brentford",
+   "away": "Arsenal",
+   "market": "TEAM_OU:away_over_0.5",
+   "description": "Team goals: Arsenal over 0.5",
+   "probability": 0.7798518806138874,
+   "category": "high-probability (75-85%)",
+   "interval": [
+    0.7346556634831064,
+    0.8317463236715692
+   ],
+   "reliability_score": 65.1,
+   "data_quality": 0.864,
+   "family_sd": 0.017792460941066707,
+   "n_families": 3,
+   "n_eff": 1.0243277848911652,
+   "model_probs": {
+    "poisson": 0.7810888985814797,
+    "dixon_coles": 0.7814333990603507,
+    "xg": 0.7581856382541587,
+    "elo": 0.8017417868826529
+   },
+   "odds": null,
+   "implied_probability": null,
+   "edge": null,
+   "value": false,
+   "backtest_support": "supported",
+   "backtest_detail": "TEAM_OU 0.75-0.85: backtest hit rate 80.3% (90% CI 77.1%-83.2%, n=458)",
+   "base_rate": 0.7096153846153846,
+   "warnings": [],
+   "components": {
+    "probability": 0.44962970153471865,
+    "history": 0.799316219468253,
+    "data_quality": 0.864,
+    "agreement": 0.8517294921577774,
+    "specificity": 0.4682433066566853,
+    "injury_certainty": 0.4,
+    "interval": 0.6763644660384573
+   }
+  },
+  {
+   "sport": "football",
+   "league": "EPL",
+   "match_id": "fd-EPL-20261202-Newcastle-ManUnited",
    "start_time": "2026-12-02T20:15:00+00:00",
    "home": "Newcastle",
    "away": "Man United",
    "market": "TEAM_OU:home_over_0.5",
    "description": "Team goals: Newcastle over 0.5",
-   "probability": 0.8228193658368914,
+   "probability": 0.8292621638179862,
    "category": "high-probability (75-85%)",
    "interval": [
-    0.7785876547346123,
-    0.8713310008577709
+    0.7785758636439046,
+    0.8713139403403911
    ],
-   "reliability_score": 61.1,
+   "reliability_score": 64.1,
    "data_quality": 0.864,
-   "family_sd": 0.023482379993200766,
+   "family_sd": 0.023472373659242523,
    "n_families": 3,
    "n_eff": 1.0243277848911652,
    "model_probs": {
-    "poisson": 0.8469625754944756,
-    "dixon_coles": 0.8480156099417462,
-    "xg": 0.8334936100421975,
+    "poisson": 0.846950690301384,
+    "dixon_coles": 0.8479697771564326,
+    "xg": 0.8334928700388845,
     "elo": 0.792204674714466
    },
    "odds": null,
@@ -517,131 +519,221 @@
    "edge": null,
    "value": false,
    "backtest_support": "supported",
-   "backtest_detail": "TEAM_OU 0.75-0.85: backtest hit rate 78.7% (90% CI 75.3%-81.7%, n=446)",
+   "backtest_detail": "TEAM_OU 0.75-0.85: backtest hit rate 80.3% (90% CI 77.1%-83.2%, n=458)",
    "base_rate": 0.7673076923076924,
    "warnings": [],
    "components": {
-    "probability": 0.5570484145922285,
-    "history": 0.5958039599305321,
+    "probability": 0.5731554095449656,
+    "history": 0.6974187239864894,
     "data_quality": 0.864,
-    "agreement": 0.8043135000566602,
-    "specificity": 0.37007782352799373,
+    "agreement": 0.804396886172979,
+    "specificity": 0.4130298100686258,
     "injury_certainty": 0.4,
-    "interval": 0.6908555129228047
+    "interval": 0.6908730776783784
    }
   },
   {
    "sport": "football",
    "league": "EPL",
-   "match_id": "fd-E0-20261202-Brentford-Arsenal",
+   "match_id": "fd-EPL-20261202-AstonVilla-Everton",
    "start_time": "2026-12-02T20:15:00+00:00",
-   "home": "Brentford",
-   "away": "Arsenal",
-   "market": "TEAM_OU:home_over_0.5",
-   "description": "Team goals: Brentford over 0.5",
-   "probability": 0.6001245026292994,
-   "category": "minimum (60-65%)",
+   "home": "Aston Villa",
+   "away": "Everton",
+   "market": "DC:1X",
+   "description": "Double chance: Aston Villa or draw",
+   "probability": 0.7345841042092177,
+   "category": "preferred (65-75%)",
    "interval": [
-    0.6055736851735519,
-    0.6967602245540384
+    0.6655683748748508,
+    0.788315372172759
    ],
-   "reliability_score": 59.7,
+   "reliability_score": 63.1,
    "data_quality": 0.864,
-   "family_sd": 0.0214527392228628,
+   "family_sd": 0.007339565127593775,
    "n_families": 3,
    "n_eff": 1.0243277848911652,
    "model_probs": {
-    "poisson": 0.6383227948058761,
-    "dixon_coles": 0.6330418621201845,
-    "xg": 0.6581397759872065,
-    "elo": 0.6878632297417229
+    "poisson": 0.7294406962724731,
+    "dixon_coles": 0.7352283852036482,
+    "xg": 0.7281282163982732,
+    "elo": 0.745434268828506
    },
    "odds": null,
    "implied_probability": null,
    "edge": null,
    "value": false,
    "backtest_support": "supported",
-   "backtest_detail": "TEAM_OU 0.60-0.65: backtest hit rate 75.7% (90% CI 66.7%-82.9%, n=74)",
-   "base_rate": 0.7673076923076924,
+   "backtest_detail": "DC 0.65-0.75: backtest hit rate 71.5% (90% CI 68.1%-74.7%, n=499)",
+   "base_rate": 0.6942307692307692,
    "warnings": [],
    "components": {
-    "probability": 0.0003112565732485417,
-    "history": 0.5958039599305321,
+    "probability": 0.33646026052304434,
+    "history": 0.9155477043773592,
     "data_quality": 0.864,
-    "agreement": 0.82122717314281,
-    "specificity": 1.0,
+    "agreement": 0.9388369572700519,
+    "specificity": 0.26902223318965673,
     "injury_certainty": 0.4,
-    "interval": 0.6960448687317117
+    "interval": 0.5908433423403057
    }
   },
   {
    "sport": "football",
    "league": "EPL",
-   "match_id": "fd-E0-20261202-Hull-NottmForest",
+   "match_id": "fd-EPL-20261202-Hull-NottmForest",
+   "start_time": "2026-12-02T19:30:00+00:00",
+   "home": "Hull",
+   "away": "Nott'm Forest",
+   "market": "AH:home_+1.5",
+   "description": "Asian handicap: Hull +1.5",
+   "probability": 0.8317585907657652,
+   "category": "high-probability (75-85%)",
+   "interval": [
+    0.7663644175231273,
+    0.8787042356248737
+   ],
+   "reliability_score": 60.5,
+   "data_quality": 0.863,
+   "family_sd": 0.048076595634562666,
+   "n_families": 3,
+   "n_eff": 1.0243277848911652,
+   "model_probs": {
+    "poisson": 0.7838376145342171,
+    "dixon_coles": 0.77252975145689,
+    "xg": 0.8048682182345237,
+    "elo": 0.8905440678849443
+   },
+   "odds": null,
+   "implied_probability": null,
+   "edge": null,
+   "value": false,
+   "backtest_support": "supported",
+   "backtest_detail": "AH 0.75-0.85: backtest hit rate 80.5% (90% CI 77.1%-83.5%, n=415)",
+   "base_rate": 0.8826923076923077,
+   "warnings": [],
+   "components": {
+    "probability": 0.579396476914413,
+    "history": 0.7379910442279148,
+    "data_quality": 0.863,
+    "agreement": 0.5993617030453111,
+    "specificity": 0.3395581128436165,
+    "injury_certainty": 0.4,
+    "interval": 0.6255339396608456
+   }
+  },
+  {
+   "sport": "football",
+   "league": "EPL",
+   "match_id": "fd-EPL-20261202-Liverpool-Sunderland",
+   "start_time": "2026-12-02T19:30:00+00:00",
+   "home": "Liverpool",
+   "away": "Sunderland",
+   "market": "AH:away_+1.5",
+   "description": "Asian handicap: Sunderland +1.5",
+   "probability": 0.6166529704404986,
+   "category": "minimum (60-65%)",
+   "interval": [
+    0.5367238552027908,
+    0.6784657142875753
+   ],
+   "reliability_score": 60.0,
+   "data_quality": 0.864,
+   "family_sd": 0.03527983233313259,
+   "n_families": 3,
+   "n_eff": 1.0243277848911652,
+   "model_probs": {
+    "poisson": 0.5882596870233399,
+    "dixon_coles": 0.5804224354652798,
+    "xg": 0.6693848197083171,
+    "elo": 0.6150032046332451
+   },
+   "odds": null,
+   "implied_probability": null,
+   "edge": null,
+   "value": false,
+   "backtest_support": "supported",
+   "backtest_detail": "AH 0.60-0.65: backtest hit rate 72.2% (90% CI 64.7%-78.7%, n=108)",
+   "base_rate": 0.7519230769230769,
+   "warnings": [
+    "90% interval reaches 54% \u2013 below the minimum threshold"
+   ],
+   "components": {
+    "probability": 0.04163242610124657,
+    "history": 0.7724599662656463,
+    "data_quality": 0.864,
+    "agreement": 0.7060013972238951,
+    "specificity": 0.9018007098838554,
+    "injury_certainty": 0.4,
+    "interval": 0.5275271363840515
+   }
+  },
+  {
+   "sport": "football",
+   "league": "EPL",
+   "match_id": "fd-EPL-20261202-Hull-NottmForest",
    "start_time": "2026-12-02T19:30:00+00:00",
    "home": "Hull",
    "away": "Nott'm Forest",
    "market": "DC:X2",
    "description": "Double chance: Nott'm Forest or draw",
-   "probability": 0.6911102123817345,
+   "probability": 0.6912060675287963,
    "category": "preferred (65-75%)",
    "interval": [
-    0.611433570746649,
-    0.7225852536791548
+    0.6399595227772217,
+    0.763645212623796
    ],
-   "reliability_score": 59.1,
+   "reliability_score": 59.4,
    "data_quality": 0.863,
-   "family_sd": 0.0839582586059768,
+   "family_sd": 0.08394465123393642,
    "n_families": 3,
    "n_eff": 1.0243277848911652,
    "model_probs": {
-    "poisson": 0.7150782323305067,
-    "dixon_coles": 0.7340428463977993,
-    "xg": 0.6651896696629629,
-    "elo": 0.5249290802282568
+    "poisson": 0.7151003416502442,
+    "dixon_coles": 0.7339517655508092,
+    "xg": 0.6651880348537303,
+    "elo": 0.5249290802282567
    },
    "odds": null,
    "implied_probability": null,
    "edge": null,
    "value": false,
    "backtest_support": "supported",
-   "backtest_detail": "DC 0.65-0.75: backtest hit rate 71.5% (90% CI 68.6%-74.2%, n=719)",
+   "backtest_detail": "DC 0.65-0.75: backtest hit rate 71.5% (90% CI 68.1%-74.7%, n=499)",
    "base_rate": 0.573076923076923,
    "warnings": [],
    "components": {
-    "probability": 0.2277755309543364,
-    "history": 0.9089125659590598,
+    "probability": 0.22801516882199085,
+    "history": 0.9311586372884013,
     "data_quality": 0.863,
-    "agreement": 0.3003478449501933,
-    "specificity": 0.78688859536541,
+    "agreement": 0.3004612397171965,
+    "specificity": 0.7875276296791552,
     "injury_certainty": 0.4,
-    "interval": 0.6294943902249803
+    "interval": 0.5877143671780855
    }
   },
   {
    "sport": "football",
    "league": "EPL",
-   "match_id": "fd-E0-20261202-Newcastle-ManUnited",
+   "match_id": "fd-EPL-20261202-Newcastle-ManUnited",
    "start_time": "2026-12-02T20:15:00+00:00",
    "home": "Newcastle",
    "away": "Man United",
    "market": "TEAM_OU:away_over_0.5",
    "description": "Team goals: Man United over 0.5",
-   "probability": 0.7675269386022578,
+   "probability": 0.7550965150001614,
    "category": "high-probability (75-85%)",
    "interval": [
-    0.6954039081627688,
-    0.8194804839715886
+    0.6953995780723192,
+    0.8194660325684792
    ],
-   "reliability_score": 58.2,
+   "reliability_score": 58.1,
    "data_quality": 0.864,
-   "family_sd": 0.04092769188492932,
+   "family_sd": 0.04092687402467818,
    "n_families": 3,
    "n_eff": 1.0243277848911652,
    "model_probs": {
-    "poisson": 0.75439299135255,
-    "dixon_coles": 0.7553359887029929,
-    "xg": 0.8023960235065162,
+    "poisson": 0.7543858521708674,
+    "dixon_coles": 0.7553062503232214,
+    "xg": 0.8023946645848613,
     "elo": 0.7021893429435319
    },
    "odds": null,
@@ -649,221 +741,179 @@
    "edge": null,
    "value": false,
    "backtest_support": "supported",
-   "backtest_detail": "TEAM_OU 0.75-0.85: backtest hit rate 78.7% (90% CI 75.3%-81.7%, n=446)",
+   "backtest_detail": "TEAM_OU 0.75-0.85: backtest hit rate 80.3% (90% CI 77.1%-83.2%, n=458)",
    "base_rate": 0.7096153846153846,
    "warnings": [],
    "components": {
-    "probability": 0.41881734650564467,
-    "history": 0.7151956360862045,
+    "probability": 0.38774128750040354,
+    "history": 0.799316219468253,
     "data_quality": 0.864,
-    "agreement": 0.6589359009589224,
-    "specificity": 0.38607702657915466,
+    "agreement": 0.6589427164610151,
+    "specificity": 0.3032075358985117,
     "injury_certainty": 0.4,
-    "interval": 0.5864114139706006
+    "interval": 0.5864451516794669
    }
   },
   {
    "sport": "football",
    "league": "EPL",
-   "match_id": "fd-E0-20261202-Hull-NottmForest",
-   "start_time": "2026-12-02T19:30:00+00:00",
-   "home": "Hull",
-   "away": "Nott'm Forest",
-   "market": "TEAM_OU:away_over_0.5",
-   "description": "Team goals: Nott'm Forest over 0.5",
-   "probability": 0.7543565683787473,
-   "category": "high-probability (75-85%)",
-   "interval": [
-    0.6930879892699671,
-    0.8000148732216212
-   ],
-   "reliability_score": 57.3,
-   "data_quality": 0.863,
-   "family_sd": 0.03495075201248676,
-   "n_families": 3,
-   "n_eff": 1.0243277848911652,
-   "model_probs": {
-    "poisson": 0.7569267532012168,
-    "dixon_coles": 0.7639492361283033,
-    "xg": 0.7629896411037598,
-    "elo": 0.6877373051914489
-   },
-   "odds": null,
-   "implied_probability": null,
-   "edge": null,
-   "value": false,
-   "backtest_support": "supported",
-   "backtest_detail": "TEAM_OU 0.75-0.85: backtest hit rate 78.7% (90% CI 75.3%-81.7%, n=446)",
-   "base_rate": 0.7096153846153846,
-   "warnings": [],
-   "components": {
-    "probability": 0.38589142094686835,
-    "history": 0.7151956360862045,
-    "data_quality": 0.863,
-    "agreement": 0.708743733229277,
-    "specificity": 0.2982745584224178,
-    "injury_certainty": 0.4,
-    "interval": 0.643577053494486
-   }
-  },
-  {
-   "sport": "football",
-   "league": "EPL",
-   "match_id": "fd-E0-20261202-Chelsea-CrystalPalace",
+   "match_id": "fd-EPL-20261202-Chelsea-CrystalPalace",
    "start_time": "2026-12-02T19:30:00+00:00",
    "home": "Chelsea",
    "away": "Crystal Palace",
    "market": "AH:away_+1.5",
    "description": "Asian handicap: Crystal Palace +1.5",
-   "probability": 0.6864576898634815,
+   "probability": 0.6815889764594969,
    "category": "preferred (65-75%)",
    "interval": [
-    0.6063791811155359,
-    0.7410228242419115
+    0.606418938010333,
+    0.7410113855851268
    ],
-   "reliability_score": 53.8,
+   "reliability_score": 56.5,
    "data_quality": 0.864,
-   "family_sd": 0.037939401223449264,
+   "family_sd": 0.0379281167593139,
    "n_families": 3,
    "n_eff": 1.0243277848911652,
    "model_probs": {
-    "poisson": 0.6426979518608913,
-    "dixon_coles": 0.6398556674069877,
-    "xg": 0.7337561598759305,
-    "elo": 0.6943407514109843
+    "poisson": 0.6426716584951239,
+    "dixon_coles": 0.6399283056356142,
+    "xg": 0.7337568852836003,
+    "elo": 0.694340751410984
    },
    "odds": null,
    "implied_probability": null,
    "edge": null,
    "value": false,
    "backtest_support": "supported",
-   "backtest_detail": "AH 0.65-0.75: backtest hit rate 76.8% (90% CI 71.8%-81.2%, n=220)",
+   "backtest_detail": "AH 0.65-0.75: backtest hit rate 75.2% (90% CI 70.5%-79.3%, n=258)",
    "base_rate": 0.7519230769230769,
    "warnings": [],
    "components": {
-    "probability": 0.21614422465870392,
-    "history": 0.6455811537158991,
+    "probability": 0.2039724411487423,
+    "history": 0.7724599662656463,
     "data_quality": 0.864,
-    "agreement": 0.6838383231379228,
-    "specificity": 0.43643591373063584,
+    "agreement": 0.6839323603390508,
+    "specificity": 0.4688940030905335,
     "injury_certainty": 0.4,
-    "interval": 0.5511878562454148
+    "interval": 0.5513585080840205
    }
   },
   {
    "sport": "football",
    "league": "EPL",
-   "match_id": "fd-E0-20261202-Hull-NottmForest",
-   "start_time": "2026-12-02T19:30:00+00:00",
-   "home": "Hull",
-   "away": "Nott'm Forest",
-   "market": "TEAM_OU:home_over_0.5",
-   "description": "Team goals: Hull over 0.5",
-   "probability": 0.670247649122196,
-   "category": "preferred (65-75%)",
-   "interval": [
-    0.6572357727456639,
-    0.7508894087328215
-   ],
-   "reliability_score": 52.8,
-   "data_quality": 0.863,
-   "family_sd": 0.06176788807782692,
-   "n_families": 3,
-   "n_eff": 1.0243277848911652,
-   "model_probs": {
-    "poisson": 0.6568114765015195,
-    "dixon_coles": 0.6453425172782516,
-    "xg": 0.7214405542688955,
-    "elo": 0.8018217369327096
-   },
-   "odds": null,
-   "implied_probability": null,
-   "edge": null,
-   "value": false,
-   "backtest_support": "supported",
-   "backtest_detail": "TEAM_OU 0.65-0.75: backtest hit rate 69.8% (90% CI 65.9%-73.5%, n=388)",
-   "base_rate": 0.7673076923076924,
-   "warnings": [],
-   "components": {
-    "probability": 0.17561912280549014,
-    "history": 0.5958039599305321,
-    "data_quality": 0.863,
-    "agreement": 0.48526759935144237,
-    "specificity": 0.6470669545699755,
-    "injury_certainty": 0.4,
-    "interval": 0.6878212133761413
-   }
-  },
-  {
-   "sport": "football",
-   "league": "EPL",
-   "match_id": "fd-E0-20261202-AstonVilla-Everton",
+   "match_id": "fd-EPL-20261202-Newcastle-ManUnited",
    "start_time": "2026-12-02T20:15:00+00:00",
-   "home": "Aston Villa",
-   "away": "Everton",
-   "market": "DC:1X",
-   "description": "Double chance: Aston Villa or draw",
-   "probability": 0.7552115240025609,
+   "home": "Newcastle",
+   "away": "Man United",
+   "market": "1H_OU:over_0.5",
+   "description": "First-half goals: over 0.5",
+   "probability": 0.7614787749883928,
    "category": "high-probability (75-85%)",
    "interval": [
-    0.6655802497288742,
-    0.7883151192606637
+    0.717871040086097,
+    0.802557991917997
    ],
-   "reliability_score": 41.0,
+   "reliability_score": 49.6,
    "data_quality": 0.864,
-   "family_sd": 0.007338424770719376,
+   "family_sd": 0.031686649708330204,
    "n_families": 3,
    "n_eff": 1.0243277848911652,
    "model_probs": {
-    "poisson": 0.729446834374527,
-    "dixon_coles": 0.7352364609881421,
-    "xg": 0.7281288959744328,
-    "elo": 0.745434268828506
+    "poisson": 0.7723785153917394,
+    "dixon_coles": 0.7734505361424926,
+    "xg": 0.7861769550996008,
+    "elo": 0.7133316238853697
    },
    "odds": null,
    "implied_probability": null,
    "edge": null,
    "value": false,
-   "backtest_support": "not supported",
-   "backtest_detail": "DC 0.75-0.85: backtest hit rate only 75.9% (90% CI 71.2%-80.0%, n=253)",
-   "base_rate": 0.6942307692307692,
+   "backtest_support": "insufficient",
+   "backtest_detail": "only 47 backtest predictions in the 0.75-0.85 band for 1H_OU",
+   "base_rate": 0.7038461538461539,
    "warnings": [
-    "WARNING \u2013 historical performance does not support this confidence label: DC 0.75-0.85: backtest hit rate only 75.9% (90% CI 71.2%-80.0%, n=253)"
+    "label not verified: only 47 backtest predictions in the 0.75-0.85 band for 1H_OU"
    ],
    "components": {
-    "probability": 0.3880288100064022,
-    "history": 0.4096929108357267,
+    "probability": 0.403696937470982,
+    "history": 0.20780738645788263,
     "data_quality": 0.864,
-    "agreement": 0.9388464602440052,
-    "specificity": 0.40653836514527775,
+    "agreement": 0.735944585763915,
+    "specificity": 0.3842174742815926,
     "injury_certainty": 0.4,
-    "interval": 0.5908837682273684
+    "interval": 0.7177101605603333
    }
   },
   {
    "sport": "football",
    "league": "EPL",
-   "match_id": "fd-E0-20261202-AstonVilla-Everton",
+   "match_id": "fd-EPL-20261202-Chelsea-CrystalPalace",
+   "start_time": "2026-12-02T19:30:00+00:00",
+   "home": "Chelsea",
+   "away": "Crystal Palace",
+   "market": "1H_OU:over_0.5",
+   "description": "First-half goals: over 0.5",
+   "probability": 0.7511755191390475,
+   "category": "high-probability (75-85%)",
+   "interval": [
+    0.7120418418817501,
+    0.791217239626408
+   ],
+   "reliability_score": 49.0,
+   "data_quality": 0.864,
+   "family_sd": 0.02473662428654743,
+   "n_families": 3,
+   "n_eff": 1.0243277848911652,
+   "model_probs": {
+    "poisson": 0.7752859486752663,
+    "dixon_coles": 0.7765297711532306,
+    "xg": 0.743988636436492,
+    "elo": 0.7153963831150192
+   },
+   "odds": null,
+   "implied_probability": null,
+   "edge": null,
+   "value": false,
+   "backtest_support": "insufficient",
+   "backtest_detail": "only 47 backtest predictions in the 0.75-0.85 band for 1H_OU",
+   "base_rate": 0.7038461538461539,
+   "warnings": [
+    "label not verified: only 47 backtest predictions in the 0.75-0.85 band for 1H_OU"
+   ],
+   "components": {
+    "probability": 0.3779387978476187,
+    "history": 0.20780738645788263,
+    "data_quality": 0.864,
+    "agreement": 0.7938614642787714,
+    "specificity": 0.31552910195262374,
+    "injury_certainty": 0.4,
+    "interval": 0.7360820075178071
+   }
+  },
+  {
+   "sport": "football",
+   "league": "EPL",
+   "match_id": "fd-EPL-20261202-AstonVilla-Everton",
    "start_time": "2026-12-02T20:15:00+00:00",
    "home": "Aston Villa",
    "away": "Everton",
    "market": "DNB:home",
    "description": "Draw no bet: Aston Villa",
-   "probability": 0.6562942096027394,
+   "probability": 0.6563384818414102,
    "category": "preferred (65-75%)",
    "interval": [
-    0.550521674082328,
-    0.7183885522628751
+    0.5429507586950841,
+    0.7469181493847705
    ],
-   "reliability_score": 38.2,
+   "reliability_score": 37.6,
    "data_quality": 0.864,
-   "family_sd": 0.008821377888525274,
+   "family_sd": 0.008826669961457081,
    "n_families": 3,
    "n_eff": 1.0243277848911652,
    "model_probs": {
-    "poisson": 0.6325316826685325,
-    "dixon_coles": 0.6351960455525957,
-    "xg": 0.6438043651048876,
+    "poisson": 0.6325245160297397,
+    "dixon_coles": 0.6351774920590132,
+    "xg": 0.643803345299986,
     "elo": 0.6555491239164652
    },
    "odds": null,
@@ -871,66 +921,20 @@
    "edge": null,
    "value": false,
    "backtest_support": "not supported",
-   "backtest_detail": "DNB 0.65-0.75: backtest hit rate only 70.6% (90% CI 63.0%-77.2%, n=109)",
+   "backtest_detail": "DNB 0.65-0.75: backtest hit rate only 71.0% (90% CI 63.4%-77.7%, n=107)",
    "base_rate": 0.5826771653543307,
    "warnings": [
-    "90% interval reaches 55% \u2013 below the minimum threshold",
-    "WARNING \u2013 historical performance does not support this confidence label: DNB 0.65-0.75: backtest hit rate only 70.6% (90% CI 63.0%-77.2%, n=109)"
+    "90% interval reaches 54% \u2013 below the minimum threshold",
+    "WARNING \u2013 historical performance does not support this confidence label: DNB 0.65-0.75: backtest hit rate only 71.0% (90% CI 63.4%-77.7%, n=107)"
    ],
    "components": {
-    "probability": 0.14073552400684863,
+    "probability": 0.14084620460352554,
     "history": 0.5,
     "data_quality": 0.864,
-    "agreement": 0.9264885175956227,
-    "specificity": 0.49078029498939174,
+    "agreement": 0.9264444169878576,
+    "specificity": 0.4910754432471968,
     "injury_certainty": 0.4,
-    "interval": 0.44044373939817616
-   }
-  },
-  {
-   "sport": "football",
-   "league": "EPL",
-   "match_id": "fd-E0-20261202-Newcastle-ManUnited",
-   "start_time": "2026-12-02T20:15:00+00:00",
-   "home": "Newcastle",
-   "away": "Man United",
-   "market": "1H_OU:over_0.5",
-   "description": "First-half goals: over 0.5",
-   "probability": 0.7712742151674256,
-   "category": "high-probability (75-85%)",
-   "interval": [
-    0.7178815775759256,
-    0.8025751300620896
-   ],
-   "reliability_score": 32.9,
-   "data_quality": 0.864,
-   "family_sd": 0.03169162357993025,
-   "n_families": 3,
-   "n_eff": 1.0243277848911652,
-   "model_probs": {
-    "poisson": 0.7723895450330314,
-    "dixon_coles": 0.7734940212467167,
-    "xg": 0.7861780383205053,
-    "elo": 0.7133316238853697
-   },
-   "odds": null,
-   "implied_probability": null,
-   "edge": null,
-   "value": false,
-   "backtest_support": "not supported",
-   "backtest_detail": "1H_OU 0.75-0.85: backtest hit rate only 73.8% (90% CI 66.9%-79.7%, n=126)",
-   "base_rate": 0.7038461538461539,
-   "warnings": [
-    "WARNING \u2013 historical performance does not support this confidence label: 1H_OU 0.75-0.85: backtest hit rate only 73.8% (90% CI 66.9%-79.7%, n=126)"
-   ],
-   "components": {
-    "probability": 0.42818553791856395,
-    "history": 0.047825005317732594,
-    "data_quality": 0.864,
-    "agreement": 0.7359031368339146,
-    "specificity": 0.44952040880847777,
-    "injury_certainty": 0.4,
-    "interval": 0.7176881583794534
+    "interval": 0.32010869770104533
    }
   }
  ],
@@ -938,17 +942,17 @@
   {
    "sport": "football",
    "league": "EPL",
-   "match_id": "fd-E0-20261202-Chelsea-CrystalPalace",
+   "match_id": "fd-EPL-20261202-Chelsea-CrystalPalace",
    "start_time": "2026-12-02T19:30:00+00:00",
    "home": "Chelsea",
    "away": "Crystal Palace",
    "expected": {
-    "goals_home": 1.9256782825374341,
-    "goals_away": 1.1624191997320241,
-    "total_goals": 3.0880974822694585,
+    "goals_home": 1.925569741687824,
+    "goals_away": 1.162335449381226,
+    "total_goals": 3.0879051910690496,
     "most_likely_score": "1-1",
-    "most_likely_score_prob": 0.10625853586491653,
-    "lambda_log_sd": 0.10574253385256668
+    "most_likely_score_prob": 0.10626461613195307,
+    "lambda_log_sd": 0.10570620129151508
    },
    "data_quality": 0.864,
    "notes": []
@@ -956,17 +960,17 @@
   {
    "sport": "football",
    "league": "EPL",
-   "match_id": "fd-E0-20261202-Hull-NottmForest",
+   "match_id": "fd-EPL-20261202-Hull-NottmForest",
    "start_time": "2026-12-02T19:30:00+00:00",
    "home": "Hull",
    "away": "Nott'm Forest",
    "expected": {
-    "goals_home": 1.230617849704525,
-    "goals_away": 1.360055623722849,
-    "total_goals": 2.590673473427374,
+    "goals_home": 1.2306932634877386,
+    "goals_away": 1.3600515907404302,
+    "total_goals": 2.590744854228169,
     "most_likely_score": "1-1",
-    "most_likely_score_prob": 0.13065416736388683,
-    "lambda_log_sd": 0.09621763107149588
+    "most_likely_score_prob": 0.13065159121404607,
+    "lambda_log_sd": 0.096200902297901
    },
    "data_quality": 0.863,
    "notes": []
@@ -974,17 +978,17 @@
   {
    "sport": "football",
    "league": "EPL",
-   "match_id": "fd-E0-20261202-Liverpool-Sunderland",
+   "match_id": "fd-EPL-20261202-Liverpool-Sunderland",
    "start_time": "2026-12-02T19:30:00+00:00",
    "home": "Liverpool",
    "away": "Sunderland",
    "expected": {
-    "goals_home": 1.9360735461005376,
-    "goals_away": 0.8103936347963575,
-    "total_goals": 2.7464671808968952,
+    "goals_home": 1.9361089410436672,
+    "goals_away": 0.8104371696102257,
+    "total_goals": 2.7465461106538926,
     "most_likely_score": "2-0",
-    "most_likely_score_prob": 0.12023774966185702,
-    "lambda_log_sd": 0.10801084923704973
+    "most_likely_score_prob": 0.1202326558476789,
+    "lambda_log_sd": 0.10799043882952648
    },
    "data_quality": 0.864,
    "notes": []
@@ -992,17 +996,17 @@
   {
    "sport": "football",
    "league": "EPL",
-   "match_id": "fd-E0-20261202-ManCity-Leeds",
+   "match_id": "fd-EPL-20261202-ManCity-Leeds",
    "start_time": "2026-12-02T19:30:00+00:00",
    "home": "Man City",
    "away": "Leeds",
    "expected": {
-    "goals_home": 1.776876308551373,
-    "goals_away": 1.0065343985392703,
-    "total_goals": 2.7834107070906433,
+    "goals_home": 1.7768608169721225,
+    "goals_away": 1.0065754940039258,
+    "total_goals": 2.7834363109760485,
     "most_likely_score": "1-1",
-    "most_likely_score_prob": 0.11513982537063819,
-    "lambda_log_sd": 0.08522976969582574
+    "most_likely_score_prob": 0.115139808613063,
+    "lambda_log_sd": 0.08522510722468328
    },
    "data_quality": 0.864,
    "notes": []
@@ -1010,17 +1014,17 @@
   {
    "sport": "football",
    "league": "EPL",
-   "match_id": "fd-E0-20261202-AstonVilla-Everton",
+   "match_id": "fd-EPL-20261202-AstonVilla-Everton",
    "start_time": "2026-12-02T20:15:00+00:00",
    "home": "Aston Villa",
    "away": "Everton",
    "expected": {
-    "goals_home": 1.561946140173313,
-    "goals_away": 1.1091437648705247,
-    "total_goals": 2.6710899050438375,
+    "goals_home": 1.561909035236635,
+    "goals_away": 1.1091344862966503,
+    "total_goals": 2.671043521533285,
     "most_likely_score": "1-1",
-    "most_likely_score_prob": 0.12478808164062065,
-    "lambda_log_sd": 0.10893802298046455
+    "most_likely_score_prob": 0.12478903141821975,
+    "lambda_log_sd": 0.10894829674724554
    },
    "data_quality": 0.864,
    "notes": []
@@ -1028,17 +1032,17 @@
   {
    "sport": "football",
    "league": "EPL",
-   "match_id": "fd-E0-20261202-Bournemouth-Brighton",
+   "match_id": "fd-EPL-20261202-Bournemouth-Brighton",
    "start_time": "2026-12-02T20:15:00+00:00",
    "home": "Bournemouth",
    "away": "Brighton",
    "expected": {
-    "goals_home": 1.5533539955890092,
-    "goals_away": 1.313706645294875,
-    "total_goals": 2.867060640883884,
+    "goals_home": 1.553251796194813,
+    "goals_away": 1.3136380090014734,
+    "total_goals": 2.866889805196286,
     "most_likely_score": "1-1",
-    "most_likely_score_prob": 0.12083119591268958,
-    "lambda_log_sd": 0.09086108849723205
+    "most_likely_score_prob": 0.12083677140768033,
+    "lambda_log_sd": 0.0908732863451702
    },
    "data_quality": 0.864,
    "notes": []
@@ -1046,17 +1050,17 @@
   {
    "sport": "football",
    "league": "EPL",
-   "match_id": "fd-E0-20261202-Brentford-Arsenal",
+   "match_id": "fd-EPL-20261202-Brentford-Arsenal",
    "start_time": "2026-12-02T20:15:00+00:00",
    "home": "Brentford",
    "away": "Arsenal",
    "expected": {
-    "goals_home": 1.0624431053663177,
-    "goals_away": 1.5177288552432804,
-    "total_goals": 2.580171960609598,
+    "goals_home": 1.062442831257099,
+    "goals_away": 1.5177553633376732,
+    "total_goals": 2.5801981945947725,
     "most_likely_score": "1-1",
-    "most_likely_score_prob": 0.12720499278395025,
-    "lambda_log_sd": 0.09179531144547123
+    "most_likely_score_prob": 0.12720299858120815,
+    "lambda_log_sd": 0.0917942221294739
    },
    "data_quality": 0.864,
    "notes": []
@@ -1064,17 +1068,17 @@
   {
    "sport": "football",
    "league": "EPL",
-   "match_id": "fd-E0-20261202-Newcastle-ManUnited",
+   "match_id": "fd-EPL-20261202-Newcastle-ManUnited",
    "start_time": "2026-12-02T20:15:00+00:00",
    "home": "Newcastle",
    "away": "Man United",
    "expected": {
-    "goals_home": 1.77654488894373,
-    "goals_away": 1.4037039731652967,
-    "total_goals": 3.1802488621090266,
+    "goals_home": 1.7764543264767492,
+    "goals_away": 1.40366492358481,
+    "total_goals": 3.1801192500615594,
     "most_likely_score": "1-1",
-    "most_likely_score_prob": 0.10795604384437887,
-    "lambda_log_sd": 0.11341179835706465
+    "most_likely_score_prob": 0.10796081155430474,
+    "lambda_log_sd": 0.1134009749416785
    },
    "data_quality": 0.864,
    "notes": []

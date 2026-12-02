@@ -93,3 +93,24 @@ def test_report_generation(tmp_path):
     md = paths["markdown"].read_text()
     assert "No prediction met the reliability filters" in md and "example limitation" in md
     assert paths["html"].read_text().startswith("<!doctype html>")
+
+
+def test_odds_api_mapping_offline(monkeypatch):
+    """The Odds API cannot be called without a key; check the mapping on a mocked payload."""
+    from src.data_collection import optional_apis
+    from src.research.agent import ResearchAgent, ScanResult
+    rows = [
+        {"event_id": "e", "commence_time": "", "home": "Boston Celtics", "away": "New York Knicks", "market": "h2h",
+         "outcome": "Boston Celtics", "point": np.nan, "price_median": 1.5, "price_best": 1.55, "n_books": 5},
+        {"event_id": "e", "commence_time": "", "home": "Boston Celtics", "away": "New York Knicks", "market": "spreads",
+         "outcome": "Boston Celtics", "point": -5.5, "price_median": 1.91, "price_best": 1.95, "n_books": 5},
+        {"event_id": "e", "commence_time": "", "home": "Boston Celtics", "away": "New York Knicks", "market": "totals",
+         "outcome": "Over", "point": 221.5, "price_median": 1.9, "price_best": 1.95, "n_books": 5},
+    ]
+    monkeypatch.setattr(optional_apis.OddsApi, "enabled", property(lambda self: True))
+    monkeypatch.setattr(optional_apis.OddsApi, "odds", lambda self, k, m: (pd.DataFrame(rows), {"source": "mock"}))
+    fx = pd.DataFrame([{"game_id": "g1", "home": "Boston Celtics", "away": "New York Knicks",
+                        "spread_line": np.nan, "total_line": np.nan}])
+    prices = ResearchAgent(verbose=False)._odds_api_prices("basketball", "NBA", fx, ScanResult("x"))
+    assert prices["g1"] == {"ML:home": 1.5, "SPREAD:home_-5.5": 1.91, "TOTAL:over_221.5": 1.9}
+    assert fx.loc[0, "spread_line"] == -5.5 and fx.loc[0, "total_line"] == 221.5

@@ -82,3 +82,15 @@ def test_validators_drop_and_blank_not_invent():
     y = out[out["home"] == "Y"].iloc[0]
     assert np.isnan(y["hthg"]) and np.isnan(y["odds_h"]) and y["fthg"] == 3
     assert any("half-time" in m for m in rep.messages())
+
+
+def test_fixture_and_result_ids_match():
+    """Regression: fixtures.csv rows (division code E0) must get the same id as
+    the results file (league code EPL), otherwise predictions never settle."""
+    import pandas as pd
+    res = football_data_uk.parse_csv(FD_SAMPLE, "EPL", "2627", "u", "t")
+    fx = football_data_uk.parse_csv(FD_SAMPLE, "E0", "", "u", "t")
+    fx["league"] = "EPL"
+    fx["match_id"] = football_data_uk.make_match_ids(fx)
+    assert list(fx["match_id"]) == list(res["match_id"])
+    assert res["match_id"].iloc[0] == "fd-EPL-20260821-Arsenal-Coventry"
