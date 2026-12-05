@@ -1,0 +1,525 @@
+{
+ "target_date": "2026-12-07",
+ "started_at": "2026-12-05T13:33:40.187758+00:00",
+ "finished_at": "2026-12-05T13:34:15.581824+00:00",
+ "disclaimer": "Probabilities are model estimates, not guarantees. Categories (60/65/75/85%) are filters. Backtests show these models roughly match \u2013 and on some markets trail \u2013 bookmaker prices; no long-run profit is implied. Bet responsibly and only with money you can afford to lose.",
+ "steps": [
+  {
+   "time": "2026-12-05T13:33:40.187802+00:00",
+   "step": "1-fixtures",
+   "detail": "football: looking for fixtures on 2026-12-07 in EPL, LALIGA, SERIEA, BUNDES"
+  },
+  {
+   "time": "2026-12-05T13:33:41.202801+00:00",
+   "step": "1-fixtures",
+   "detail": "football: 3 fixtures in 2 competitions"
+  },
+  {
+   "time": "2026-12-05T13:33:41.203844+00:00",
+   "step": "2/3-history",
+   "detail": "LALIGA: loading results/statistics history"
+  },
+  {
+   "time": "2026-12-05T13:33:41.798400+00:00",
+   "step": "5/6-form+strength",
+   "detail": "LALIGA: fitting Poisson, Dixon-Coles, xG, Elo and ML models"
+  },
+  {
+   "time": "2026-12-05T13:33:46.680084+00:00",
+   "step": "7/8/9-models",
+   "detail": "LALIGA: 1 matches priced in 5s"
+  },
+  {
+   "time": "2026-12-05T13:33:54.246669+00:00",
+   "step": "2/3-history",
+   "detail": "SERIEA: loading results/statistics history"
+  },
+  {
+   "time": "2026-12-05T13:33:54.602065+00:00",
+   "step": "5/6-form+strength",
+   "detail": "SERIEA: fitting Poisson, Dixon-Coles, xG, Elo and ML models"
+  },
+  {
+   "time": "2026-12-05T13:33:59.478013+00:00",
+   "step": "7/8/9-models",
+   "detail": "SERIEA: 2 matches priced in 5s"
+  },
+  {
+   "time": "2026-12-05T13:34:15.579442+00:00",
+   "step": "10-rank",
+   "detail": "ranking opportunities"
+  },
+  {
+   "time": "2026-12-05T13:34:15.581806+00:00",
+   "step": "10-rank",
+   "detail": "9 opportunities passed the filters (min probability 60%, min data quality 60%)"
+  }
+ ],
+ "limitations": [],
+ "opportunities": [
+  {
+   "sport": "football",
+   "league": "LALIGA",
+   "match_id": "fd-LALIGA-20261207-Sevilla-Malaga",
+   "start_time": "2026-12-07T20:00:00+00:00",
+   "home": "Sevilla",
+   "away": "Malaga",
+   "market": "AH:home_+1.5",
+   "description": "Asian handicap: Sevilla +1.5",
+   "probability": 0.9351986034699807,
+   "category": "very-high-probability (85%+)",
+   "interval": [
+    0.9040396179604401,
+    0.9537529548475221
+   ],
+   "reliability_score": 77.7,
+   "data_quality": 0.866,
+   "family_sd": 0.009486042288012477,
+   "n_families": 3,
+   "n_eff": 1.0351966873706004,
+   "model_probs": {
+    "poisson": 0.9159786409059264,
+    "dixon_coles": 0.9207464152519058,
+    "xg": 0.9093261491661166,
+    "elo": 0.8953482151174061
+   },
+   "odds": null,
+   "implied_probability": null,
+   "edge": null,
+   "value": false,
+   "backtest_support": "supported",
+   "backtest_detail": "AH 0.85-1.00: backtest hit rate 93.0% (90% CI 91.1%-94.6%, n=574)",
+   "base_rate": 0.8756855575868373,
+   "warnings": [],
+   "components": {
+    "probability": 0.8379965086749519,
+    "history": 1.0,
+    "data_quality": 0.866,
+    "agreement": 0.9209496475998961,
+    "specificity": 0.39675363922095624,
+    "injury_certainty": 0.4,
+    "interval": 0.8342888770430599
+   }
+  },
+  {
+   "sport": "football",
+   "league": "SERIEA",
+   "match_id": "fd-SERIEA-20261207-Fiorentina-Cagliari",
+   "start_time": "2026-12-07T19:45:00+00:00",
+   "home": "Fiorentina",
+   "away": "Cagliari",
+   "market": "AH:home_+1.5",
+   "description": "Asian handicap: Fiorentina +1.5",
+   "probability": 0.8873978533864547,
+   "category": "very-high-probability (85%+)",
+   "interval": [
+    0.8439355967724276,
+    0.9147397292299537
+   ],
+   "reliability_score": 73.6,
+   "data_quality": 0.865,
+   "family_sd": 0.00981852193957011,
+   "n_families": 3,
+   "n_eff": 1.0301313417460727,
+   "model_probs": {
+    "poisson": 0.9007085104216914,
+    "dixon_coles": 0.9010684857546447,
+    "xg": 0.8852128220194646,
+    "elo": 0.8772652757878017
+   },
+   "odds": null,
+   "implied_probability": null,
+   "edge": null,
+   "value": false,
+   "backtest_support": "supported",
+   "backtest_detail": "AH 0.85-1.00: backtest hit rate 94.1% (90% CI 92.4%-95.5%, n=648)",
+   "base_rate": 0.837037037037037,
+   "warnings": [],
+   "components": {
+    "probability": 0.7184946334661368,
+    "history": 0.9824840599833147,
+    "data_quality": 0.865,
+    "agreement": 0.9181789838369158,
+    "specificity": 0.33573877566278465,
+    "injury_certainty": 0.4,
+    "interval": 0.7639862251415794
+   }
+  },
+  {
+   "sport": "football",
+   "league": "SERIEA",
+   "match_id": "fd-SERIEA-20261207-Venezia-Sassuolo",
+   "start_time": "2026-12-07T17:30:00+00:00",
+   "home": "Venezia",
+   "away": "Sassuolo",
+   "market": "AH:home_+1.5",
+   "description": "Asian handicap: Venezia +1.5",
+   "probability": 0.8805036632348837,
+   "category": "very-high-probability (85%+)",
+   "interval": [
+    0.8201735319190676,
+    0.9166910774935236
+   ],
+   "reliability_score": 70.8,
+   "data_quality": 0.865,
+   "family_sd": 0.020434225071499224,
+   "n_families": 3,
+   "n_eff": 1.0301313417460727,
+   "model_probs": {
+    "poisson": 0.857425533789971,
+    "dixon_coles": 0.8543519687845842,
+    "xg": 0.9052672863539211,
+    "elo": 0.8872362348264866
+   },
+   "odds": null,
+   "implied_probability": null,
+   "edge": null,
+   "value": false,
+   "backtest_support": "supported",
+   "backtest_detail": "AH 0.85-1.00: backtest hit rate 94.1% (90% CI 92.4%-95.5%, n=648)",
+   "base_rate": 0.837037037037037,
+   "warnings": [],
+   "components": {
+    "probability": 0.7012591580872093,
+    "history": 0.9824840599833147,
+    "data_quality": 0.865,
+    "agreement": 0.8297147910708398,
+    "specificity": 0.2897775079856446,
+    "injury_certainty": 0.4,
+    "interval": 0.6782748480851466
+   }
+  },
+  {
+   "sport": "football",
+   "league": "LALIGA",
+   "match_id": "fd-LALIGA-20261207-Sevilla-Malaga",
+   "start_time": "2026-12-07T20:00:00+00:00",
+   "home": "Sevilla",
+   "away": "Malaga",
+   "market": "DC:1X",
+   "description": "Double chance: Sevilla or draw",
+   "probability": 0.7946524432990403,
+   "category": "high-probability (75-85%)",
+   "interval": [
+    0.7391425772413105,
+    0.8387542685419531
+   ],
+   "reliability_score": 70.1,
+   "data_quality": 0.866,
+   "family_sd": 0.02943450267514049,
+   "n_families": 4,
+   "n_eff": 1.114012184508268,
+   "model_probs": {
+    "poisson": 0.7784180994022657,
+    "dixon_coles": 0.7890171434085425,
+    "xg": 0.7615509125629807,
+    "elo": 0.7657785385563503,
+    "logistic": 0.8970000757010743,
+    "random_forest": 0.8055071980075166,
+    "xgboost": 0.8588613271713257,
+    "lightgbm": 0.8541384786067997
+   },
+   "odds": null,
+   "implied_probability": null,
+   "edge": null,
+   "value": false,
+   "backtest_support": "supported",
+   "backtest_detail": "DC 0.75-0.85: backtest hit rate 80.7% (90% CI 77.1%-83.9%, n=358)",
+   "base_rate": 0.7074954296160878,
+   "warnings": [],
+   "components": {
+    "probability": 0.48663110824760075,
+    "history": 1.0,
+    "data_quality": 0.866,
+    "agreement": 0.7547124777071625,
+    "specificity": 0.5810467578863499,
+    "injury_certainty": 0.4,
+    "interval": 0.6679610289978579
+   }
+  },
+  {
+   "sport": "football",
+   "league": "SERIEA",
+   "match_id": "fd-SERIEA-20261207-Fiorentina-Cagliari",
+   "start_time": "2026-12-07T19:45:00+00:00",
+   "home": "Fiorentina",
+   "away": "Cagliari",
+   "market": "TEAM_OU:home_over_0.5",
+   "description": "Team goals: Fiorentina over 0.5",
+   "probability": 0.7834303407199973,
+   "category": "high-probability (75-85%)",
+   "interval": [
+    0.7347328689251336,
+    0.8251122930324171
+   ],
+   "reliability_score": 66.7,
+   "data_quality": 0.865,
+   "family_sd": 0.01784690786078637,
+   "n_families": 3,
+   "n_eff": 1.0301313417460727,
+   "model_probs": {
+    "poisson": 0.7698728755357793,
+    "dixon_coles": 0.7706253937042625,
+    "xg": 0.8115753712816145,
+    "elo": 0.7785303169458581
+   },
+   "odds": null,
+   "implied_probability": null,
+   "edge": null,
+   "value": false,
+   "backtest_support": "supported",
+   "backtest_detail": "TEAM_OU 0.75-0.85: backtest hit rate 82.2% (90% CI 78.5%-85.3%, n=342)",
+   "base_rate": 0.7222222222222222,
+   "warnings": [],
+   "components": {
+    "probability": 0.4585758517999933,
+    "history": 0.9099117056829399,
+    "data_quality": 0.865,
+    "agreement": 0.8512757678267803,
+    "specificity": 0.40805412331850055,
+    "injury_certainty": 0.4,
+    "interval": 0.6987352529757216
+   }
+  },
+  {
+   "sport": "football",
+   "league": "SERIEA",
+   "match_id": "fd-SERIEA-20261207-Venezia-Sassuolo",
+   "start_time": "2026-12-07T17:30:00+00:00",
+   "home": "Venezia",
+   "away": "Sassuolo",
+   "market": "TEAM_OU:home_over_0.5",
+   "description": "Team goals: Venezia over 0.5",
+   "probability": 0.8082127426933067,
+   "category": "high-probability (75-85%)",
+   "interval": [
+    0.7525187099258777,
+    0.8542275115745173
+   ],
+   "reliability_score": 66.6,
+   "data_quality": 0.865,
+   "family_sd": 0.047449829174712826,
+   "n_families": 3,
+   "n_eff": 1.0301313417460727,
+   "model_probs": {
+    "poisson": 0.7842401852244181,
+    "dixon_coles": 0.7792661335199097,
+    "xg": 0.884886332688253,
+    "elo": 0.7870454418684003
+   },
+   "odds": null,
+   "implied_probability": null,
+   "edge": null,
+   "value": false,
+   "backtest_support": "supported",
+   "backtest_detail": "TEAM_OU 0.75-0.85: backtest hit rate 82.2% (90% CI 78.5%-85.3%, n=342)",
+   "base_rate": 0.7222222222222222,
+   "warnings": [],
+   "components": {
+    "probability": 0.5205318567332667,
+    "history": 0.9099117056829399,
+    "data_quality": 0.865,
+    "agreement": 0.6045847568773931,
+    "specificity": 0.5732701364738965,
+    "injury_certainty": 0.4,
+    "interval": 0.6609706611712013
+   }
+  },
+  {
+   "sport": "football",
+   "league": "SERIEA",
+   "match_id": "fd-SERIEA-20261207-Venezia-Sassuolo",
+   "start_time": "2026-12-07T17:30:00+00:00",
+   "home": "Venezia",
+   "away": "Sassuolo",
+   "market": "DC:1X",
+   "description": "Double chance: Venezia or draw",
+   "probability": 0.7358921239375804,
+   "category": "preferred (65-75%)",
+   "interval": [
+    0.6516061424785696,
+    0.7987584650123055
+   ],
+   "reliability_score": 65.3,
+   "data_quality": 0.865,
+   "family_sd": 0.03823798053907898,
+   "n_families": 4,
+   "n_eff": 1.1421636863332976,
+   "model_probs": {
+    "poisson": 0.6739654927237221,
+    "dixon_coles": 0.6747292730547726,
+    "xg": 0.7718233368023677,
+    "elo": 0.7578158513014639,
+    "logistic": 0.7942447299573067,
+    "random_forest": 0.7461718638606826,
+    "xgboost": 0.7541117072105408,
+    "lightgbm": 0.7504298511493579
+   },
+   "odds": null,
+   "implied_probability": null,
+   "edge": null,
+   "value": false,
+   "backtest_support": "supported",
+   "backtest_detail": "DC 0.65-0.75: backtest hit rate 73.6% (90% CI 70.7%-76.3%, n=667)",
+   "base_rate": 0.6481481481481481,
+   "warnings": [],
+   "components": {
+    "probability": 0.3397303098439511,
+    "history": 1.0,
+    "data_quality": 0.865,
+    "agreement": 0.6813501621743419,
+    "specificity": 0.5849598385962151,
+    "injury_certainty": 0.4,
+    "interval": 0.5094922582208803
+   }
+  },
+  {
+   "sport": "football",
+   "league": "SERIEA",
+   "match_id": "fd-SERIEA-20261207-Fiorentina-Cagliari",
+   "start_time": "2026-12-07T19:45:00+00:00",
+   "home": "Fiorentina",
+   "away": "Cagliari",
+   "market": "DC:1X",
+   "description": "Double chance: Fiorentina or draw",
+   "probability": 0.7219712902052708,
+   "category": "preferred (65-75%)",
+   "interval": [
+    0.6568238427072302,
+    0.7714507426684123
+   ],
+   "reliability_score": 64.7,
+   "data_quality": 0.865,
+   "family_sd": 0.030658463061864302,
+   "n_families": 4,
+   "n_eff": 1.1421636863332976,
+   "model_probs": {
+    "poisson": 0.7330489402361389,
+    "dixon_coles": 0.7403670133818168,
+    "xg": 0.7204108983488703,
+    "elo": 0.7399789299958455,
+    "logistic": 0.8388567557257142,
+    "random_forest": 0.6921290384043111,
+    "xgboost": 0.6357362270355225,
+    "lightgbm": 0.5768449559919832
+   },
+   "odds": null,
+   "implied_probability": null,
+   "edge": null,
+   "value": false,
+   "backtest_support": "supported",
+   "backtest_detail": "DC 0.65-0.75: backtest hit rate 73.6% (90% CI 70.7%-76.3%, n=667)",
+   "base_rate": 0.6481481481481481,
+   "warnings": [],
+   "components": {
+    "probability": 0.30492822551317716,
+    "history": 1.0,
+    "data_quality": 0.865,
+    "agreement": 0.7445128078177975,
+    "specificity": 0.49215428038081804,
+    "injury_certainty": 0.4,
+    "interval": 0.6179103334627262
+   }
+  },
+  {
+   "sport": "football",
+   "league": "LALIGA",
+   "match_id": "fd-LALIGA-20261207-Sevilla-Malaga",
+   "start_time": "2026-12-07T20:00:00+00:00",
+   "home": "Sevilla",
+   "away": "Malaga",
+   "market": "AH:away_+1.5",
+   "description": "Asian handicap: Malaga +1.5",
+   "probability": 0.7032952155600887,
+   "category": "preferred (65-75%)",
+   "interval": [
+    0.6492663075526613,
+    0.7507208036616185
+   ],
+   "reliability_score": 64.4,
+   "data_quality": 0.866,
+   "family_sd": 0.027350760249016094,
+   "n_families": 3,
+   "n_eff": 1.0351966873706004,
+   "model_probs": {
+    "poisson": 0.6778298127296961,
+    "dixon_coles": 0.6663037013073777,
+    "xg": 0.7084086350868775,
+    "elo": 0.7388527570200679
+   },
+   "odds": null,
+   "implied_probability": null,
+   "edge": null,
+   "value": false,
+   "backtest_support": "supported",
+   "backtest_detail": "AH 0.65-0.75: backtest hit rate 75.8% (90% CI 71.4%-79.7%, n=289)",
+   "base_rate": 0.7769652650822669,
+   "warnings": [],
+   "components": {
+    "probability": 0.25823803890022173,
+    "history": 1.0,
+    "data_quality": 0.866,
+    "agreement": 0.7720769979248658,
+    "specificity": 0.4911336634811884,
+    "injury_certainty": 0.4,
+    "interval": 0.661818346303476
+   }
+  }
+ ],
+ "matches": [
+  {
+   "sport": "football",
+   "league": "LALIGA",
+   "match_id": "fd-LALIGA-20261207-Sevilla-Malaga",
+   "start_time": "2026-12-07T20:00:00+00:00",
+   "home": "Sevilla",
+   "away": "Malaga",
+   "expected": {
+    "goals_home": 1.8092913415956733,
+    "goals_away": 1.119205333715937,
+    "total_goals": 2.92849667531161,
+    "most_likely_score": "1-1",
+    "most_likely_score_prob": 0.10976524122924537,
+    "lambda_log_sd": 0.08362999385063051
+   },
+   "data_quality": 0.866,
+   "notes": []
+  },
+  {
+   "sport": "football",
+   "league": "SERIEA",
+   "match_id": "fd-SERIEA-20261207-Venezia-Sassuolo",
+   "start_time": "2026-12-07T17:30:00+00:00",
+   "home": "Venezia",
+   "away": "Sassuolo",
+   "expected": {
+    "goals_home": 1.668343040521267,
+    "goals_away": 1.2725986059710896,
+    "total_goals": 2.9409416464923566,
+    "most_likely_score": "1-1",
+    "most_likely_score_prob": 0.11806793064274969,
+    "lambda_log_sd": 0.11902995293658873
+   },
+   "data_quality": 0.865,
+   "notes": []
+  },
+  {
+   "sport": "football",
+   "league": "SERIEA",
+   "match_id": "fd-SERIEA-20261207-Fiorentina-Cagliari",
+   "start_time": "2026-12-07T19:45:00+00:00",
+   "home": "Fiorentina",
+   "away": "Cagliari",
+   "expected": {
+    "goals_home": 1.5273940131855424,
+    "goals_away": 1.117555400073491,
+    "total_goals": 2.6449494132590337,
+    "most_likely_score": "1-1",
+    "most_likely_score_prob": 0.1276211579332225,
+    "lambda_log_sd": 0.10043568295830681
+   },
+   "data_quality": 0.865,
+   "notes": []
+  }
+ ]
+}

@@ -1,0 +1,1911 @@
+{
+ "target_date": "2026-12-06",
+ "started_at": "2026-12-05T13:31:30.814350+00:00",
+ "finished_at": "2026-12-05T13:33:38.296425+00:00",
+ "disclaimer": "Probabilities are model estimates, not guarantees. Categories (60/65/75/85%) are filters. Backtests show these models roughly match \u2013 and on some markets trail \u2013 bookmaker prices; no long-run profit is implied. Bet responsibly and only with money you can afford to lose.",
+ "steps": [
+  {
+   "time": "2026-12-05T13:31:30.814417+00:00",
+   "step": "1-fixtures",
+   "detail": "football: looking for fixtures on 2026-12-06 in EPL, LALIGA, SERIEA, BUNDES"
+  },
+  {
+   "time": "2026-12-05T13:31:31.137163+00:00",
+   "step": "1-fixtures",
+   "detail": "football: 13 fixtures in 4 competitions"
+  },
+  {
+   "time": "2026-12-05T13:31:31.138238+00:00",
+   "step": "2/3-history",
+   "detail": "BUNDES: loading results/statistics history"
+  },
+  {
+   "time": "2026-12-05T13:31:31.567191+00:00",
+   "step": "5/6-form+strength",
+   "detail": "BUNDES: fitting Poisson, Dixon-Coles, xG, Elo and ML models"
+  },
+  {
+   "time": "2026-12-05T13:31:36.404199+00:00",
+   "step": "7/8/9-models",
+   "detail": "BUNDES: 2 matches priced in 5s"
+  },
+  {
+   "time": "2026-12-05T13:31:51.865023+00:00",
+   "step": "2/3-history",
+   "detail": "EPL: loading results/statistics history"
+  },
+  {
+   "time": "2026-12-05T13:31:52.191345+00:00",
+   "step": "5/6-form+strength",
+   "detail": "EPL: fitting Poisson, Dixon-Coles, xG, Elo and ML models"
+  },
+  {
+   "time": "2026-12-05T13:31:57.185937+00:00",
+   "step": "7/8/9-models",
+   "detail": "EPL: 3 matches priced in 5s"
+  },
+  {
+   "time": "2026-12-05T13:32:21.261200+00:00",
+   "step": "2/3-history",
+   "detail": "LALIGA: loading results/statistics history"
+  },
+  {
+   "time": "2026-12-05T13:32:21.619971+00:00",
+   "step": "5/6-form+strength",
+   "detail": "LALIGA: fitting Poisson, Dixon-Coles, xG, Elo and ML models"
+  },
+  {
+   "time": "2026-12-05T13:32:28.625918+00:00",
+   "step": "7/8/9-models",
+   "detail": "LALIGA: 4 matches priced in 7s"
+  },
+  {
+   "time": "2026-12-05T13:32:59.932927+00:00",
+   "step": "2/3-history",
+   "detail": "SERIEA: loading results/statistics history"
+  },
+  {
+   "time": "2026-12-05T13:33:00.242053+00:00",
+   "step": "5/6-form+strength",
+   "detail": "SERIEA: fitting Poisson, Dixon-Coles, xG, Elo and ML models"
+  },
+  {
+   "time": "2026-12-05T13:33:06.109715+00:00",
+   "step": "7/8/9-models",
+   "detail": "SERIEA: 4 matches priced in 6s"
+  },
+  {
+   "time": "2026-12-05T13:33:38.288051+00:00",
+   "step": "10-rank",
+   "detail": "ranking opportunities"
+  },
+  {
+   "time": "2026-12-05T13:33:38.296398+00:00",
+   "step": "10-rank",
+   "detail": "35 opportunities passed the filters (min probability 60%, min data quality 60%)"
+  }
+ ],
+ "limitations": [
+  "EPL: EPL history: 1 rows with shots on target > shots: shot data blanked"
+ ],
+ "opportunities": [
+  {
+   "sport": "football",
+   "league": "SERIEA",
+   "match_id": "fd-SERIEA-20261206-Milan-Parma",
+   "start_time": "2026-12-06T19:45:00+00:00",
+   "home": "Milan",
+   "away": "Parma",
+   "market": "AH:home_+1.5",
+   "description": "Asian handicap: Milan +1.5",
+   "probability": 0.9691738702062753,
+   "category": "very-high-probability (85%+)",
+   "interval": [
+    0.9513638676495536,
+    0.9793596718270686
+   ],
+   "reliability_score": 86.6,
+   "data_quality": 0.865,
+   "family_sd": 0.010179563332405656,
+   "n_families": 3,
+   "n_eff": 1.0301313417460727,
+   "model_probs": {
+    "poisson": 0.9654627047574407,
+    "dixon_coles": 0.9666166638218804,
+    "xg": 0.9549732163049081,
+    "elo": 0.9798592718912676
+   },
+   "odds": null,
+   "implied_probability": null,
+   "edge": null,
+   "value": false,
+   "backtest_support": "supported",
+   "backtest_detail": "AH 0.85-1.00: backtest hit rate 94.1% (90% CI 92.4%-95.5%, n=648)",
+   "base_rate": 0.837037037037037,
+   "warnings": [],
+   "components": {
+    "probability": 0.9229346755156883,
+    "history": 0.9824840599833147,
+    "data_quality": 0.865,
+    "agreement": 0.9151703055632862,
+    "specificity": 0.8809122211282554,
+    "injury_certainty": 0.4,
+    "interval": 0.9066806527416166
+   }
+  },
+  {
+   "sport": "football",
+   "league": "SERIEA",
+   "match_id": "fd-SERIEA-20261206-Juventus-Udinese",
+   "start_time": "2026-12-06T17:00:00+00:00",
+   "home": "Juventus",
+   "away": "Udinese",
+   "market": "AH:home_+1.5",
+   "description": "Asian handicap: Juventus +1.5",
+   "probability": 0.9533545074259051,
+   "category": "very-high-probability (85%+)",
+   "interval": [
+    0.9344376466845681,
+    0.9651286580312322
+   ],
+   "reliability_score": 85.0,
+   "data_quality": 0.865,
+   "family_sd": 0.0034984063647083958,
+   "n_families": 3,
+   "n_eff": 1.0301313417460727,
+   "model_probs": {
+    "poisson": 0.9491499133910276,
+    "dixon_coles": 0.9500122360708633,
+    "xg": 0.95817033660899,
+    "elo": 0.9537801804303073
+   },
+   "odds": null,
+   "implied_probability": null,
+   "edge": null,
+   "value": false,
+   "backtest_support": "supported",
+   "backtest_detail": "AH 0.85-1.00: backtest hit rate 94.1% (90% CI 92.4%-95.5%, n=648)",
+   "base_rate": 0.837037037037037,
+   "warnings": [],
+   "components": {
+    "probability": 0.8833862685647628,
+    "history": 0.9824840599833147,
+    "data_quality": 0.865,
+    "agreement": 0.9708466136274301,
+    "specificity": 0.7754498025924539,
+    "injury_certainty": 0.4,
+    "interval": 0.8976966288444531
+   }
+  },
+  {
+   "sport": "football",
+   "league": "EPL",
+   "match_id": "fd-EPL-20261206-Tottenham-Arsenal",
+   "start_time": "2026-12-06T16:30:00+00:00",
+   "home": "Tottenham",
+   "away": "Arsenal",
+   "market": "AH:away_+1.0",
+   "description": "Asian handicap: Arsenal +1.0",
+   "probability": 0.9079336587471423,
+   "category": "very-high-probability (85%+)",
+   "interval": [
+    0.8750162916087136,
+    0.9322607559503697
+   ],
+   "reliability_score": 82.0,
+   "data_quality": 0.865,
+   "family_sd": 0.035522165382195714,
+   "n_families": 3,
+   "n_eff": 1.0247214038683234,
+   "model_probs": {
+    "poisson": 0.932330387263351,
+    "dixon_coles": 0.9351555718678249,
+    "xg": 0.853711762935662,
+    "elo": 0.9231264486188363
+   },
+   "odds": null,
+   "implied_probability": null,
+   "edge": null,
+   "value": false,
+   "backtest_support": "supported",
+   "backtest_detail": "AH 0.85-1.00: backtest hit rate 91.4% (90% CI 89.0%-93.3%, n=476)",
+   "base_rate": 0.6978922716627635,
+   "warnings": [],
+   "components": {
+    "probability": 0.7698341468678557,
+    "history": 1.0,
+    "data_quality": 0.865,
+    "agreement": 0.703981955148369,
+    "specificity": 1.0,
+    "injury_certainty": 0.4,
+    "interval": 0.8091851188611463
+   }
+  },
+  {
+   "sport": "football",
+   "league": "LALIGA",
+   "match_id": "fd-LALIGA-20261206-AthMadrid-Betis",
+   "start_time": "2026-12-06T20:00:00+00:00",
+   "home": "Ath Madrid",
+   "away": "Betis",
+   "market": "AH:home_+1.5",
+   "description": "Asian handicap: Ath Madrid +1.5",
+   "probability": 0.9510097254148013,
+   "category": "very-high-probability (85%+)",
+   "interval": [
+    0.9158668361904163,
+    0.9693462894761682
+   ],
+   "reliability_score": 80.8,
+   "data_quality": 0.867,
+   "family_sd": 0.003309062648852058,
+   "n_families": 3,
+   "n_eff": 1.0351966873706004,
+   "model_probs": {
+    "poisson": 0.9285232784669133,
+    "dixon_coles": 0.9292623670486256,
+    "xg": 0.9275971757819602,
+    "elo": 0.9213205772738563
+   },
+   "odds": null,
+   "implied_probability": null,
+   "edge": null,
+   "value": false,
+   "backtest_support": "supported",
+   "backtest_detail": "AH 0.85-1.00: backtest hit rate 93.0% (90% CI 91.1%-94.6%, n=574)",
+   "base_rate": 0.8756855575868373,
+   "warnings": [],
+   "components": {
+    "probability": 0.8775243135370033,
+    "history": 1.0,
+    "data_quality": 0.867,
+    "agreement": 0.9724244779262329,
+    "specificity": 0.5021611188530936,
+    "injury_certainty": 0.4,
+    "interval": 0.8217351557141603
+   }
+  },
+  {
+   "sport": "football",
+   "league": "LALIGA",
+   "match_id": "fd-LALIGA-20261206-AthBilbao-RealMadrid",
+   "start_time": "2026-12-06T15:15:00+00:00",
+   "home": "Ath Bilbao",
+   "away": "Real Madrid",
+   "market": "AH:away_+1.5",
+   "description": "Asian handicap: Real Madrid +1.5",
+   "probability": 0.9015875113111923,
+   "category": "very-high-probability (85%+)",
+   "interval": [
+    0.8671916764617986,
+    0.927560047780559
+   ],
+   "reliability_score": 78.4,
+   "data_quality": 0.866,
+   "family_sd": 0.04083660892100647,
+   "n_families": 3,
+   "n_eff": 1.0351966873706004,
+   "model_probs": {
+    "poisson": 0.92051106334822,
+    "dixon_coles": 0.9219199739408753,
+    "xg": 0.842549665541238,
+    "elo": 0.9353816655824349
+   },
+   "odds": null,
+   "implied_probability": null,
+   "edge": null,
+   "value": false,
+   "backtest_support": "supported",
+   "backtest_detail": "AH 0.85-1.00: backtest hit rate 93.0% (90% CI 91.1%-94.6%, n=574)",
+   "base_rate": 0.7769652650822669,
+   "warnings": [],
+   "components": {
+    "probability": 0.7539687782779808,
+    "history": 1.0,
+    "data_quality": 0.866,
+    "agreement": 0.6596949256582794,
+    "specificity": 0.8308149748595025,
+    "injury_certainty": 0.4,
+    "interval": 0.798772095604132
+   }
+  },
+  {
+   "sport": "football",
+   "league": "SERIEA",
+   "match_id": "fd-SERIEA-20261206-Juventus-Udinese",
+   "start_time": "2026-12-06T17:00:00+00:00",
+   "home": "Juventus",
+   "away": "Udinese",
+   "market": "TEAM_OU:home_over_0.5",
+   "description": "Team goals: Juventus over 0.5",
+   "probability": 0.8488469169051969,
+   "category": "high-probability (75-85%)",
+   "interval": [
+    0.8119068173232609,
+    0.8794917947818603
+   ],
+   "reliability_score": 77.1,
+   "data_quality": 0.865,
+   "family_sd": 0.01680895251908721,
+   "n_families": 3,
+   "n_eff": 1.0301313417460727,
+   "model_probs": {
+    "poisson": 0.831883027258944,
+    "dixon_coles": 0.8331382656492387,
+    "xg": 0.8734077717249584,
+    "elo": 0.8486313560418133
+   },
+   "odds": null,
+   "implied_probability": null,
+   "edge": null,
+   "value": false,
+   "backtest_support": "supported",
+   "backtest_detail": "TEAM_OU 0.75-0.85: backtest hit rate 82.2% (90% CI 78.5%-85.3%, n=342)",
+   "base_rate": 0.7222222222222222,
+   "warnings": [],
+   "components": {
+    "probability": 0.6221172922629922,
+    "history": 0.9099117056829399,
+    "data_quality": 0.865,
+    "agreement": 0.8599253956742733,
+    "specificity": 0.8441646312198311,
+    "injury_certainty": 0.4,
+    "interval": 0.7747167418046683
+   }
+  },
+  {
+   "sport": "football",
+   "league": "BUNDES",
+   "match_id": "fd-BUNDES-20261206-Schalke04-Dortmund",
+   "start_time": "2026-12-06T14:30:00+00:00",
+   "home": "Schalke 04",
+   "away": "Dortmund",
+   "market": "AH:away_+1.5",
+   "description": "Asian handicap: Dortmund +1.5",
+   "probability": 0.8903473979201139,
+   "category": "very-high-probability (85%+)",
+   "interval": [
+    0.8458630106459604,
+    0.9198644623618681
+   ],
+   "reliability_score": 76.4,
+   "data_quality": 0.865,
+   "family_sd": 0.06632347130795024,
+   "n_families": 3,
+   "n_eff": 1.0280133641737343,
+   "model_probs": {
+    "poisson": 0.9521094663581069,
+    "dixon_coles": 0.9565362812813476,
+    "xg": 0.8065587787900419,
+    "elo": 0.9388833096783269
+   },
+   "odds": null,
+   "implied_probability": null,
+   "edge": null,
+   "value": false,
+   "backtest_support": "supported",
+   "backtest_detail": "AH 0.85-1.00: backtest hit rate 91.3% (90% CI 88.5%-93.4%, n=367)",
+   "base_rate": 0.7464788732394366,
+   "warnings": [],
+   "components": {
+    "probability": 0.7258684948002847,
+    "history": 1.0,
+    "data_quality": 0.865,
+    "agreement": 0.4473044057670813,
+    "specificity": 0.9591234978711816,
+    "injury_certainty": 0.4,
+    "interval": 0.7533284942803073
+   }
+  },
+  {
+   "sport": "football",
+   "league": "LALIGA",
+   "match_id": "fd-LALIGA-20261206-AthBilbao-RealMadrid",
+   "start_time": "2026-12-06T15:15:00+00:00",
+   "home": "Ath Bilbao",
+   "away": "Real Madrid",
+   "market": "TEAM_OU:away_over_0.5",
+   "description": "Team goals: Real Madrid over 0.5",
+   "probability": 0.8575122354149219,
+   "category": "very-high-probability (85%+)",
+   "interval": [
+    0.8130692595414282,
+    0.9081683712730182
+   ],
+   "reliability_score": 75.1,
+   "data_quality": 0.866,
+   "family_sd": 0.014553257228595504,
+   "n_families": 3,
+   "n_eff": 1.0351966873706004,
+   "model_probs": {
+    "poisson": 0.8159152143306617,
+    "dixon_coles": 0.8163599716957828,
+    "xg": 0.8105874205301468,
+    "elo": 0.8438598271228348
+   },
+   "odds": null,
+   "implied_probability": null,
+   "edge": null,
+   "value": false,
+   "backtest_support": "supported",
+   "backtest_detail": "TEAM_OU 0.85-1.00: backtest hit rate 94.4% (90% CI 89.0%-97.3%, n=90)",
+   "base_rate": 0.7093235831809872,
+   "warnings": [],
+   "components": {
+    "probability": 0.6437805885373049,
+    "history": 0.6887898347282163,
+    "data_quality": 0.866,
+    "agreement": 0.8787228564283708,
+    "specificity": 0.9879243482262317,
+    "injury_certainty": 0.4,
+    "interval": 0.6830029608946999
+   }
+  },
+  {
+   "sport": "football",
+   "league": "LALIGA",
+   "match_id": "fd-LALIGA-20261206-AthMadrid-Betis",
+   "start_time": "2026-12-06T20:00:00+00:00",
+   "home": "Ath Madrid",
+   "away": "Betis",
+   "market": "DC:1X",
+   "description": "Double chance: Ath Madrid or draw",
+   "probability": 0.8167653175010064,
+   "category": "high-probability (75-85%)",
+   "interval": [
+    0.7494101383175603,
+    0.8680721952810658
+   ],
+   "reliability_score": 74.8,
+   "data_quality": 0.867,
+   "family_sd": 0.015753686998735472,
+   "n_families": 4,
+   "n_eff": 1.114012184508268,
+   "model_probs": {
+    "poisson": 0.7971537080406759,
+    "dixon_coles": 0.8000346949717775,
+    "xg": 0.8102314106359247,
+    "elo": 0.8123699734423484,
+    "logistic": 0.6067021545673825,
+    "random_forest": 0.8002748749575789,
+    "xgboost": 0.7706330418586731,
+    "lightgbm": 0.7634696860347086
+   },
+   "odds": null,
+   "implied_probability": null,
+   "edge": null,
+   "value": false,
+   "backtest_support": "supported",
+   "backtest_detail": "DC 0.75-0.85: backtest hit rate 80.7% (90% CI 77.1%-83.9%, n=358)",
+   "base_rate": 0.7074954296160878,
+   "warnings": [],
+   "components": {
+    "probability": 0.5419132937525162,
+    "history": 1.0,
+    "data_quality": 0.867,
+    "agreement": 0.8687192750105377,
+    "specificity": 0.728465919232791,
+    "injury_certainty": 0.4,
+    "interval": 0.6044598101216483
+   }
+  },
+  {
+   "sport": "football",
+   "league": "SERIEA",
+   "match_id": "fd-SERIEA-20261206-Milan-Parma",
+   "start_time": "2026-12-06T19:45:00+00:00",
+   "home": "Milan",
+   "away": "Parma",
+   "market": "DNB:home",
+   "description": "Draw no bet: Milan",
+   "probability": 0.9159829104194744,
+   "category": "very-high-probability (85%+)",
+   "interval": [
+    0.8648760011398792,
+    0.9521544452151433
+   ],
+   "reliability_score": 74.4,
+   "data_quality": 0.865,
+   "family_sd": 0.03943857079850809,
+   "n_families": 4,
+   "n_eff": 1.1421636863332976,
+   "model_probs": {
+    "poisson": 0.835967607420186,
+    "dixon_coles": 0.844497045894315,
+    "xg": 0.8193909916592491,
+    "elo": 0.9124963126350232,
+    "logistic": 0.9522225624878755,
+    "random_forest": 0.885087651720522,
+    "xgboost": 0.9155766367912292,
+    "lightgbm": 0.8898683380457674
+   },
+   "odds": null,
+   "implied_probability": null,
+   "edge": null,
+   "value": false,
+   "backtest_support": "insufficient",
+   "backtest_detail": "only 24 backtest predictions in the 0.85-1.00 band for DNB",
+   "base_rate": 0.5388349514563107,
+   "warnings": [
+    "label not verified: only 24 backtest predictions in the 0.85-1.00 band for DNB"
+   ],
+   "components": {
+    "probability": 0.7899572760486862,
+    "history": 0.65,
+    "data_quality": 0.865,
+    "agreement": 0.6713452433457658,
+    "specificity": 1.0,
+    "injury_certainty": 0.4,
+    "interval": 0.709071853082453
+   }
+  },
+  {
+   "sport": "football",
+   "league": "SERIEA",
+   "match_id": "fd-SERIEA-20261206-Juventus-Udinese",
+   "start_time": "2026-12-06T17:00:00+00:00",
+   "home": "Juventus",
+   "away": "Udinese",
+   "market": "DNB:home",
+   "description": "Draw no bet: Juventus",
+   "probability": 0.8685994549500538,
+   "category": "very-high-probability (85%+)",
+   "interval": [
+    0.8141484499742502,
+    0.9103843890887351
+   ],
+   "reliability_score": 74.0,
+   "data_quality": 0.865,
+   "family_sd": 0.022358030642203954,
+   "n_families": 4,
+   "n_eff": 1.1421636863332976,
+   "model_probs": {
+    "poisson": 0.7825242412614017,
+    "dixon_coles": 0.7896531794631235,
+    "xg": 0.8258555452477495,
+    "elo": 0.8390577433331987,
+    "logistic": 0.825296318740278,
+    "random_forest": 0.8105100376409664,
+    "xgboost": 0.8650354743003845,
+    "lightgbm": 0.8741762949182703
+   },
+   "odds": null,
+   "implied_probability": null,
+   "edge": null,
+   "value": false,
+   "backtest_support": "insufficient",
+   "backtest_detail": "only 24 backtest predictions in the 0.85-1.00 band for DNB",
+   "base_rate": 0.5388349514563107,
+   "warnings": [
+    "label not verified: only 24 backtest predictions in the 0.85-1.00 band for DNB"
+   ],
+   "components": {
+    "probability": 0.6714986373751344,
+    "history": 0.65,
+    "data_quality": 0.865,
+    "agreement": 0.8136830779816338,
+    "specificity": 1.0,
+    "injury_certainty": 0.4,
+    "interval": 0.6792135362850502
+   }
+  },
+  {
+   "sport": "football",
+   "league": "SERIEA",
+   "match_id": "fd-SERIEA-20261206-Milan-Parma",
+   "start_time": "2026-12-06T19:45:00+00:00",
+   "home": "Milan",
+   "away": "Parma",
+   "market": "TEAM_OU:home_over_0.5",
+   "description": "Team goals: Milan over 0.5",
+   "probability": 0.8692584346681287,
+   "category": "very-high-probability (85%+)",
+   "interval": [
+    0.823792351874561,
+    0.9052560219420963
+   ],
+   "reliability_score": 73.4,
+   "data_quality": 0.865,
+   "family_sd": 0.012807236948820609,
+   "n_families": 3,
+   "n_eff": 1.0301313417460727,
+   "model_probs": {
+    "poisson": 0.8506417207942841,
+    "dixon_coles": 0.8521382440646028,
+    "xg": 0.8773583075174438,
+    "elo": 0.8796812720485366
+   },
+   "odds": null,
+   "implied_probability": null,
+   "edge": null,
+   "value": false,
+   "backtest_support": "insufficient",
+   "backtest_detail": "only 36 backtest predictions in the 0.85-1.00 band for TEAM_OU",
+   "base_rate": 0.7222222222222222,
+   "warnings": [
+    "label not verified: only 36 backtest predictions in the 0.85-1.00 band for TEAM_OU"
+   ],
+   "components": {
+    "probability": 0.6731460866703217,
+    "history": 0.5599117056829399,
+    "data_quality": 0.865,
+    "agreement": 0.8932730254264949,
+    "specificity": 0.9802414163060432,
+    "injury_certainty": 0.4,
+    "interval": 0.7284544331082157
+   }
+  },
+  {
+   "sport": "football",
+   "league": "SERIEA",
+   "match_id": "fd-SERIEA-20261206-Genoa-Torino",
+   "start_time": "2026-12-06T11:30:00+00:00",
+   "home": "Genoa",
+   "away": "Torino",
+   "market": "AH:home_+1.5",
+   "description": "Asian handicap: Genoa +1.5",
+   "probability": 0.8798084321548354,
+   "category": "very-high-probability (85%+)",
+   "interval": [
+    0.8342573514975999,
+    0.908665355010206
+   ],
+   "reliability_score": 73.3,
+   "data_quality": 0.865,
+   "family_sd": 0.0024250546157286073,
+   "n_families": 3,
+   "n_eff": 1.0301313417460727,
+   "model_probs": {
+    "poisson": 0.8795869796881023,
+    "dixon_coles": 0.8798175762876973,
+    "xg": 0.8761054678934511,
+    "elo": 0.8819970307086411
+   },
+   "odds": null,
+   "implied_probability": null,
+   "edge": null,
+   "value": false,
+   "backtest_support": "supported",
+   "backtest_detail": "AH 0.85-1.00: backtest hit rate 94.1% (90% CI 92.4%-95.5%, n=648)",
+   "base_rate": 0.837037037037037,
+   "warnings": [],
+   "components": {
+    "probability": 0.6995210803870885,
+    "history": 0.9824840599833147,
+    "data_quality": 0.865,
+    "agreement": 0.9797912115355949,
+    "specificity": 0.2851426341186558,
+    "injury_certainty": 0.4,
+    "interval": 0.7519733216246466
+   }
+  },
+  {
+   "sport": "football",
+   "league": "SERIEA",
+   "match_id": "fd-SERIEA-20261206-Lazio-Atalanta",
+   "start_time": "2026-12-06T14:00:00+00:00",
+   "home": "Lazio",
+   "away": "Atalanta",
+   "market": "AH:home_+1.5",
+   "description": "Asian handicap: Lazio +1.5",
+   "probability": 0.8932824869853507,
+   "category": "very-high-probability (85%+)",
+   "interval": [
+    0.8360520964344674,
+    0.9272899210639106
+   ],
+   "reliability_score": 71.9,
+   "data_quality": 0.865,
+   "family_sd": 0.027614745491524383,
+   "n_families": 3,
+   "n_eff": 1.0301313417460727,
+   "model_probs": {
+    "poisson": 0.8625819493979954,
+    "dixon_coles": 0.86302771869743,
+    "xg": 0.8781648433897189,
+    "elo": 0.9275418143991299
+   },
+   "odds": null,
+   "implied_probability": null,
+   "edge": null,
+   "value": false,
+   "backtest_support": "supported",
+   "backtest_detail": "AH 0.85-1.00: backtest hit rate 94.1% (90% CI 92.4%-95.5%, n=648)",
+   "base_rate": 0.837037037037037,
+   "warnings": [],
+   "components": {
+    "probability": 0.7332062174633769,
+    "history": 0.9824840599833147,
+    "data_quality": 0.865,
+    "agreement": 0.7698771209039634,
+    "specificity": 0.3749696663220914,
+    "injury_certainty": 0.4,
+    "interval": 0.695873917901856
+   }
+  },
+  {
+   "sport": "football",
+   "league": "EPL",
+   "match_id": "fd-EPL-20261206-Newcastle-Sunderland",
+   "start_time": "2026-12-06T14:00:00+00:00",
+   "home": "Newcastle",
+   "away": "Sunderland",
+   "market": "AH:home_+1.5",
+   "description": "Asian handicap: Newcastle +1.5",
+   "probability": 0.9400100765469729,
+   "category": "very-high-probability (85%+)",
+   "interval": [
+    0.9070938430069445,
+    0.958465525937941
+   ],
+   "reliability_score": 70.7,
+   "data_quality": 0.865,
+   "family_sd": 0.023163577266357583,
+   "n_families": 3,
+   "n_eff": 1.0247214038683234,
+   "model_probs": {
+    "poisson": 0.9398429060523933,
+    "dixon_coles": 0.9423749875893268,
+    "xg": 0.8848778591998251,
+    "elo": 0.9189225209546497
+   },
+   "odds": null,
+   "implied_probability": null,
+   "edge": null,
+   "value": false,
+   "backtest_support": "supported",
+   "backtest_detail": "AH 0.85-1.00: backtest hit rate 91.4% (90% CI 89.0%-93.3%, n=476)",
+   "base_rate": 0.8826923076923077,
+   "warnings": [],
+   "components": {
+    "probability": 0.8500251913674323,
+    "history": 0.7379910442279148,
+    "data_quality": 0.865,
+    "agreement": 0.8069701894470201,
+    "specificity": 0.3821184590311015,
+    "injury_certainty": 0.4,
+    "interval": 0.8287610568966783
+   }
+  },
+  {
+   "sport": "football",
+   "league": "LALIGA",
+   "match_id": "fd-LALIGA-20261206-AthBilbao-RealMadrid",
+   "start_time": "2026-12-06T15:15:00+00:00",
+   "home": "Ath Bilbao",
+   "away": "Real Madrid",
+   "market": "DC:X2",
+   "description": "Double chance: Real Madrid or draw",
+   "probability": 0.7674574721659371,
+   "category": "high-probability (75-85%)",
+   "interval": [
+    0.7094161185848565,
+    0.8246508859925935
+   ],
+   "reliability_score": 70.2,
+   "data_quality": 0.866,
+   "family_sd": 0.06628717523125854,
+   "n_families": 4,
+   "n_eff": 1.114012184508268,
+   "model_probs": {
+    "poisson": 0.7766765076312004,
+    "dixon_coles": 0.7807182253314311,
+    "xg": 0.6613392979077792,
+    "elo": 0.8347187224190729,
+    "logistic": 0.8704297114260379,
+    "random_forest": 0.7645431341296995,
+    "xgboost": 0.8587808012962341,
+    "lightgbm": 0.8256887239231949
+   },
+   "odds": null,
+   "implied_probability": null,
+   "edge": null,
+   "value": false,
+   "backtest_support": "supported",
+   "backtest_detail": "DC 0.75-0.85: backtest hit rate 80.7% (90% CI 77.1%-83.9%, n=358)",
+   "base_rate": 0.5338208409506399,
+   "warnings": [],
+   "components": {
+    "probability": 0.41864368041484273,
+    "history": 1.0,
+    "data_quality": 0.866,
+    "agreement": 0.4476068730728454,
+    "specificity": 1.0,
+    "injury_certainty": 0.4,
+    "interval": 0.6158841086408767
+   }
+  },
+  {
+   "sport": "football",
+   "league": "BUNDES",
+   "match_id": "fd-BUNDES-20261206-Elversberg-Stuttgart",
+   "start_time": "2026-12-06T16:30:00+00:00",
+   "home": "Elversberg",
+   "away": "Stuttgart",
+   "market": "TEAM_OU:away_over_0.5",
+   "description": "Team goals: Stuttgart over 0.5",
+   "probability": 0.8404775755739381,
+   "category": "high-probability (75-85%)",
+   "interval": [
+    0.7972567251036428,
+    0.8912906655089948
+   ],
+   "reliability_score": 69.9,
+   "data_quality": 0.865,
+   "family_sd": 0.008168581817225332,
+   "n_families": 3,
+   "n_eff": 1.0280133641737343,
+   "model_probs": {
+    "poisson": 0.8491827173594124,
+    "dixon_coles": 0.8537316236782297,
+    "xg": 0.8316519472772583,
+    "elo": 0.8392327214358765
+   },
+   "odds": null,
+   "implied_probability": null,
+   "edge": null,
+   "value": false,
+   "backtest_support": "supported",
+   "backtest_detail": "TEAM_OU 0.75-0.85: backtest hit rate 79.9% (90% CI 76.4%-83.0%, n=398)",
+   "base_rate": 0.7394366197183099,
+   "warnings": [],
+   "components": {
+    "probability": 0.6011939389348453,
+    "history": 0.6705730952662077,
+    "data_quality": 0.865,
+    "agreement": 0.9319284848564555,
+    "specificity": 0.6736063723708549,
+    "injury_certainty": 0.4,
+    "interval": 0.6865535319821597
+   }
+  },
+  {
+   "sport": "football",
+   "league": "LALIGA",
+   "match_id": "fd-LALIGA-20261206-Getafe-Valencia",
+   "start_time": "2026-12-06T17:30:00+00:00",
+   "home": "Getafe",
+   "away": "Valencia",
+   "market": "AH:away_+1.5",
+   "description": "Asian handicap: Valencia +1.5",
+   "probability": 0.8468916438588523,
+   "category": "high-probability (75-85%)",
+   "interval": [
+    0.7561228156988771,
+    0.9060022304061235
+   ],
+   "reliability_score": 69.8,
+   "data_quality": 0.866,
+   "family_sd": 0.032565130641585616,
+   "n_families": 3,
+   "n_eff": 1.0351966873706004,
+   "model_probs": {
+    "poisson": 0.8693048046526916,
+    "dixon_coles": 0.8711003697190153,
+    "xg": 0.8648223870066486,
+    "elo": 0.7985991061724651
+   },
+   "odds": null,
+   "implied_probability": null,
+   "edge": null,
+   "value": false,
+   "backtest_support": "supported",
+   "backtest_detail": "AH 0.75-0.85: backtest hit rate 82.6% (90% CI 79.4%-85.3%, n=442)",
+   "base_rate": 0.7769652650822669,
+   "warnings": [],
+   "components": {
+    "probability": 0.6172291096471307,
+    "history": 1.0,
+    "data_quality": 0.866,
+    "agreement": 0.7286239113201198,
+    "specificity": 0.4661758585105691,
+    "injury_certainty": 0.4,
+    "interval": 0.5004019509758453
+   }
+  },
+  {
+   "sport": "football",
+   "league": "SERIEA",
+   "match_id": "fd-SERIEA-20261206-Lazio-Atalanta",
+   "start_time": "2026-12-06T14:00:00+00:00",
+   "home": "Lazio",
+   "away": "Atalanta",
+   "market": "TEAM_OU:home_over_0.5",
+   "description": "Team goals: Lazio over 0.5",
+   "probability": 0.8134144227311833,
+   "category": "high-probability (75-85%)",
+   "interval": [
+    0.7567245361959356,
+    0.8603416714154868
+   ],
+   "reliability_score": 69.0,
+   "data_quality": 0.865,
+   "family_sd": 0.03353728802858371,
+   "n_families": 3,
+   "n_eff": 1.0301313417460727,
+   "model_probs": {
+    "poisson": 0.7735798851174616,
+    "dixon_coles": 0.7741191523822474,
+    "xg": 0.8554666109795418,
+    "elo": 0.8228472106383123
+   },
+   "odds": null,
+   "implied_probability": null,
+   "edge": null,
+   "value": false,
+   "backtest_support": "supported",
+   "backtest_detail": "TEAM_OU 0.75-0.85: backtest hit rate 82.2% (90% CI 78.5%-85.3%, n=342)",
+   "base_rate": 0.7222222222222222,
+   "warnings": [],
+   "components": {
+    "probability": 0.5335360568279581,
+    "history": 0.9099117056829399,
+    "data_quality": 0.865,
+    "agreement": 0.7205225997618023,
+    "specificity": 0.6079480033930736,
+    "injury_certainty": 0.4,
+    "interval": 0.6546095492681627
+   }
+  },
+  {
+   "sport": "football",
+   "league": "BUNDES",
+   "match_id": "fd-BUNDES-20261206-Schalke04-Dortmund",
+   "start_time": "2026-12-06T14:30:00+00:00",
+   "home": "Schalke 04",
+   "away": "Dortmund",
+   "market": "DC:X2",
+   "description": "Double chance: Dortmund or draw",
+   "probability": 0.8172531514148341,
+   "category": "high-probability (75-85%)",
+   "interval": [
+    0.7268351313218341,
+    0.8914243305953223
+   ],
+   "reliability_score": 67.4,
+   "data_quality": 0.865,
+   "family_sd": 0.10134257143215403,
+   "n_families": 4,
+   "n_eff": 1.1060417530761786,
+   "model_probs": {
+    "poisson": 0.8364088473004139,
+    "dixon_coles": 0.853364911385801,
+    "xg": 0.6057405336184585,
+    "elo": 0.8593829299677169,
+    "logistic": 0.8019116068927111,
+    "random_forest": 0.7687494483654103,
+    "xgboost": 0.83221435546875,
+    "lightgbm": 0.797987012447257
+   },
+   "odds": null,
+   "implied_probability": null,
+   "edge": null,
+   "value": false,
+   "backtest_support": "supported",
+   "backtest_detail": "DC 0.75-0.85: backtest hit rate 79.9% (90% CI 76.4%-83.0%, n=403)",
+   "base_rate": 0.5657276995305164,
+   "warnings": [],
+   "components": {
+    "probability": 0.5431328785370854,
+    "history": 1.0,
+    "data_quality": 0.865,
+    "agreement": 0.15547857139871646,
+    "specificity": 1.0,
+    "injury_certainty": 0.4,
+    "interval": 0.4513693357550391
+   }
+  },
+  {
+   "sport": "football",
+   "league": "LALIGA",
+   "match_id": "fd-LALIGA-20261206-AthMadrid-Betis",
+   "start_time": "2026-12-06T20:00:00+00:00",
+   "home": "Ath Madrid",
+   "away": "Betis",
+   "market": "DC:12",
+   "description": "Double chance: Ath Madrid or Betis",
+   "probability": 0.8604050645311845,
+   "category": "very-high-probability (85%+)",
+   "interval": [
+    0.8117017218886964,
+    0.902855977073171
+   ],
+   "reliability_score": 67.0,
+   "data_quality": 0.867,
+   "family_sd": 0.04204390932443917,
+   "n_families": 4,
+   "n_eff": 1.114012184508268,
+   "model_probs": {
+    "poisson": 0.7738072223799669,
+    "dixon_coles": 0.7712947656495117,
+    "xg": 0.8039043669677544,
+    "elo": 0.7522178581084584,
+    "logistic": 0.9346611359301569,
+    "random_forest": 0.822688652486032,
+    "xgboost": 0.895553708076477,
+    "lightgbm": 0.8916921057644251
+   },
+   "odds": null,
+   "implied_probability": null,
+   "edge": null,
+   "value": false,
+   "backtest_support": "supported",
+   "backtest_detail": "DC 0.85-1.00: backtest hit rate 92.9% (90% CI 86.8%-96.3%, n=84)",
+   "base_rate": 0.7586837294332724,
+   "warnings": [],
+   "components": {
+    "probability": 0.6510126613279612,
+    "history": 0.67925815020923,
+    "data_quality": 0.867,
+    "agreement": 0.649634088963007,
+    "specificity": 0.6781422339860803,
+    "injury_certainty": 0.4,
+    "interval": 0.6961524827184179
+   }
+  },
+  {
+   "sport": "football",
+   "league": "BUNDES",
+   "match_id": "fd-BUNDES-20261206-Elversberg-Stuttgart",
+   "start_time": "2026-12-06T16:30:00+00:00",
+   "home": "Elversberg",
+   "away": "Stuttgart",
+   "market": "AH:away_+1.5",
+   "description": "Asian handicap: Stuttgart +1.5",
+   "probability": 0.8168272232468872,
+   "category": "high-probability (75-85%)",
+   "interval": [
+    0.7649092414636168,
+    0.856867154997034
+   ],
+   "reliability_score": 66.4,
+   "data_quality": 0.865,
+   "family_sd": 0.05559743689707826,
+   "n_families": 3,
+   "n_eff": 1.0280133641737343,
+   "model_probs": {
+    "poisson": 0.8644743109957734,
+    "dixon_coles": 0.8732007991546286,
+    "xg": 0.7466540576365375,
+    "elo": 0.8597824551999753
+   },
+   "odds": null,
+   "implied_probability": null,
+   "edge": null,
+   "value": false,
+   "backtest_support": "supported",
+   "backtest_detail": "AH 0.75-0.85: backtest hit rate 82.2% (90% CI 78.9%-85.1%, n=405)",
+   "base_rate": 0.7464788732394366,
+   "warnings": [],
+   "components": {
+    "probability": 0.5420680581172179,
+    "history": 1.0,
+    "data_quality": 0.865,
+    "agreement": 0.5366880258576812,
+    "specificity": 0.4689890000496703,
+    "injury_certainty": 0.4,
+    "interval": 0.6934736215552759
+   }
+  },
+  {
+   "sport": "football",
+   "league": "SERIEA",
+   "match_id": "fd-SERIEA-20261206-Lazio-Atalanta",
+   "start_time": "2026-12-06T14:00:00+00:00",
+   "home": "Lazio",
+   "away": "Atalanta",
+   "market": "DC:1X",
+   "description": "Double chance: Lazio or draw",
+   "probability": 0.7810274674236202,
+   "category": "high-probability (75-85%)",
+   "interval": [
+    0.6989646234268854,
+    0.842229434263174
+   ],
+   "reliability_score": 65.7,
+   "data_quality": 0.865,
+   "family_sd": 0.09006728830925378,
+   "n_families": 4,
+   "n_eff": 1.1421636863332976,
+   "model_probs": {
+    "poisson": 0.6782202987515396,
+    "dixon_coles": 0.6853285716748624,
+    "xg": 0.7227343847477671,
+    "elo": 0.8315286335364063,
+    "logistic": 0.9449060047302162,
+    "random_forest": 0.8704219605963521,
+    "xgboost": 0.9293742179870605,
+    "lightgbm": 0.936242865695976
+   },
+   "odds": null,
+   "implied_probability": null,
+   "edge": null,
+   "value": false,
+   "backtest_support": "supported",
+   "backtest_detail": "DC 0.75-0.85: backtest hit rate 80.5% (90% CI 76.6%-83.8%, n=328)",
+   "base_rate": 0.6481481481481481,
+   "warnings": [],
+   "components": {
+    "probability": 0.4525686685590505,
+    "history": 1.0,
+    "data_quality": 0.865,
+    "agreement": 0.24943926408955175,
+    "specificity": 0.8858621285031469,
+    "injury_certainty": 0.4,
+    "interval": 0.5224506305457046
+   }
+  },
+  {
+   "sport": "football",
+   "league": "EPL",
+   "match_id": "fd-EPL-20261206-Everton-Fulham",
+   "start_time": "2026-12-06T14:00:00+00:00",
+   "home": "Everton",
+   "away": "Fulham",
+   "market": "AH:away_+1.0",
+   "description": "Asian handicap: Fulham +1.0",
+   "probability": 0.7557038597008634,
+   "category": "high-probability (75-85%)",
+   "interval": [
+    0.666286063358196,
+    0.8219442030654478
+   ],
+   "reliability_score": 64.2,
+   "data_quality": 0.865,
+   "family_sd": 0.030131681873086326,
+   "n_families": 3,
+   "n_eff": 1.0247214038683234,
+   "model_probs": {
+    "poisson": 0.7756048713138557,
+    "dixon_coles": 0.7780449056800245,
+    "xg": 0.7648542840656395,
+    "elo": 0.7078290646839029
+   },
+   "odds": null,
+   "implied_probability": null,
+   "edge": null,
+   "value": false,
+   "backtest_support": "supported",
+   "backtest_detail": "AH 0.75-0.85: backtest hit rate 80.4% (90% CI 77.3%-83.1%, n=509)",
+   "base_rate": 0.6978922716627635,
+   "warnings": [],
+   "components": {
+    "probability": 0.38925964925215856,
+    "history": 1.0,
+    "data_quality": 0.865,
+    "agreement": 0.748902651057614,
+    "specificity": 0.38541058692066626,
+    "injury_certainty": 0.4,
+    "interval": 0.48113953430916045
+   }
+  },
+  {
+   "sport": "football",
+   "league": "LALIGA",
+   "match_id": "fd-LALIGA-20261206-Getafe-Valencia",
+   "start_time": "2026-12-06T17:30:00+00:00",
+   "home": "Getafe",
+   "away": "Valencia",
+   "market": "OU:under_3.5",
+   "description": "Total goals: under 3.5",
+   "probability": 0.8681358355280568,
+   "category": "very-high-probability (85%+)",
+   "interval": [
+    0.7118023874410471,
+    0.9397171301883297
+   ],
+   "reliability_score": 63.5,
+   "data_quality": 0.866,
+   "family_sd": 0.09193713842302027,
+   "n_families": 3,
+   "n_eff": 1.0351966873706004,
+   "model_probs": {
+    "poisson": 0.902893415548488,
+    "dixon_coles": 0.9051436905242848,
+    "xg": 0.8549417835000215,
+    "elo": 0.6891556441170507
+   },
+   "odds": null,
+   "implied_probability": null,
+   "edge": null,
+   "value": false,
+   "backtest_support": "supported",
+   "backtest_detail": "OU 0.85-1.00: backtest hit rate 94.8% (90% CI 93.0%-96.1%, n=553)",
+   "base_rate": 0.7276051188299817,
+   "warnings": [],
+   "components": {
+    "probability": 0.6703395888201421,
+    "history": 0.7145617588985327,
+    "data_quality": 0.866,
+    "agreement": 0.23385717980816434,
+    "specificity": 0.9368714446538344,
+    "injury_certainty": 0.4,
+    "interval": 0.24028419084239117
+   }
+  },
+  {
+   "sport": "football",
+   "league": "BUNDES",
+   "match_id": "fd-BUNDES-20261206-Elversberg-Stuttgart",
+   "start_time": "2026-12-06T16:30:00+00:00",
+   "home": "Elversberg",
+   "away": "Stuttgart",
+   "market": "AH:home_+1.5",
+   "description": "Asian handicap: Elversberg +1.5",
+   "probability": 0.771111785999202,
+   "category": "high-probability (75-85%)",
+   "interval": [
+    0.6884169481462478,
+    0.8273408461990487
+   ],
+   "reliability_score": 63.4,
+   "data_quality": 0.865,
+   "family_sd": 0.042775291604266366,
+   "n_families": 3,
+   "n_eff": 1.0280133641737343,
+   "model_probs": {
+    "poisson": 0.7324906560319216,
+    "dixon_coles": 0.7203297546994931,
+    "xg": 0.8250376206924275,
+    "elo": 0.7452037303729905
+   },
+   "odds": null,
+   "implied_probability": null,
+   "edge": null,
+   "value": false,
+   "backtest_support": "supported",
+   "backtest_detail": "AH 0.75-0.85: backtest hit rate 82.2% (90% CI 78.9%-85.1%, n=405)",
+   "base_rate": 0.8427230046948356,
+   "warnings": [],
+   "components": {
+    "probability": 0.4277794649980052,
+    "history": 0.9206600139269007,
+    "data_quality": 0.865,
+    "agreement": 0.6435392366311137,
+    "specificity": 0.4774081246375572,
+    "injury_certainty": 0.4,
+    "interval": 0.5369203398239969
+   }
+  },
+  {
+   "sport": "football",
+   "league": "EPL",
+   "match_id": "fd-EPL-20261206-Newcastle-Sunderland",
+   "start_time": "2026-12-06T14:00:00+00:00",
+   "home": "Newcastle",
+   "away": "Sunderland",
+   "market": "TEAM_OU:home_over_0.5",
+   "description": "Team goals: Newcastle over 0.5",
+   "probability": 0.8106877173223366,
+   "category": "high-probability (75-85%)",
+   "interval": [
+    0.762370599876544,
+    0.8511483355005331
+   ],
+   "reliability_score": 63.0,
+   "data_quality": 0.865,
+   "family_sd": 0.010338576134424625,
+   "n_families": 3,
+   "n_eff": 1.0247214038683234,
+   "model_probs": {
+    "poisson": 0.811514174197774,
+    "dixon_coles": 0.8136450141010584,
+    "xg": 0.7972367567762749,
+    "elo": 0.822342556080917
+   },
+   "odds": null,
+   "implied_probability": null,
+   "edge": null,
+   "value": false,
+   "backtest_support": "supported",
+   "backtest_detail": "TEAM_OU 0.75-0.85: backtest hit rate 80.3% (90% CI 77.1%-83.2%, n=458)",
+   "base_rate": 0.7673076923076924,
+   "warnings": [],
+   "components": {
+    "probability": 0.5267192933058414,
+    "history": 0.6974187239864894,
+    "data_quality": 0.865,
+    "agreement": 0.9138451988797948,
+    "specificity": 0.28920016676429483,
+    "injury_certainty": 0.4,
+    "interval": 0.7040742145867027
+   }
+  },
+  {
+   "sport": "football",
+   "league": "SERIEA",
+   "match_id": "fd-SERIEA-20261206-Genoa-Torino",
+   "start_time": "2026-12-06T11:30:00+00:00",
+   "home": "Genoa",
+   "away": "Torino",
+   "market": "DC:1X",
+   "description": "Double chance: Genoa or draw",
+   "probability": 0.7051411810108079,
+   "category": "preferred (65-75%)",
+   "interval": [
+    0.6375052980317035,
+    0.755321406182148
+   ],
+   "reliability_score": 62.0,
+   "data_quality": 0.865,
+   "family_sd": 0.03170243044149466,
+   "n_families": 4,
+   "n_eff": 1.1421636863332976,
+   "model_probs": {
+    "poisson": 0.6878401457967624,
+    "dixon_coles": 0.6951718133273908,
+    "xg": 0.6882225101632473,
+    "elo": 0.7484207021687228,
+    "logistic": 0.6600397261387271,
+    "random_forest": 0.7232433076733404,
+    "xgboost": 0.6346991062164307,
+    "lightgbm": 0.5984404806908937
+   },
+   "odds": null,
+   "implied_probability": null,
+   "edge": null,
+   "value": false,
+   "backtest_support": "supported",
+   "backtest_detail": "DC 0.65-0.75: backtest hit rate 73.6% (90% CI 70.7%-76.3%, n=667)",
+   "base_rate": 0.6481481481481481,
+   "warnings": [],
+   "components": {
+    "probability": 0.26285295252701985,
+    "history": 1.0,
+    "data_quality": 0.865,
+    "agreement": 0.7358130796542112,
+    "specificity": 0.3799535524177319,
+    "injury_certainty": 0.4,
+    "interval": 0.6072796394985183
+   }
+  },
+  {
+   "sport": "football",
+   "league": "BUNDES",
+   "match_id": "fd-BUNDES-20261206-Schalke04-Dortmund",
+   "start_time": "2026-12-06T14:30:00+00:00",
+   "home": "Schalke 04",
+   "away": "Dortmund",
+   "market": "TEAM_OU:away_over_0.5",
+   "description": "Team goals: Dortmund over 0.5",
+   "probability": 0.8194057538706797,
+   "category": "high-probability (75-85%)",
+   "interval": [
+    0.7481846343873013,
+    0.8980784137255029
+   ],
+   "reliability_score": 60.8,
+   "data_quality": 0.865,
+   "family_sd": 0.04876626465651285,
+   "n_families": 3,
+   "n_eff": 1.0280133641737343,
+   "model_probs": {
+    "poisson": 0.8244468798798846,
+    "dixon_coles": 0.828965150718632,
+    "xg": 0.771495598666655,
+    "elo": 0.8908380197766732
+   },
+   "odds": null,
+   "implied_probability": null,
+   "edge": null,
+   "value": false,
+   "backtest_support": "supported",
+   "backtest_detail": "TEAM_OU 0.75-0.85: backtest hit rate 79.9% (90% CI 76.4%-83.0%, n=398)",
+   "base_rate": 0.7394366197183099,
+   "warnings": [],
+   "components": {
+    "probability": 0.5485143846766993,
+    "history": 0.6705730952662077,
+    "data_quality": 0.865,
+    "agreement": 0.5936144611957263,
+    "specificity": 0.533127561015799,
+    "injury_certainty": 0.4,
+    "interval": 0.5003540688726613
+   }
+  },
+  {
+   "sport": "football",
+   "league": "LALIGA",
+   "match_id": "fd-LALIGA-20261206-Getafe-Valencia",
+   "start_time": "2026-12-06T17:30:00+00:00",
+   "home": "Getafe",
+   "away": "Valencia",
+   "market": "OU:over_0.5",
+   "description": "Total goals: over 0.5",
+   "probability": 0.8702862486554641,
+   "category": "very-high-probability (85%+)",
+   "interval": [
+    0.7978696683584732,
+    0.9290120290609691
+   ],
+   "reliability_score": 59.9,
+   "data_quality": 0.866,
+   "family_sd": 0.04949571347676279,
+   "n_families": 3,
+   "n_eff": 1.0351966873706004,
+   "model_probs": {
+    "poisson": 0.8219926858419708,
+    "dixon_coles": 0.817538056119687,
+    "xg": 0.8662862957602494,
+    "elo": 0.9399452909186881
+   },
+   "odds": null,
+   "implied_probability": null,
+   "edge": null,
+   "value": false,
+   "backtest_support": "supported",
+   "backtest_detail": "OU 0.85-1.00: backtest hit rate 94.8% (90% CI 93.0%-96.1%, n=553)",
+   "base_rate": 0.946983546617916,
+   "warnings": [],
+   "components": {
+    "probability": 0.6757156216386603,
+    "history": 0.5066340372307117,
+    "data_quality": 0.866,
+    "agreement": 0.5875357210269767,
+    "specificity": 0.5113153197496789,
+    "injury_certainty": 0.4,
+    "interval": 0.5628587976583468
+   }
+  },
+  {
+   "sport": "football",
+   "league": "EPL",
+   "match_id": "fd-EPL-20261206-Tottenham-Arsenal",
+   "start_time": "2026-12-06T16:30:00+00:00",
+   "home": "Tottenham",
+   "away": "Arsenal",
+   "market": "TEAM_OU:away_over_0.5",
+   "description": "Team goals: Arsenal over 0.5",
+   "probability": 0.7814095057952067,
+   "category": "high-probability (75-85%)",
+   "interval": [
+    0.7330105489804901,
+    0.8411632980283561
+   ],
+   "reliability_score": 59.6,
+   "data_quality": 0.865,
+   "family_sd": 0.06285143406397839,
+   "n_families": 3,
+   "n_eff": 1.0247214038683234,
+   "model_probs": {
+    "poisson": 0.808301683253265,
+    "dixon_coles": 0.8093454960700249,
+    "xg": 0.6906047250621867,
+    "elo": 0.8351002472952903
+   },
+   "odds": null,
+   "implied_probability": null,
+   "edge": null,
+   "value": false,
+   "backtest_support": "supported",
+   "backtest_detail": "TEAM_OU 0.75-0.85: backtest hit rate 80.3% (90% CI 77.1%-83.2%, n=458)",
+   "base_rate": 0.7096153846153846,
+   "warnings": [],
+   "components": {
+    "probability": 0.4535237644880169,
+    "history": 0.799316219468253,
+    "data_quality": 0.865,
+    "agreement": 0.4762380494668468,
+    "specificity": 0.47862747453214727,
+    "injury_certainty": 0.4,
+    "interval": 0.6394908365071134
+   }
+  },
+  {
+   "sport": "football",
+   "league": "EPL",
+   "match_id": "fd-EPL-20261206-Newcastle-Sunderland",
+   "start_time": "2026-12-06T14:00:00+00:00",
+   "home": "Newcastle",
+   "away": "Sunderland",
+   "market": "OU:over_1.5",
+   "description": "Total goals: over 1.5",
+   "probability": 0.7435873938814893,
+   "category": "preferred (65-75%)",
+   "interval": [
+    0.685227888269678,
+    0.796305622835838
+   ],
+   "reliability_score": 55.0,
+   "data_quality": 0.865,
+   "family_sd": 0.020925282744761943,
+   "n_families": 3,
+   "n_eff": 1.0247214038683234,
+   "model_probs": {
+    "poisson": 0.7169054354536972,
+    "dixon_coles": 0.7215195838624359,
+    "xg": 0.7660194575886766,
+    "elo": 0.7611476199772695
+   },
+   "odds": null,
+   "implied_probability": null,
+   "edge": null,
+   "value": false,
+   "backtest_support": "supported",
+   "backtest_detail": "OU 0.65-0.75: backtest hit rate 71.3% (90% CI 67.8%-74.5%, n=494)",
+   "base_rate": 0.7865384615384615,
+   "warnings": [],
+   "components": {
+    "probability": 0.35896848470372333,
+    "history": 0.5510317560720619,
+    "data_quality": 0.865,
+    "agreement": 0.8256226437936505,
+    "specificity": 0.2863404510464814,
+    "injury_certainty": 0.4,
+    "interval": 0.6297408847794667
+   }
+  },
+  {
+   "sport": "football",
+   "league": "EPL",
+   "match_id": "fd-EPL-20261206-Everton-Fulham",
+   "start_time": "2026-12-06T14:00:00+00:00",
+   "home": "Everton",
+   "away": "Fulham",
+   "market": "DC:12",
+   "description": "Double chance: Everton or Fulham",
+   "probability": 0.6673297822603615,
+   "category": "preferred (65-75%)",
+   "interval": [
+    0.6258306526900251,
+    0.6994805227199463
+   ],
+   "reliability_score": 54.1,
+   "data_quality": 0.865,
+   "family_sd": 0.01533294788622345,
+   "n_families": 4,
+   "n_eff": 1.08588686416234,
+   "model_probs": {
+    "poisson": 0.7077606797815715,
+    "dixon_coles": 0.6942197341839602,
+    "xg": 0.7334579378053352,
+    "elo": 0.7307977770624096,
+    "logistic": 0.7190587491958097,
+    "random_forest": 0.7209105154897397,
+    "xgboost": 0.6657355427742004,
+    "lightgbm": 0.6975003700883825
+   },
+   "odds": null,
+   "implied_probability": null,
+   "edge": null,
+   "value": false,
+   "backtest_support": "supported",
+   "backtest_detail": "DC 0.65-0.75: backtest hit rate 71.5% (90% CI 68.1%-74.7%, n=499)",
+   "base_rate": 0.7326923076923076,
+   "warnings": [],
+   "components": {
+    "probability": 0.16832445565090393,
+    "history": 0.5169126020952282,
+    "data_quality": 0.865,
+    "agreement": 0.8722254342814713,
+    "specificity": 0.4357501695463073,
+    "injury_certainty": 0.4,
+    "interval": 0.7545004332335961
+   }
+  },
+  {
+   "sport": "football",
+   "league": "EPL",
+   "match_id": "fd-EPL-20261206-Everton-Fulham",
+   "start_time": "2026-12-06T14:00:00+00:00",
+   "home": "Everton",
+   "away": "Fulham",
+   "market": "TEAM_OU:away_over_0.5",
+   "description": "Team goals: Fulham over 0.5",
+   "probability": 0.66614845351238,
+   "category": "preferred (65-75%)",
+   "interval": [
+    0.6001575142784559,
+    0.753740761089299
+   ],
+   "reliability_score": 53.7,
+   "data_quality": 0.865,
+   "family_sd": 0.035182699382278027,
+   "n_families": 3,
+   "n_eff": 1.0247214038683234,
+   "model_probs": {
+    "poisson": 0.6262667654110996,
+    "dixon_coles": 0.6248770656616406,
+    "xg": 0.6982689270297703,
+    "elo": 0.7018998233886985
+   },
+   "odds": null,
+   "implied_probability": null,
+   "edge": null,
+   "value": false,
+   "backtest_support": "supported",
+   "backtest_detail": "TEAM_OU 0.65-0.75: backtest hit rate 69.1% (90% CI 65.1%-72.8%, n=388)",
+   "base_rate": 0.7096153846153846,
+   "warnings": [],
+   "components": {
+    "probability": 0.16537113378094992,
+    "history": 0.799316219468253,
+    "data_quality": 0.865,
+    "agreement": 0.7068108384810164,
+    "specificity": 0.28977954068669803,
+    "injury_certainty": 0.4,
+    "interval": 0.48805584396385626
+   }
+  },
+  {
+   "sport": "football",
+   "league": "EPL",
+   "match_id": "fd-EPL-20261206-Tottenham-Arsenal",
+   "start_time": "2026-12-06T16:30:00+00:00",
+   "home": "Tottenham",
+   "away": "Arsenal",
+   "market": "OU:over_1.5",
+   "description": "Total goals: over 1.5",
+   "probability": 0.7044586419936585,
+   "category": "preferred (65-75%)",
+   "interval": [
+    0.6393716994617362,
+    0.7724926569987856
+   ],
+   "reliability_score": 53.1,
+   "data_quality": 0.865,
+   "family_sd": 0.049002810072344256,
+   "n_families": 3,
+   "n_eff": 1.0247214038683234,
+   "model_probs": {
+    "poisson": 0.7102344786334502,
+    "dixon_coles": 0.714114041367577,
+    "xg": 0.6417732603863331,
+    "elo": 0.7611473740525042
+   },
+   "odds": null,
+   "implied_probability": null,
+   "edge": null,
+   "value": false,
+   "backtest_support": "supported",
+   "backtest_detail": "OU 0.65-0.75: backtest hit rate 71.3% (90% CI 67.8%-74.5%, n=494)",
+   "base_rate": 0.7865384615384615,
+   "warnings": [],
+   "components": {
+    "probability": 0.26114660498414627,
+    "history": 0.5510317560720619,
+    "data_quality": 0.865,
+    "agreement": 0.5916432493971312,
+    "specificity": 0.5471987969653536,
+    "injury_certainty": 0.4,
+    "interval": 0.5562634748765022
+   }
+  }
+ ],
+ "matches": [
+  {
+   "sport": "football",
+   "league": "BUNDES",
+   "match_id": "fd-BUNDES-20261206-Schalke04-Dortmund",
+   "start_time": "2026-12-06T14:30:00+00:00",
+   "home": "Schalke 04",
+   "away": "Dortmund",
+   "expected": {
+    "goals_home": 0.9877222681866572,
+    "goals_away": 1.7803022921317837,
+    "total_goals": 2.768024560318441,
+    "most_likely_score": "1-1",
+    "most_likely_score_prob": 0.11750434746120042,
+    "lambda_log_sd": 0.16016307657068818
+   },
+   "data_quality": 0.865,
+   "notes": []
+  },
+  {
+   "sport": "football",
+   "league": "BUNDES",
+   "match_id": "fd-BUNDES-20261206-Elversberg-Stuttgart",
+   "start_time": "2026-12-06T16:30:00+00:00",
+   "home": "Elversberg",
+   "away": "Stuttgart",
+   "expected": {
+    "goals_home": 1.5741866767288202,
+    "goals_away": 1.8550739807358394,
+    "total_goals": 3.42926065746466,
+    "most_likely_score": "1-1",
+    "most_likely_score_prob": 0.10073318572147083,
+    "lambda_log_sd": 0.10256011190003841
+   },
+   "data_quality": 0.865,
+   "notes": []
+  },
+  {
+   "sport": "football",
+   "league": "EPL",
+   "match_id": "fd-EPL-20261206-Everton-Fulham",
+   "start_time": "2026-12-06T14:00:00+00:00",
+   "home": "Everton",
+   "away": "Fulham",
+   "expected": {
+    "goals_home": 1.3032503189960465,
+    "goals_away": 1.0876620580515586,
+    "total_goals": 2.390912377047605,
+    "most_likely_score": "1-1",
+    "most_likely_score_prob": 0.13604804005691504,
+    "lambda_log_sd": 0.13160892879525815
+   },
+   "data_quality": 0.865,
+   "notes": []
+  },
+  {
+   "sport": "football",
+   "league": "EPL",
+   "match_id": "fd-EPL-20261206-Newcastle-Sunderland",
+   "start_time": "2026-12-06T14:00:00+00:00",
+   "home": "Newcastle",
+   "away": "Sunderland",
+   "expected": {
+    "goals_home": 1.6674370167400099,
+    "goals_away": 0.9654176051985577,
+    "total_goals": 2.6328546219385673,
+    "most_likely_score": "1-1",
+    "most_likely_score_prob": 0.12130020449177371,
+    "lambda_log_sd": 0.10382164773467392
+   },
+   "data_quality": 0.865,
+   "notes": []
+  },
+  {
+   "sport": "football",
+   "league": "EPL",
+   "match_id": "fd-EPL-20261206-Tottenham-Arsenal",
+   "start_time": "2026-12-06T16:30:00+00:00",
+   "home": "Tottenham",
+   "away": "Arsenal",
+   "expected": {
+    "goals_home": 0.9024177956701384,
+    "goals_away": 1.5511098837283306,
+    "total_goals": 2.453527679398469,
+    "most_likely_score": "0-1",
+    "most_likely_score_prob": 0.12755296361239196,
+    "lambda_log_sd": 0.10372095470908749
+   },
+   "data_quality": 0.865,
+   "notes": []
+  },
+  {
+   "sport": "football",
+   "league": "LALIGA",
+   "match_id": "fd-LALIGA-20261206-Osasuna-Elche",
+   "start_time": "2026-12-06T13:00:00+00:00",
+   "home": "Osasuna",
+   "away": "Elche",
+   "expected": {
+    "goals_home": 1.536220642804436,
+    "goals_away": 1.1424333305117391,
+    "total_goals": 2.678653973316175,
+    "most_likely_score": "1-1",
+    "most_likely_score_prob": 0.12213394891476378,
+    "lambda_log_sd": 0.09293992671796107
+   },
+   "data_quality": 0.866,
+   "notes": []
+  },
+  {
+   "sport": "football",
+   "league": "LALIGA",
+   "match_id": "fd-LALIGA-20261206-AthBilbao-RealMadrid",
+   "start_time": "2026-12-06T15:15:00+00:00",
+   "home": "Ath Bilbao",
+   "away": "Real Madrid",
+   "expected": {
+    "goals_home": 1.0858353861271623,
+    "goals_away": 1.725369040483884,
+    "total_goals": 2.811204426611046,
+    "most_likely_score": "1-1",
+    "most_likely_score_prob": 0.11419119073123238,
+    "lambda_log_sd": 0.1105227664628141
+   },
+   "data_quality": 0.866,
+   "notes": []
+  },
+  {
+   "sport": "football",
+   "league": "LALIGA",
+   "match_id": "fd-LALIGA-20261206-Getafe-Valencia",
+   "start_time": "2026-12-06T17:30:00+00:00",
+   "home": "Getafe",
+   "away": "Valencia",
+   "expected": {
+    "goals_home": 1.0619137777091923,
+    "goals_away": 0.9594876678057722,
+    "total_goals": 2.0214014455149645,
+    "most_likely_score": "1-0",
+    "most_likely_score_prob": 0.1388327204761374,
+    "lambda_log_sd": 0.21653123853294962
+   },
+   "data_quality": 0.866,
+   "notes": []
+  },
+  {
+   "sport": "football",
+   "league": "LALIGA",
+   "match_id": "fd-LALIGA-20261206-AthMadrid-Betis",
+   "start_time": "2026-12-06T20:00:00+00:00",
+   "home": "Ath Madrid",
+   "away": "Betis",
+   "expected": {
+    "goals_home": 1.9211806966096618,
+    "goals_away": 1.0505288277100682,
+    "total_goals": 2.97170952431973,
+    "most_likely_score": "1-1",
+    "most_likely_score_prob": 0.10477505472792153,
+    "lambda_log_sd": 0.1106144552022158
+   },
+   "data_quality": 0.867,
+   "notes": []
+  },
+  {
+   "sport": "football",
+   "league": "SERIEA",
+   "match_id": "fd-SERIEA-20261206-Genoa-Torino",
+   "start_time": "2026-12-06T11:30:00+00:00",
+   "home": "Genoa",
+   "away": "Torino",
+   "expected": {
+    "goals_home": 1.33960971375789,
+    "goals_away": 1.1023757199740685,
+    "total_goals": 2.4419854337319586,
+    "most_likely_score": "1-1",
+    "most_likely_score_prob": 0.13525515238133376,
+    "lambda_log_sd": 0.09996288799267722
+   },
+   "data_quality": 0.865,
+   "notes": []
+  },
+  {
+   "sport": "football",
+   "league": "SERIEA",
+   "match_id": "fd-SERIEA-20261206-Lazio-Atalanta",
+   "start_time": "2026-12-06T14:00:00+00:00",
+   "home": "Lazio",
+   "away": "Atalanta",
+   "expected": {
+    "goals_home": 1.6492139876841518,
+    "goals_away": 1.2092984490055285,
+    "total_goals": 2.85851243668968,
+    "most_likely_score": "1-1",
+    "most_likely_score_prob": 0.12043744924032322,
+    "lambda_log_sd": 0.12037832975838914
+   },
+   "data_quality": 0.865,
+   "notes": []
+  },
+  {
+   "sport": "football",
+   "league": "SERIEA",
+   "match_id": "fd-SERIEA-20261206-Juventus-Udinese",
+   "start_time": "2026-12-06T17:00:00+00:00",
+   "home": "Juventus",
+   "away": "Udinese",
+   "expected": {
+    "goals_home": 1.878755632381682,
+    "goals_away": 0.8154117694299133,
+    "total_goals": 2.6941674018115953,
+    "most_likely_score": "1-0",
+    "most_likely_score_prob": 0.12152378799402248,
+    "lambda_log_sd": 0.0864721079299024
+   },
+   "data_quality": 0.865,
+   "notes": []
+  },
+  {
+   "sport": "football",
+   "league": "SERIEA",
+   "match_id": "fd-SERIEA-20261206-Milan-Parma",
+   "start_time": "2026-12-06T19:45:00+00:00",
+   "home": "Milan",
+   "away": "Parma",
+   "expected": {
+    "goals_home": 2.004708642575328,
+    "goals_away": 0.7018366207272803,
+    "total_goals": 2.7065452633026084,
+    "most_likely_score": "2-0",
+    "most_likely_score_prob": 0.13416478653975264,
+    "lambda_log_sd": 0.11058212471228518
+   },
+   "data_quality": 0.865,
+   "notes": []
+  }
+ ]
+}
