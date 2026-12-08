@@ -1,0 +1,1049 @@
+{
+ "target_date": "2026-12-08",
+ "started_at": "2026-12-08T16:37:52.421840+00:00",
+ "finished_at": "2026-12-08T16:39:34.407627+00:00",
+ "disclaimer": "Probabilities are model estimates, not guarantees. Categories (60/65/75/85%) are filters. Backtests show these models roughly match \u2013 and on some markets trail \u2013 bookmaker prices; no long-run profit is implied. Bet responsibly and only with money you can afford to lose.",
+ "steps": [
+  {
+   "time": "2026-12-08T16:37:52.421906+00:00",
+   "step": "1-fixtures",
+   "detail": "football: looking for fixtures on 2026-12-08 in UCL"
+  },
+  {
+   "time": "2026-12-08T16:37:52.442429+00:00",
+   "step": "1-fixtures",
+   "detail": "football: 9 fixtures in 1 competitions"
+  },
+  {
+   "time": "2026-12-08T16:37:52.443301+00:00",
+   "step": "2/3-history",
+   "detail": "UCL: loading results/statistics history"
+  },
+  {
+   "time": "2026-12-08T16:38:02.093027+00:00",
+   "step": "5/6-form+strength",
+   "detail": "UCL: fitting Poisson, Dixon-Coles, xG, Elo and ML models"
+  },
+  {
+   "time": "2026-12-08T16:38:23.393116+00:00",
+   "step": "7/8/9-models",
+   "detail": "UCL: 9 matches priced in 31s"
+  },
+  {
+   "time": "2026-12-08T16:39:34.401095+00:00",
+   "step": "10-rank",
+   "detail": "ranking opportunities"
+  },
+  {
+   "time": "2026-12-08T16:39:34.407592+00:00",
+   "step": "10-rank",
+   "detail": "18 opportunities passed the filters (min probability 60%, min data quality 60%)"
+  }
+ ],
+ "limitations": [
+  "UCL: Cup model is trained on a pooled ESPN dataset (major European leagues + UEFA competitions); cross-league strength relies on the relatively few European fixtures."
+ ],
+ "opportunities": [
+  {
+   "sport": "football",
+   "league": "UCL",
+   "match_id": "espn-401915286",
+   "start_time": "2026-12-08T20:00:00+00:00",
+   "home": "Aston Villa",
+   "away": "Paris Saint-Germain",
+   "market": "AH:away_+1.5",
+   "description": "Asian handicap: Paris Saint-Germain +1.5",
+   "probability": 0.8350512878673911,
+   "category": "high-probability (75-85%)",
+   "interval": [
+    0.7694805196280796,
+    0.8848823869579678
+   ],
+   "reliability_score": 77.5,
+   "data_quality": 0.85,
+   "family_sd": 0.03272026609473815,
+   "n_families": 3,
+   "n_eff": 1.049042748492001,
+   "model_probs": {
+    "poisson": 0.8201972683384067,
+    "dixon_coles": 0.81219836390512,
+    "xg": 0.8490034213129972,
+    "elo": 0.8959556633555708
+   },
+   "odds": null,
+   "implied_probability": null,
+   "edge": null,
+   "value": false,
+   "backtest_support": "supported",
+   "backtest_detail": "AH 0.75-0.85: backtest hit rate 82.2% (90% CI 75.4%-87.5%, n=107)",
+   "base_rate": 0.6754966887417219,
+   "warnings": [],
+   "components": {
+    "probability": 0.5876282196684779,
+    "history": 1.0,
+    "data_quality": 0.85,
+    "agreement": 0.727331115877182,
+    "specificity": 1.0,
+    "injury_certainty": 0.4,
+    "interval": 0.6153271089003726
+   }
+  },
+  {
+   "sport": "football",
+   "league": "UCL",
+   "match_id": "espn-401915285",
+   "start_time": "2026-12-08T20:00:00+00:00",
+   "home": "Barcelona",
+   "away": "Manchester City",
+   "market": "TEAM_OU:home_over_0.5",
+   "description": "Team goals: Barcelona over 0.5",
+   "probability": 0.9273643608437573,
+   "category": "very-high-probability (85%+)",
+   "interval": [
+    0.8834472674349418,
+    0.957530761345208
+   ],
+   "reliability_score": 76.1,
+   "data_quality": 0.85,
+   "family_sd": 0.016721476073446876,
+   "n_families": 3,
+   "n_eff": 1.049042748492001,
+   "model_probs": {
+    "poisson": 0.9294121544102246,
+    "dixon_coles": 0.9248884628688153,
+    "xg": 0.940231599474842,
+    "elo": 0.900080444951537
+   },
+   "odds": null,
+   "implied_probability": null,
+   "edge": null,
+   "value": false,
+   "backtest_support": "supported",
+   "backtest_detail": "TEAM_OU 0.85-1.00: backtest hit rate 95.2% (90% CI 90.5%-97.6%, n=104)",
+   "base_rate": 0.8278145695364238,
+   "warnings": [],
+   "components": {
+    "probability": 0.8184109021093933,
+    "history": 0.8176155053400048,
+    "data_quality": 0.85,
+    "agreement": 0.8606543660546093,
+    "specificity": 0.663665275382223,
+    "injury_certainty": 0.4,
+    "interval": 0.7530550202991129
+   }
+  },
+  {
+   "sport": "football",
+   "league": "UCL",
+   "match_id": "espn-401915284",
+   "start_time": "2026-12-08T20:00:00+00:00",
+   "home": "Bayern Munich",
+   "away": "Slavia Prague",
+   "market": "DC:1X",
+   "description": "Double chance: Bayern Munich or draw",
+   "probability": 0.9572917298641193,
+   "category": "very-high-probability (85%+)",
+   "interval": [
+    0.9184683009603654,
+    0.9763645810689308
+   ],
+   "reliability_score": 74.0,
+   "data_quality": 0.6,
+   "family_sd": 0.031208871257305405,
+   "n_families": 4,
+   "n_eff": 1.091219096334186,
+   "model_probs": {
+    "poisson": 0.9798366669306773,
+    "dixon_coles": 0.9818755796419288,
+    "xg": 0.9076472612304366,
+    "elo": 0.9825831107460933,
+    "logistic": 0.9844861437020532,
+    "random_forest": 0.9270245485920467,
+    "xgboost": 0.926372766494751,
+    "lightgbm": 0.9483362454147046
+   },
+   "odds": null,
+   "implied_probability": null,
+   "edge": null,
+   "value": false,
+   "backtest_support": "insufficient",
+   "backtest_detail": "only 48 backtest predictions in the 0.85-1.00 band for DC",
+   "base_rate": 0.6622516556291391,
+   "warnings": [
+    "label not verified: only 48 backtest predictions in the 0.85-1.00 band for DC"
+   ],
+   "components": {
+    "probability": 0.8932293246602981,
+    "history": 0.65,
+    "data_quality": 0.6,
+    "agreement": 0.7399260728557883,
+    "specificity": 1.0,
+    "injury_certainty": 0.4,
+    "interval": 0.8070123996381153
+   }
+  },
+  {
+   "sport": "football",
+   "league": "UCL",
+   "match_id": "espn-401915284",
+   "start_time": "2026-12-08T20:00:00+00:00",
+   "home": "Bayern Munich",
+   "away": "Slavia Prague",
+   "market": "DNB:home",
+   "description": "Draw no bet: Bayern Munich",
+   "probability": 0.9525139713325474,
+   "category": "very-high-probability (85%+)",
+   "interval": [
+    0.9053511413929696,
+    0.9733162073467574
+   ],
+   "reliability_score": 73.0,
+   "data_quality": 0.6,
+   "family_sd": 0.0358996707447704,
+   "n_families": 4,
+   "n_eff": 1.091219096334186,
+   "model_probs": {
+    "poisson": 0.9786809845358612,
+    "dixon_coles": 0.9808775267633273,
+    "xg": 0.8948505657637082,
+    "elo": 0.9809028983362297,
+    "logistic": 0.9834283124762736,
+    "random_forest": 0.9174214234556569,
+    "xgboost": 0.9184980988502502,
+    "lightgbm": 0.9432036708953387
+   },
+   "odds": null,
+   "implied_probability": null,
+   "edge": null,
+   "value": false,
+   "backtest_support": "insufficient",
+   "backtest_detail": "only 17 backtest predictions in the 0.85-1.00 band for DNB",
+   "base_rate": 0.6046511627906976,
+   "warnings": [
+    "label not verified: only 17 backtest predictions in the 0.85-1.00 band for DNB"
+   ],
+   "components": {
+    "probability": 0.8812849283313686,
+    "history": 0.65,
+    "data_quality": 0.6,
+    "agreement": 0.7008360771269133,
+    "specificity": 1.0,
+    "injury_certainty": 0.4,
+    "interval": 0.7734497801540405
+   }
+  },
+  {
+   "sport": "football",
+   "league": "UCL",
+   "match_id": "espn-401915285",
+   "start_time": "2026-12-08T20:00:00+00:00",
+   "home": "Barcelona",
+   "away": "Manchester City",
+   "market": "DC:1X",
+   "description": "Double chance: Barcelona or draw",
+   "probability": 0.7827144582055575,
+   "category": "high-probability (75-85%)",
+   "interval": [
+    0.6876372080549731,
+    0.8552209077295914
+   ],
+   "reliability_score": 69.6,
+   "data_quality": 0.85,
+   "family_sd": 0.04436741444370879,
+   "n_families": 4,
+   "n_eff": 1.091219096334186,
+   "model_probs": {
+    "poisson": 0.7449945815495775,
+    "dixon_coles": 0.7312447793270516,
+    "xg": 0.8048430048417373,
+    "elo": 0.8520373675176707,
+    "logistic": 0.8347570446607054,
+    "random_forest": 0.8518817606997334,
+    "xgboost": 0.8533831834793091,
+    "lightgbm": 0.8174172406310627
+   },
+   "odds": null,
+   "implied_probability": null,
+   "edge": null,
+   "value": false,
+   "backtest_support": "supported",
+   "backtest_detail": "DC 0.75-0.85: backtest hit rate 86.4% (90% CI 81.7%-90.1%, n=177)",
+   "base_rate": 0.6622516556291391,
+   "warnings": [],
+   "components": {
+    "probability": 0.45678614551389385,
+    "history": 1.0,
+    "data_quality": 0.85,
+    "agreement": 0.6302715463024267,
+    "specificity": 0.803085350509456,
+    "injury_certainty": 0.4,
+    "interval": 0.44138766775127236
+   }
+  },
+  {
+   "sport": "football",
+   "league": "UCL",
+   "match_id": "espn-401915371",
+   "start_time": "2026-12-08T20:00:00+00:00",
+   "home": "Manchester United",
+   "away": "RB Leipzig",
+   "market": "TEAM_OU:home_over_0.5",
+   "description": "Team goals: Manchester United over 0.5",
+   "probability": 0.9031451743541486,
+   "category": "very-high-probability (85%+)",
+   "interval": [
+    0.854583719814545,
+    0.9389120080268543
+   ],
+   "reliability_score": 69.1,
+   "data_quality": 0.85,
+   "family_sd": 0.04192390437731987,
+   "n_families": 3,
+   "n_eff": 1.049042748492001,
+   "model_probs": {
+    "poisson": 0.905667340192017,
+    "dixon_coles": 0.908072628945319,
+    "xg": 0.9280400229981158,
+    "elo": 0.8304284940810351
+   },
+   "odds": null,
+   "implied_probability": null,
+   "edge": null,
+   "value": false,
+   "backtest_support": "supported",
+   "backtest_detail": "TEAM_OU 0.85-1.00: backtest hit rate 95.2% (90% CI 90.5%-97.6%, n=104)",
+   "base_rate": 0.8278145695364238,
+   "warnings": [],
+   "components": {
+    "probability": 0.7578629358853717,
+    "history": 0.8176155053400048,
+    "data_quality": 0.85,
+    "agreement": 0.6506341301890011,
+    "specificity": 0.5022040321181653,
+    "injury_certainty": 0.4,
+    "interval": 0.718905705958969
+   }
+  },
+  {
+   "sport": "football",
+   "league": "UCL",
+   "match_id": "espn-401915285",
+   "start_time": "2026-12-08T20:00:00+00:00",
+   "home": "Barcelona",
+   "away": "Manchester City",
+   "market": "OU:over_1.5",
+   "description": "Total goals: over 1.5",
+   "probability": 0.9260079623324012,
+   "category": "very-high-probability (85%+)",
+   "interval": [
+    0.8785226775857583,
+    0.9588139919777608
+   ],
+   "reliability_score": 68.1,
+   "data_quality": 0.85,
+   "family_sd": 0.032662864155353,
+   "n_families": 3,
+   "n_eff": 1.049042748492001,
+   "model_probs": {
+    "poisson": 0.9360368594848875,
+    "dixon_coles": 0.9350057928320773,
+    "xg": 0.9327659036265243,
+    "elo": 0.8648982901833858
+   },
+   "odds": null,
+   "implied_probability": null,
+   "edge": null,
+   "value": false,
+   "backtest_support": "supported",
+   "backtest_detail": "OU 0.85-1.00: backtest hit rate 93.7% (90% CI 90.7%-95.8%, n=253)",
+   "base_rate": 0.847682119205298,
+   "warnings": [],
+   "components": {
+    "probability": 0.8150199058310031,
+    "history": 0.6338610271064655,
+    "data_quality": 0.85,
+    "agreement": 0.7278094653720584,
+    "specificity": 0.5221722875140216,
+    "injury_certainty": 0.4,
+    "interval": 0.7323622853599915
+   }
+  },
+  {
+   "sport": "football",
+   "league": "UCL",
+   "match_id": "espn-401915284",
+   "start_time": "2026-12-08T20:00:00+00:00",
+   "home": "Bayern Munich",
+   "away": "Slavia Prague",
+   "market": "AH:home_-1.0",
+   "description": "Asian handicap: Bayern Munich -1.0",
+   "probability": 0.8683522745834122,
+   "category": "very-high-probability (85%+)",
+   "interval": [
+    0.7208014271367071,
+    0.943371355710684
+   ],
+   "reliability_score": 67.5,
+   "data_quality": 0.6,
+   "family_sd": 0.08202278706851285,
+   "n_families": 3,
+   "n_eff": 1.049042748492001,
+   "model_probs": {
+    "poisson": 0.9158213087186561,
+    "dixon_coles": 0.9206796067257917,
+    "xg": 0.7395747644357714,
+    "elo": 0.9085013524225903
+   },
+   "odds": null,
+   "implied_probability": null,
+   "edge": null,
+   "value": false,
+   "backtest_support": "supported",
+   "backtest_detail": "AH 0.85-1.00: backtest hit rate 94.6% (90% CI 90.3%-97.0%, n=129)",
+   "base_rate": 0.4016393442622951,
+   "warnings": [],
+   "components": {
+    "probability": 0.6708806864585306,
+    "history": 1.0,
+    "data_quality": 0.6,
+    "agreement": 0.3164767744290595,
+    "specificity": 1.0,
+    "injury_certainty": 0.4,
+    "interval": 0.25810023808674387
+   }
+  },
+  {
+   "sport": "football",
+   "league": "UCL",
+   "match_id": "espn-401915371",
+   "start_time": "2026-12-08T20:00:00+00:00",
+   "home": "Manchester United",
+   "away": "RB Leipzig",
+   "market": "OU:over_1.5",
+   "description": "Total goals: over 1.5",
+   "probability": 0.9069107974437308,
+   "category": "very-high-probability (85%+)",
+   "interval": [
+    0.8563292483220099,
+    0.9428621051766181
+   ],
+   "reliability_score": 65.1,
+   "data_quality": 0.85,
+   "family_sd": 0.033441411514777364,
+   "n_families": 3,
+   "n_eff": 1.049042748492001,
+   "model_probs": {
+    "poisson": 0.8986450754389135,
+    "dixon_coles": 0.8968656611181015,
+    "xg": 0.9463135388093226,
+    "elo": 0.8649016712425395
+   },
+   "odds": null,
+   "implied_probability": null,
+   "edge": null,
+   "value": false,
+   "backtest_support": "supported",
+   "backtest_detail": "OU 0.85-1.00: backtest hit rate 93.7% (90% CI 90.7%-95.8%, n=253)",
+   "base_rate": 0.847682119205298,
+   "warnings": [],
+   "components": {
+    "probability": 0.7672769936093271,
+    "history": 0.6338610271064655,
+    "data_quality": 0.85,
+    "agreement": 0.7213215707101885,
+    "specificity": 0.3948578549228854,
+    "injury_certainty": 0.4,
+    "interval": 0.7115571438179726
+   }
+  },
+  {
+   "sport": "football",
+   "league": "UCL",
+   "match_id": "espn-401915286",
+   "start_time": "2026-12-08T20:00:00+00:00",
+   "home": "Aston Villa",
+   "away": "Paris Saint-Germain",
+   "market": "AH:home_+1.5",
+   "description": "Asian handicap: Aston Villa +1.5",
+   "probability": 0.7514768524472624,
+   "category": "high-probability (75-85%)",
+   "interval": [
+    0.6416306452363263,
+    0.8232760218794131
+   ],
+   "reliability_score": 64.5,
+   "data_quality": 0.85,
+   "family_sd": 0.056950008835271064,
+   "n_families": 3,
+   "n_eff": 1.049042748492001,
+   "model_probs": {
+    "poisson": 0.7916948111717178,
+    "dixon_coles": 0.8028710963475616,
+    "xg": 0.6884950945199647,
+    "elo": 0.667202874266713
+   },
+   "odds": null,
+   "implied_probability": null,
+   "edge": null,
+   "value": false,
+   "backtest_support": "supported",
+   "backtest_detail": "AH 0.75-0.85: backtest hit rate 82.2% (90% CI 75.4%-87.5%, n=107)",
+   "base_rate": 0.8543046357615894,
+   "warnings": [],
+   "components": {
+    "probability": 0.378692131118156,
+    "history": 1.0,
+    "data_quality": 0.85,
+    "agreement": 0.5254165930394078,
+    "specificity": 0.6855185554288472,
+    "injury_certainty": 0.4,
+    "interval": 0.3945154111897107
+   }
+  },
+  {
+   "sport": "football",
+   "league": "UCL",
+   "match_id": "espn-401915287",
+   "start_time": "2026-12-08T20:00:00+00:00",
+   "home": "Napoli",
+   "away": "Club Brugge",
+   "market": "AH:away_+1.5",
+   "description": "Asian handicap: Club Brugge +1.5",
+   "probability": 0.7756254562012482,
+   "category": "high-probability (75-85%)",
+   "interval": [
+    0.7063653342777131,
+    0.8283900825229297
+   ],
+   "reliability_score": 62.9,
+   "data_quality": 0.7,
+   "family_sd": 0.06657895700386966,
+   "n_families": 3,
+   "n_eff": 1.049042748492001,
+   "model_probs": {
+    "poisson": 0.7918533581426758,
+    "dixon_coles": 0.7827835906736277,
+    "xg": 0.7067410983328465,
+    "elo": 0.8698220320681523
+   },
+   "odds": null,
+   "implied_probability": null,
+   "edge": null,
+   "value": false,
+   "backtest_support": "supported",
+   "backtest_detail": "AH 0.75-0.85: backtest hit rate 82.2% (90% CI 75.4%-87.5%, n=107)",
+   "base_rate": 0.6754966887417219,
+   "warnings": [],
+   "components": {
+    "probability": 0.43906364050312063,
+    "history": 1.0,
+    "data_quality": 0.7,
+    "agreement": 0.4451753583010861,
+    "specificity": 0.6675251163968425,
+    "injury_certainty": 0.4,
+    "interval": 0.5932508391826113
+   }
+  },
+  {
+   "sport": "football",
+   "league": "UCL",
+   "match_id": "espn-401915287",
+   "start_time": "2026-12-08T20:00:00+00:00",
+   "home": "Napoli",
+   "away": "Club Brugge",
+   "market": "AH:home_+1.5",
+   "description": "Asian handicap: Napoli +1.5",
+   "probability": 0.8108782009879009,
+   "category": "high-probability (75-85%)",
+   "interval": [
+    0.7264128242147867,
+    0.8649601932864532
+   ],
+   "reliability_score": 60.0,
+   "data_quality": 0.7,
+   "family_sd": 0.05653372743463892,
+   "n_families": 3,
+   "n_eff": 1.049042748492001,
+   "model_probs": {
+    "poisson": 0.8140105976090387,
+    "dixon_coles": 0.8224076124338788,
+    "xg": 0.8402795557473596,
+    "elo": 0.7108402168446272
+   },
+   "odds": null,
+   "implied_probability": null,
+   "edge": null,
+   "value": false,
+   "backtest_support": "supported",
+   "backtest_detail": "AH 0.75-0.85: backtest hit rate 82.2% (90% CI 75.4%-87.5%, n=107)",
+   "base_rate": 0.8543046357615894,
+   "warnings": [],
+   "components": {
+    "probability": 0.5271955024697522,
+    "history": 1.0,
+    "data_quality": 0.7,
+    "agreement": 0.5288856047113424,
+    "specificity": 0.2895095651579238,
+    "injury_certainty": 0.4,
+    "interval": 0.5381754364277782
+   }
+  },
+  {
+   "sport": "football",
+   "league": "UCL",
+   "match_id": "espn-401915288",
+   "start_time": "2026-12-08T20:00:00+00:00",
+   "home": "AS Roma",
+   "away": "Sporting CP",
+   "market": "DC:12",
+   "description": "Double chance: AS Roma or Sporting CP",
+   "probability": 0.7758874629824677,
+   "category": "high-probability (75-85%)",
+   "interval": [
+    0.7601949617965253,
+    0.7917255255390399
+   ],
+   "reliability_score": 54.3,
+   "data_quality": 0.85,
+   "family_sd": 0.02065034151637779,
+   "n_families": 4,
+   "n_eff": 1.091219096334186,
+   "model_probs": {
+    "poisson": 0.783887153936192,
+    "dixon_coles": 0.7829002567157065,
+    "xg": 0.7920631363839636,
+    "elo": 0.7418244115446035,
+    "logistic": 0.840592439416082,
+    "random_forest": 0.7782228349126425,
+    "xgboost": 0.738376796245575,
+    "lightgbm": 0.7153041604651991
+   },
+   "odds": null,
+   "implied_probability": null,
+   "edge": null,
+   "value": false,
+   "backtest_support": "supported",
+   "backtest_detail": "DC 0.75-0.85: backtest hit rate 86.4% (90% CI 81.7%-90.1%, n=177)",
+   "base_rate": 0.8543046357615894,
+   "warnings": [
+    "model did not beat the base rate for this market in backtest (Brier skill -0.025)"
+   ],
+   "components": {
+    "probability": 0.4397186574561693,
+    "history": 0.2,
+    "data_quality": 0.85,
+    "agreement": 0.8279138206968517,
+    "specificity": 0.5227811518608116,
+    "injury_certainty": 0.4,
+    "interval": 0.894898120858285
+   }
+  },
+  {
+   "sport": "football",
+   "league": "UCL",
+   "match_id": "espn-401915286",
+   "start_time": "2026-12-08T20:00:00+00:00",
+   "home": "Aston Villa",
+   "away": "Paris Saint-Germain",
+   "market": "DC:12",
+   "description": "Double chance: Aston Villa or Paris Saint-Germain",
+   "probability": 0.7865897279168861,
+   "category": "high-probability (75-85%)",
+   "interval": [
+    0.7652946358959994,
+    0.8149718946888801
+   ],
+   "reliability_score": 52.6,
+   "data_quality": 0.85,
+   "family_sd": 0.027138475373926496,
+   "n_families": 4,
+   "n_eff": 1.091219096334186,
+   "model_probs": {
+    "poisson": 0.7699952656288841,
+    "dixon_coles": 0.7665220951109897,
+    "xg": 0.8048856385425607,
+    "elo": 0.7628975192923381,
+    "logistic": 0.8286542457767682,
+    "random_forest": 0.8232431000956164,
+    "xgboost": 0.8214566111564636,
+    "lightgbm": 0.8430076835145266
+   },
+   "odds": null,
+   "implied_probability": null,
+   "edge": null,
+   "value": false,
+   "backtest_support": "supported",
+   "backtest_detail": "DC 0.75-0.85: backtest hit rate 86.4% (90% CI 81.7%-90.1%, n=177)",
+   "base_rate": 0.8543046357615894,
+   "warnings": [
+    "model did not beat the base rate for this market in backtest (Brier skill -0.025)"
+   ],
+   "components": {
+    "probability": 0.46647431979221526,
+    "history": 0.2,
+    "data_quality": 0.85,
+    "agreement": 0.7738460385506125,
+    "specificity": 0.45143271896468906,
+    "injury_certainty": 0.4,
+    "interval": 0.8344091373570645
+   }
+  },
+  {
+   "sport": "football",
+   "league": "UCL",
+   "match_id": "espn-401915287",
+   "start_time": "2026-12-08T20:00:00+00:00",
+   "home": "Napoli",
+   "away": "Club Brugge",
+   "market": "DC:12",
+   "description": "Double chance: Napoli or Club Brugge",
+   "probability": 0.7808345976060445,
+   "category": "high-probability (75-85%)",
+   "interval": [
+    0.7638438476859832,
+    0.7979640627908466
+   ],
+   "reliability_score": 51.8,
+   "data_quality": 0.7,
+   "family_sd": 0.020114192493745044,
+   "n_families": 4,
+   "n_eff": 1.091219096334186,
+   "model_probs": {
+    "poisson": 0.7730630743936922,
+    "dixon_coles": 0.7715788882576848,
+    "xg": 0.8007086346858299,
+    "elo": 0.7509719873400009,
+    "logistic": 0.7893935042715334,
+    "random_forest": 0.7920502372108851,
+    "xgboost": 0.793238639831543,
+    "lightgbm": 0.8085393559276214
+   },
+   "odds": null,
+   "implied_probability": null,
+   "edge": null,
+   "value": false,
+   "backtest_support": "supported",
+   "backtest_detail": "DC 0.75-0.85: backtest hit rate 86.4% (90% CI 81.7%-90.1%, n=177)",
+   "base_rate": 0.8543046357615894,
+   "warnings": [
+    "model did not beat the base rate for this market in backtest (Brier skill -0.025)"
+   ],
+   "components": {
+    "probability": 0.4520864940151112,
+    "history": 0.2,
+    "data_quality": 0.7,
+    "agreement": 0.8323817292187913,
+    "specificity": 0.4898002543702999,
+    "injury_certainty": 0.4,
+    "interval": 0.8862659496504554
+   }
+  },
+  {
+   "sport": "football",
+   "league": "UCL",
+   "match_id": "espn-401915371",
+   "start_time": "2026-12-08T20:00:00+00:00",
+   "home": "Manchester United",
+   "away": "RB Leipzig",
+   "market": "DC:12",
+   "description": "Double chance: Manchester United or RB Leipzig",
+   "probability": 0.8075695682167391,
+   "category": "high-probability (75-85%)",
+   "interval": [
+    0.787506047919178,
+    0.8305325495651421
+   ],
+   "reliability_score": 50.4,
+   "data_quality": 0.85,
+   "family_sd": 0.037707305320003874,
+   "n_families": 4,
+   "n_eff": 1.091219096334186,
+   "model_probs": {
+    "poisson": 0.8056346646638182,
+    "dixon_coles": 0.8067458514769908,
+    "xg": 0.8158985514048773,
+    "elo": 0.7389823593985908,
+    "logistic": 0.8385688937445754,
+    "random_forest": 0.7944552512864091,
+    "xgboost": 0.8519824743270874,
+    "lightgbm": 0.8736502190986118
+   },
+   "odds": null,
+   "implied_probability": null,
+   "edge": null,
+   "value": false,
+   "backtest_support": "supported",
+   "backtest_detail": "DC 0.75-0.85: backtest hit rate 86.4% (90% CI 81.7%-90.1%, n=177)",
+   "base_rate": 0.8543046357615894,
+   "warnings": [
+    "model did not beat the base rate for this market in backtest (Brier skill -0.025)"
+   ],
+   "components": {
+    "probability": 0.5189239205418478,
+    "history": 0.2,
+    "data_quality": 0.85,
+    "agreement": 0.6857724556666344,
+    "specificity": 0.311567116965669,
+    "injury_certainty": 0.4,
+    "interval": 0.8565783278467862
+   }
+  },
+  {
+   "sport": "football",
+   "league": "UCL",
+   "match_id": "espn-401915288",
+   "start_time": "2026-12-08T20:00:00+00:00",
+   "home": "AS Roma",
+   "away": "Sporting CP",
+   "market": "AH:away_+1.0",
+   "description": "Asian handicap: Sporting CP +1.0",
+   "probability": 0.6425381975484455,
+   "category": "minimum (60-65%)",
+   "interval": [
+    0.549736441330855,
+    0.7169003451288996
+   ],
+   "reliability_score": 49.2,
+   "data_quality": 0.85,
+   "family_sd": 0.03476008331507918,
+   "n_families": 3,
+   "n_eff": 1.049042748492001,
+   "model_probs": {
+    "poisson": 0.6200748898954818,
+    "dixon_coles": 0.6093063125315709,
+    "xg": 0.6804872125582868,
+    "elo": 0.6944497753575746
+   },
+   "odds": null,
+   "implied_probability": null,
+   "edge": null,
+   "value": false,
+   "backtest_support": "insufficient",
+   "backtest_detail": "only 36 backtest predictions in the 0.60-0.65 band for AH",
+   "base_rate": 0.5983606557377049,
+   "warnings": [
+    "90% interval reaches 55% \u2013 below the minimum threshold",
+    "label not verified: only 36 backtest predictions in the 0.60-0.65 band for AH"
+   ],
+   "components": {
+    "probability": 0.10634549387111392,
+    "history": 0.65,
+    "data_quality": 0.85,
+    "agreement": 0.7103326390410067,
+    "specificity": 0.29451694540493756,
+    "injury_certainty": 0.4,
+    "interval": 0.44278698733985133
+   }
+  },
+  {
+   "sport": "football",
+   "league": "UCL",
+   "match_id": "espn-401915288",
+   "start_time": "2026-12-08T20:00:00+00:00",
+   "home": "AS Roma",
+   "away": "Sporting CP",
+   "market": "1H_OU:over_0.5",
+   "description": "First-half goals: over 0.5",
+   "probability": 0.7895099863929734,
+   "category": "high-probability (75-85%)",
+   "interval": [
+    0.7511003979635288,
+    0.8233522263474563
+   ],
+   "reliability_score": 35.4,
+   "data_quality": 0.85,
+   "family_sd": 0.018473048104137742,
+   "n_families": 3,
+   "n_eff": 1.049042748492001,
+   "model_probs": {
+    "poisson": 0.7782292161181569,
+    "dixon_coles": 0.775840135355927,
+    "xg": 0.8194158471213902,
+    "elo": 0.7844794534040765
+   },
+   "odds": null,
+   "implied_probability": null,
+   "edge": null,
+   "value": false,
+   "backtest_support": "not supported",
+   "backtest_detail": "1H_OU 0.75-0.85: backtest hit rate only 78.9% (90% CI 71.8%-84.6%, n=109)",
+   "base_rate": 0.7417218543046358,
+   "warnings": [
+    "WARNING \u2013 historical performance does not support this confidence label: 1H_OU 0.75-0.85: backtest hit rate only 78.9% (90% CI 71.8%-84.6%, n=109)"
+   ],
+   "components": {
+    "probability": 0.4737749659824336,
+    "history": 0.1476152520932017,
+    "data_quality": 0.85,
+    "agreement": 0.8460579324655189,
+    "specificity": 0.31858754725558436,
+    "injury_certainty": 0.4,
+    "interval": 0.7591605720535749
+   }
+  }
+ ],
+ "matches": [
+  {
+   "sport": "football",
+   "league": "UCL",
+   "match_id": "espn-401915290",
+   "start_time": "2026-12-08T17:45:00+00:00",
+   "home": "Viking FK",
+   "away": "Feyenoord Rotterdam",
+   "expected": {
+    "goals_home": 1.9603698196769215,
+    "goals_away": 1.7885533891566443,
+    "total_goals": 3.748923208833566,
+    "most_likely_score": "1-1",
+    "most_likely_score_prob": 0.08330776880556696,
+    "lambda_log_sd": 0.09482984305975319
+   },
+   "data_quality": 0.492,
+   "notes": []
+  },
+  {
+   "sport": "football",
+   "league": "UCL",
+   "match_id": "espn-401915372",
+   "start_time": "2026-12-08T17:45:00+00:00",
+   "home": "Villarreal",
+   "away": "Sabah FK",
+   "expected": {
+    "goals_home": 2.87979395443573,
+    "goals_away": 1.0839922045097934,
+    "total_goals": 3.963786158945523,
+    "most_likely_score": "2-1",
+    "most_likely_score_prob": 0.08538050734317323,
+    "lambda_log_sd": 0.09259872113687961
+   },
+   "data_quality": 0.492,
+   "notes": []
+  },
+  {
+   "sport": "football",
+   "league": "UCL",
+   "match_id": "espn-401915289",
+   "start_time": "2026-12-08T20:00:00+00:00",
+   "home": "AEK Athens",
+   "away": "Galatasaray",
+   "expected": {
+    "goals_home": 1.5357734195581256,
+    "goals_away": 1.9897036891439508,
+    "total_goals": 3.525477108702076,
+    "most_likely_score": "1-1",
+    "most_likely_score_prob": 0.09078247312952872,
+    "lambda_log_sd": 0.08363929252931676
+   },
+   "data_quality": 0.575,
+   "notes": []
+  },
+  {
+   "sport": "football",
+   "league": "UCL",
+   "match_id": "espn-401915288",
+   "start_time": "2026-12-08T20:00:00+00:00",
+   "home": "AS Roma",
+   "away": "Sporting CP",
+   "expected": {
+    "goals_home": 1.9998814939606382,
+    "goals_away": 1.54744872353038,
+    "total_goals": 3.547330217491018,
+    "most_likely_score": "1-1",
+    "most_likely_score_prob": 0.08995317358232119,
+    "lambda_log_sd": 0.10085515526607647
+   },
+   "data_quality": 0.85,
+   "notes": []
+  },
+  {
+   "sport": "football",
+   "league": "UCL",
+   "match_id": "espn-401915286",
+   "start_time": "2026-12-08T20:00:00+00:00",
+   "home": "Aston Villa",
+   "away": "Paris Saint-Germain",
+   "expected": {
+    "goals_home": 1.5974626957970044,
+    "goals_away": 1.9412769714684541,
+    "total_goals": 3.5387396672654585,
+    "most_likely_score": "1-1",
+    "most_likely_score_prob": 0.09091682650136435,
+    "lambda_log_sd": 0.1277153356996531
+   },
+   "data_quality": 0.85,
+   "notes": []
+  },
+  {
+   "sport": "football",
+   "league": "UCL",
+   "match_id": "espn-401915285",
+   "start_time": "2026-12-08T20:00:00+00:00",
+   "home": "Barcelona",
+   "away": "Manchester City",
+   "expected": {
+    "goals_home": 2.583373019723605,
+    "goals_away": 1.576115489827521,
+    "total_goals": 4.159488509551126,
+    "most_likely_score": "2-1",
+    "most_likely_score_prob": 0.08213445546875857,
+    "lambda_log_sd": 0.13748272599140807
+   },
+   "data_quality": 0.85,
+   "notes": []
+  },
+  {
+   "sport": "football",
+   "league": "UCL",
+   "match_id": "espn-401915284",
+   "start_time": "2026-12-08T20:00:00+00:00",
+   "home": "Bayern Munich",
+   "away": "Slavia Prague",
+   "expected": {
+    "goals_home": 3.5464622932002596,
+    "goals_away": 0.5397870002221897,
+    "total_goals": 4.0862492934224495,
+    "most_likely_score": "3-0",
+    "most_likely_score_prob": 0.12505199604179534,
+    "lambda_log_sd": 0.26010925099479076
+   },
+   "data_quality": 0.6,
+   "notes": []
+  },
+  {
+   "sport": "football",
+   "league": "UCL",
+   "match_id": "espn-401915371",
+   "start_time": "2026-12-08T20:00:00+00:00",
+   "home": "Manchester United",
+   "away": "RB Leipzig",
+   "expected": {
+    "goals_home": 2.2649314738218136,
+    "goals_away": 1.6672987118356988,
+    "total_goals": 3.932230185657512,
+    "most_likely_score": "2-1",
+    "most_likely_score_prob": 0.08382228634716213,
+    "lambda_log_sd": 0.13078432777058135
+   },
+   "data_quality": 0.85,
+   "notes": []
+  },
+  {
+   "sport": "football",
+   "league": "UCL",
+   "match_id": "espn-401915287",
+   "start_time": "2026-12-08T20:00:00+00:00",
+   "home": "Napoli",
+   "away": "Club Brugge",
+   "expected": {
+    "goals_home": 1.7932878957457898,
+    "goals_away": 1.775945389426865,
+    "total_goals": 3.569233285172655,
+    "most_likely_score": "1-1",
+    "most_likely_score_prob": 0.09056528962155781,
+    "lambda_log_sd": 0.11316351350494806
+   },
+   "data_quality": 0.7,
+   "notes": []
+  }
+ ]
+}
