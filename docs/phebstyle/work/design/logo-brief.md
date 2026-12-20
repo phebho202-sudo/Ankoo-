@@ -50,14 +50,14 @@ Both must work in one colour. Both must survive embroidery at 4 cm.
 
 All three use the same **soft shield**: flat top with rounded corners, straight sides, curved point at the bottom. Proportion 5 wide : 6 tall.
 
-### Direction A — Solid Stack (recommended)
+### Direction A — Solid Stack
 - Onyx filled shield.
 - Bone "P" on top, Bone "S" below. Stacked, centred.
 - Thin orange bar under the S, near the point.
 - Why: cleanest at small size. Easy to embroider (fill + two letters). Looks like a badge, not a logo.
 - On a black tee: flip it. Bone shield, Onyx letters. Or tone-on-tone: Onyx thread on Onyx tee, orange bar only.
 
-### Direction B — Outline Stitch
+### Direction B — Outline Stitch ✅ CHOSEN by founder (20 Dec 2026)
 - No fill. Onyx outline of the shield, about 1.5 mm thick.
 - A second, smaller shield inside it, drawn as an orange running stitch (dashed line).
 - "P" and "S" stacked in Onyx, regular weight.
@@ -72,17 +72,19 @@ All three use the same **soft shield**: flat top with rounded corners, straight 
 - Risk: looks more "corporate" than A.
 
 ### Recommendation
-Use **A** on the tee. Use **C** as the Instagram profile picture if A looks too tall in a circle. Keep **B** for a later special drop.
+**Founder chose B.** On a black tee it runs Bone outline, Bone letters, orange dashed inner stitch (see the small-size test strip in `ps-seal-concepts.png`). The dashed line ties the seal to the orange collar stitch, so the whole tee speaks one language.
+
+To handle B's risk: ask the embroiderer to digitize the orange line as a short running stitch (about 1.5–2 mm per dash), not satin. If the dashes blur at 3.4 × 4 cm on the stitch-out, go up to 4 × 4.7 cm before changing the design. Instagram profile picture: Seal B on an Onyx circle, Bone outline.
 
 ---
 
 ## 3. Sizes and uses
 | Use | Mark | Size |
 |---|---|---|
-| Tee chest (embroidery) | Seal A | 3.4 cm wide × 4 cm tall |
+| Tee chest (embroidery) | Seal B | 3.4 cm wide × 4 cm tall |
 | Woven neck label | Wordmark W1 | 4 cm wide, Bone on Onyx |
-| Sticker (box / mailer) | Seal A | 4 cm, Onyx with orange bar |
-| Instagram profile | Seal A or C | Centred, 60% of the circle |
+| Sticker (box / mailer) | Seal B | 4 cm, Onyx outline with orange dashed stitch |
+| Instagram profile | Seal B | Centred, 60% of the circle |
 | Card in the box | Wordmark W1 | 50 mm wide |
 
 ## 4. Brief for Fiverr or Canva (copy and paste)

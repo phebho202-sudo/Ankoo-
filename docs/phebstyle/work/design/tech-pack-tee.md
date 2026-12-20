@@ -46,12 +46,12 @@ Fit note: the tee should be wide, not long. If it looks like a dress, the length
 ## 4. PS Seal (embroidery)
 | Item | Spec |
 |---|---|
-| Design | PS Seal, Direction A (see `logo-brief.md`) |
+| Design | PS Seal, **Direction B — Outline Stitch** (see `logo-brief.md`) |
 | Size | **3.4 cm wide × 4 cm tall** |
 | Placement | Wearer's **left chest**. Top of seal **18 cm below HPS**. Centre of seal **9 cm from centre front**. Same in every size. |
-| Colours | Bone (`#EDE8DF`) shield, black letters, small orange bar. Or tone-on-tone black. Owner decides after the stitch-out. |
+| Colours | Bone (`#EDE8DF`) outline and letters on the black tee, inner shield as a Signal Orange (`#E8541E`) dashed running stitch, about 1.5–2 mm per dash. No fill. |
 | Backing | Tear-away backing. Remove all of it after. No stiff patch inside. |
-| Quality check | Letters P and S readable at arm's length. No loose threads. No puckering around the seal. |
+| Quality check | Letters P and S readable at arm's length. Orange dashes even and separate, not blurred into a line. No loose threads. No puckering. If dashes blur, go up to 4 × 4.7 cm. |
 
 Embroider the front panel **before** sewing the tee together.
 

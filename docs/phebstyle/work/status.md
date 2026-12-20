@@ -36,7 +36,7 @@ Owner: phebstyle-ceo · Updated: Sun 20 Dec 2026
 - Woven labels may blow the ₦8,000 label budget. Use printed neck labels + a paper hang tag.
 
 **Designer** (`design/`)
-- Seal A (Solid Stack) recommended for the chest. Seal C for the Instagram profile picture if A looks too tall in a circle. Wordmark W1 (Montserrat Medium, wide spacing).
+- **Seal B (Outline Stitch) chosen by founder on 20 Dec.** Bone outline and letters, orange dashed inner stitch. Same seal for the Instagram profile picture. Wordmark W1 (Montserrat Medium, wide spacing).
 - Tech pack is ready: 280 GSM target, 3.4 × 4 cm seal on left chest, orange stitch inside the back neck.
 - Fiverr logo (up to ₦15,000) is suggested as optional. Canva first.
 
@@ -97,7 +97,7 @@ Rough return (estimate): 8 tees × ₦27,000–₦30,000 = ₦216,000–₦240,0
 - 30 minutes on Instagram: write down the real current price of a plain tee from Ashluxe, WAF, Severe Nature, Bola PSD, Daltimore. Add to `market-research.md`.
 
 **Tue 22 Dec**
-- Pick the seal: **A, B or C** (CEO recommends A). Pick wordmark (recommends W1).
+- ~~Pick the seal~~ Done: **Seal B**. Pick wordmark (recommends W1).
 - Fix the quote script first: seal **3.4 × 4 cm**, sizes **M, L, XL**.
 - Send the script to **at least 6 suppliers**: 2 Yaba blank sellers, 2 Instagram cut-and-sew, 2 embroiderers. Goal: 3 replies.
 - Ask 2 label makers (e.g. Ausce Brandtech, Mavericks) for price on 50 printed neck labels.
@@ -123,7 +123,7 @@ Rough return (estimate): 8 tees × ₦27,000–₦30,000 = ₦216,000–₦240,0
 
 **Sun 27 Dec**
 - Collect the stitch-out if ready. Look at it from arm's length. Are P and S clear?
-- Pick seal colour on black (Bone shield or tone-on-tone).
+- Check the Seal B stitch-out: orange dashes sharp? If not, go up to 4 × 4.7 cm.
 - Update Ankoo with every naira spent. Send the CEO: quotes, stitch-out photo, spend total.
 
 ---
@@ -143,10 +143,10 @@ Rough return (estimate): 8 tees × ₦27,000–₦30,000 = ₦216,000–₦240,0
 
 ## 6. FOUNDER DECIDES
 
-1. **Seal A, B or C** for the chest. CEO recommends **A**.
+1. ~~Seal A, B or C~~ **DONE: Seal B** (20 Dec). The Thursday stitch-out must check the orange dashes stay sharp at 3.4 × 4 cm.
 2. **Wordmark** W1, W2 or W3. CEO recommends **W1**.
 3. **Spend up to ₦5,000** this week on digitizing + one stitch-out.
-4. **Seal colour on black:** Bone shield or tone-on-tone. Decide after the stitch-out.
+4. ~~Seal colour on black~~ Set by Seal B: Bone outline and letters, orange dashes. Only the size may change after the stitch-out.
 5. **Handle fallback** if @phebstyle is taken (e.g. @phebstyle.ng or @wearphebstyle).
 6. **Which supplier** makes the 2 samples, and paying up to ₦18,000 for them (week 2).
 7. **Final price:** ₦30,000 (waitlist ₦27,000), or ₦35,000 if cost is over ₦10,000.
